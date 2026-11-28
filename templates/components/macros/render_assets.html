@@ -60,6 +60,7 @@
 <dd class="summary-item asset {{ name }}">
 	{% set filename = asset | split(pat="/") | last | split(pat='\\') | last | split(pat='.')[:-1] | join(sep='.') %}
 	{% set title = filename | replace(from="---", to=" - ") | replace(from="--", to=": ") | replace(from="_", to=" ") | replace(from="一", to="") %}
+	{% set title = title | split(pat="[^") | first %}
 	{% if asset is starting_with(pat="/") %}
 		{% set url = get_url(path=asset) %}
 		<a class="reverse-indent" href="{{ url }}" target="_blank">{{ title | safe }}</a>
