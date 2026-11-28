@@ -15,3 +15,8 @@ see_also = [
 {{ <hidden page={page} section={section} /> }}
 {{ <images page={page} section={section} /> }}
 
+
+**Intramuscular injections: a review of best practice for mental health nurses**
+Cocoman & Murray 2008
+_[Article](https://scispace.com/pdf/intramuscular-injections-a-review-of-best-practice-for-2r8qctmzyx.pdf)_
+: ?

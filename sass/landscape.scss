@@ -1,11 +1,11 @@
-/* Print-Landscape Styles */
-
+/* Print-Landscape Styles 
+***************************/
 $min-content-width: 16rem;
 $sidebar-width: 17.5rem;
-$body-width-max: calc(11in + 40rem);
-$body-width-min-large: calc(11in + 2rem);
-$body-width-min-small: calc(11in + 20rem);
+$body-width-min: 11in;
+$body-width-max: 11in;
 $print-margin: 10mm;
+$body-margin: 10mm;
 
 @import 'site';
 

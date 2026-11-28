@@ -45,7 +45,7 @@ ul > li > blockquote > ul:not(:has(> li > blockquote)) {
 		}
 	}
 
-	@media (max-width: (calc($breakpoint-small - 1px))) {
+	@container (max-width: calc(#{$breakpoint-small} - #{$breakpoint-buffer})) {
 		grid-template-columns: auto;
 
 		li {

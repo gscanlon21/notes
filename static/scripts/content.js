@@ -190,7 +190,7 @@ document.addEventListener("selectionchange", () => {
 });
 
 // Navigate to a random page according to what is in the search index.
-document.getElementById("random-page").addEventListener("click", () => {
+document.getElementById("random-page")?.addEventListener("click", () => {
     const pages = Object.keys(window.searchIndex.documentStore.docInfo)
 		.map(url => url.replace("/content/no/", "/content/"))
 		.map(url => new URL(url, window.location.origin))

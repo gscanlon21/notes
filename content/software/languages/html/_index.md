@@ -41,11 +41,6 @@ see_also = []
 : `helloworld`
 
 
-# Elements
-
-## Template
-`const clone = document.importNode(template.content, true);`
-
 
 # Mime Types
 

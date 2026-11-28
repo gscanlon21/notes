@@ -48,7 +48,7 @@ article[data-orientation="landscape"] {
 	}
 }
 
-@media screen and (min-width: $body-width-max) {
+@media screen and (min-width: #{$body-width-max}) {
 	article[data-orientation="landscape"],
 	article[data-orientation="portrait"] {
         margin-inline: $print-margin;

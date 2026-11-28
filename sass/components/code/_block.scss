@@ -10,7 +10,7 @@ pre {
 
 	& > code {
 		scrollbar-color: color(--color-scrollbar, .5) color(--color-scrollbar-bg);
-		background-color: color(--color-code-bg, .75) !important;
+		background-color: color(--color-code-bg, 1) !important;
 		border: .2em solid color(--color-text, .5);
 		border-color: color(--color-code-bg, .5);
 		margin-block-start: $site-padding * .75;
@@ -80,6 +80,10 @@ pre {
 			font-weight: 500;
 			margin-block: 0;
 			order: -1;
+		}
+
+		@media (prefers-color-scheme: dark) {
+			background-color: color(--color-code-bg, 0.25) !important;
 		}
 	}
 }

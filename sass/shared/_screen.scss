@@ -1,5 +1,5 @@
 
-@container (max-width: #{$breakpoint-small}) {
+@container (max-width: calc(#{$breakpoint-small} - #{$breakpoint-buffer})) {
 	.screen-medium, .screen-medium-up {
 		display: none !important;
 	}

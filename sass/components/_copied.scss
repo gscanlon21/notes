@@ -21,6 +21,7 @@
 }
 
 @property --angle {
+	initial-value: 90deg;
 	syntax: "<angle>";
 	inherits: false;
 }
