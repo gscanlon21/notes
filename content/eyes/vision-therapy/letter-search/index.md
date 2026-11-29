@@ -10,9 +10,7 @@ caution = "Always follow your vision therapist's guidance."
 orientation = "landscape"
 site_version = 1
 toc_level = 2
-see_also = [
-  { title = "Permalink", href = "/vision-therapy/letter-search" },
-]
+see_also = []
 options = [
   { name = "Reset", id = "reset", type = "reset" },
   { name = "Red Color", id = "red-color", type = "color", value = "#FF0000", global = true },

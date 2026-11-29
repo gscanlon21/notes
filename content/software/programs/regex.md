@@ -144,6 +144,10 @@ see_also = [
 ^\w*-$\n:.*\n
 ```
 
+```header=Delete Line Containing
+^.*("Permalink").*\r?\n?
+```
+
 
 # Find & Replace
 

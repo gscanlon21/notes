@@ -11,7 +11,6 @@ orientation = "portrait"
 site_version = 1
 toc_level = 2
 see_also = [
-  { title = "Permalink", href = "/vision-therapy/arrow-chart" },
   { title = "Color Saccades", href = "https://aworkoutaday.com/exercises?Name=Color+Saccades" },
 ]
 options = [

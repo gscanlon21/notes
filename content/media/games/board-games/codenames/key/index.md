@@ -10,9 +10,7 @@ updated = 2027-01-01
 site_version = 1
 theme = "light"
 toc_level = 2
-see_also = [
-  { title = "Permalink", href = "/codenames/key" },
-]
+see_also = []
 options = [
   { name = "Regenerate", id = "regenerate-key", type = "button" },
 ]

@@ -11,7 +11,6 @@ orientation = "portrait"
 site_version = 1
 toc_level = 2
 see_also = [
-  { title = "Permalink", href = "/vision-therapy/closed-open-flat" },
   { title = "Closed/Open/Flat", href = "https://aworkoutaday.com/exercises?Name=Closed%2FOpen%2FFlat" },
   { title = "Print Settings<br>☑ Background Graphics" },
 ]

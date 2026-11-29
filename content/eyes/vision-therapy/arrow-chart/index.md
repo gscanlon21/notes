@@ -11,7 +11,6 @@ orientation = "portrait"
 site_version = 1
 toc_level = 2
 see_also = [
-  { title = "Permalink", href = "/vision-therapy/arrow-chart" },
   { title = "Directionality Arrows", href = "https://aworkoutaday.com/exercises?Name=Directionality+Arrows" },
   { title = "Phosphor Icons (Copy Raw)", href = "https://phosphoricons.com/" },
   { title = "Print Settings<br>☑ Background Graphics" },

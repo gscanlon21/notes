@@ -198,6 +198,15 @@
                 </dd>
             {% endfor %}
             {% endif %}
+
+			{% set section_aliases = section?.aliases | default(value=section?.extra?.permalinks) %}
+			{% set page_aliases = page?.aliases | default(value=page?.extra?.permalinks) %}
+			{% if page_aliases | default(value=section_aliases) %} 
+				<dt>Permalinks</dt>
+				{% for alias in page_aliases | default(value=section_aliases) %}
+					<dd><a href="/{{ alias | safe }}">/{{ alias | safe }}</a></dd>
+				{% endfor %}
+            {% endif %}
         </dl>
 
 		<div id="flashcard-container"></div>

@@ -10,7 +10,6 @@ site_version = 1
 theme = "light"
 toc_level = 2
 see_also = [
-  { title = "Permalink", href = "/codenames" },
   { title = "Codenames", href = "https://codenames.game/" },
   { title = "Official Words", href = "https://codenames.miraheze.org/wiki/Category:Word_Collections" },
 ]

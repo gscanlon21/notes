@@ -9,9 +9,7 @@ orientation = "portrait"
 updated = 2027-01-01
 site_version = 1
 toc_level = 2
-see_also = [
-  { title = "Permalink", href = "/eye-charts/astigmatism-chart" },
-]
+see_also = []
 options = [
   { name = "Reset", id = "reset", type = "reset" },
   { name = "Lines", id = "line-range", type = "range", min = 10, max = 30, value = 20 },

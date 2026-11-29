@@ -11,7 +11,6 @@ orientation = "screen"
 site_version = 1
 toc_level = 2
 see_also = [
-  { title = "Permalink", href = "/vision-therapy/space-fixator" },
   { title = "Space Fixator", href = "https://aworkoutaday.com/exercises?Name=Space+Fixator" },
   { title = "Print Settings<br>☑ Background Graphics" },
 ]

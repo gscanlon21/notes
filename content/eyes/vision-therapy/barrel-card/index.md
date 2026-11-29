@@ -11,7 +11,6 @@ orientation = "portrait"
 site_version = 1
 toc_level = 2
 see_also = [
-  { title = "Permalink", href = "/vision-therapy/barrel-card" },
   { title = "Barrel Card", href = "https://aworkoutaday.com/exercises?Name=Barrel+Card" },
   { title = "Print Settings<br>Margins: None<br>☑ Background Graphics<br>Fold in half after printing." },
 ]

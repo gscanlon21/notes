@@ -11,7 +11,6 @@ orientation = "portrait"
 site_version = 1
 toc_level = 2
 see_also = [
-  { title = "Permalink", href = "/vision-therapy/line-counting" },
   { title = "Line Counting", href = "https://aworkoutaday.com/exercises?Name=Line+Counting" },
   { title = "Print Settings<br>☑ Background Graphics" },
 ]

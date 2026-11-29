@@ -9,7 +9,6 @@ site = "https://aworkoutaday.com/"
 authors = ["Graham Scanlon"]
 updated = 2027-01-01
 see_also = [
-  { title = "Permalink", href = "/aworkoutaday" },
   { title = "Github", href="https://github.com/gscanlon21/a-workout-a-day" },
   { title = "README", href="https://github.com/gscanlon21/a-workout-a-day" },
 ]

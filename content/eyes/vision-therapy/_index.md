@@ -1,16 +1,16 @@
 +++
 title = "Vision Therapy"
 description = "Physical therapy for your eyes."
-aliases = ["vision-therapy", "vision_therapy"]
+aliases = ["vision-therapy"]
 sort_by = "title"
 
 [extra]
+permalinks = ["vision-therapy"]
 orientation = "site"
 updated = 2027-01-01
 site_version = 1
 toc_level = 3
 see_also = [
-  { title = "Permalink", href = "/vision-therapy" },
   { title = "Vestibular", href = "https://vestibular.org/" },
   { title = "Vision Therapy Exercises", href = "https://aworkoutaday.com/exercises?StrengthMuscle=536870912" },
   { title = "Font Family: Optician Sans", href = "https://github.com/anewtypeofinterference/Optician-Sans" },
@@ -107,13 +107,13 @@ _Requires an Aperture Rule Trainer!_
 # Equipment
 
 **Aperture Rule Trainer**
-<img src="一aperture-rule-trainer.jpg" />
+<img width="200" src="一aperture-rule-trainer.jpg" />
 : An aperture rule trainer forces your eyes to see separate images using mechanical means.
 : If a single aperture is used, your eyes are required to converge near the two images, creating a convergence demand in order to fuse the two images.
 : If a double aperture is used, your eyes are required to converge distant the two images, creating a divergence demand in order to fuse the two images.
 
 **Brock String**
-<img src="一brock-string.jif" />
+<img width="200" src="一brock-string.jif" />
 : A string of beads.
 : Position the first bead so it is 12 inches from the handle.
 : Position the second bead so it is 5 feet from the handle.
@@ -122,7 +122,7 @@ _Requires an Aperture Rule Trainer!_
   > Use an [Alpine Butterfly Loop Knot](https://www.animatedknots.com/alpine-butterfly-loop-knot) to create a back-stop for each bead threaded onto the string.
 
 **Prism Lens**
-<img src="一prism-lens.jif" />
+<img width="200" src="一prism-lens.jif" />
 : A triangular shaped lens that shifts the image from one eye inwards or outwards.
 : **Base-In**
   Requires divergence.

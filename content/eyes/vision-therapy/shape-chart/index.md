@@ -11,7 +11,6 @@ orientation = "portrait"
 site_version = 1
 toc_level = 2
 see_also = [
-  { title = "Permalink", href = "/vision-therapy/shape-chart" },
   { title = "Phosphor Icons (Copy Raw)", href = "https://phosphoricons.com/" },
   { title = "Print Settings<br>☑ Background Graphics" },
 ]

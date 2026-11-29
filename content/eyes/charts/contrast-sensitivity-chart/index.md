@@ -10,7 +10,6 @@ orientation = "portrait"
 site_version = 1
 toc_level = 2
 see_also = [
-  { title = "Permalink", href = "/eye-charts/contrast-sensitivity" },
   { title = "CS User Manual", file = "Mars-CS-Test-User-Manual-rev-20240719.pdf" },
 ]
 options = [
