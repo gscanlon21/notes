@@ -1,9 +1,11 @@
 +++
-title = "Gum"
-sort_by = "title"
+title = "Xylitol"
+description = ""
 
 [extra]
 updated = 2026-01-01
+site_version = 1
+toc_level = 2
 see_also = []
 +++
 
@@ -11,8 +13,7 @@ see_also = []
 
 
 
-
-# With Xylitol
+# Gum
 
 **Orbit Gum**
 : Contains xylitol.

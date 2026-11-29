@@ -1,63 +1,16 @@
 +++
-title = "Oral"
+title = "Dentistry"
 description = ""
 
 [extra]
 updated = 2026-12-01
 site_version = 1
 toc_level = 2
-see_also = [
-  { title = "Parodontax Gum Toothpaste", href = "https://www.parodontax.com/" },
-  { title = "TheraBreath Mouthwash", href = "https://www.therabreath.com/collections/mouthwash" },
-]
+see_also = []
 +++
 
 {{ <hidden page={page} section={section} /> }}
 
-
-
-
-# Floss
-
-**Top Care Floss**
-: ??? 
-: > - [ ] 
-  > - [ ] 
-  > - [ ] 
-  > - [ ] 
-  > - [ ]
-
-# Toothpaste
-?
-
-## Active Ingredients
-
-> [!TIP]
-> Get a toothpaste with both fluoride and hydroxyapatite for twice the benefit.
-
-**Stannous Fluoride**
-: For sensitive teeth.
-: > - [x] 
-  > - [x] 
-  > - [x] 
-  > - [x] 
-  > - [x]
-
-**Sodium Fluoride**
-: For sensitive teeth.
-: > - [x] 
-  > - [x] 
-  > - [ ] 
-  > - [ ] 
-  > - [ ]
-
-**Nano-Hydroxyapatite**
-: For sensitive teeth.
-: > - [x] 
-  > - [x] 
-  > - [x] 
-  > - [x] 
-  > - [ ]
 
 
 # Teeth

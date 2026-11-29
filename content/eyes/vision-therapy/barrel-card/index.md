@@ -1,6 +1,6 @@
 +++
 title = "Barrel Card"
-description = "Image generator for a barrel card."
+description = "A card that is held up to your nose in order to force your eyes to combine two identically opposing images into one."
 aliases = ["vision-therapy/barrel-card"]
 in_search_index = false
 updated = 2026-01-01
@@ -20,6 +20,7 @@ options = [
   { name = "Red Color", id = "red-color", type = "color", value = "#FF0000", global = true },
   { name = "Green Color", id = "green-color", type = "color", value = "#008000", global = true },
   { name = "Swap Red and Green", id = "red-green-checkbox", type = "checkbox" },
+  { name = "Offset", id = "offset-range", type = "range", min = 0, max = 20, step = 5, value = 0 },
   { name = "Gap", id = "gap-range", type = "range", min = 25, max = 250, step = 5 },
   { name = "Size", id = "size-range", type = "range", min = 25, max = 100 },
 ]

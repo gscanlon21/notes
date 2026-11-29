@@ -5,6 +5,7 @@ aliases = ["vision-therapy", "vision_therapy"]
 sort_by = "title"
 
 [extra]
+orientation = "site"
 updated = 2027-01-01
 site_version = 1
 toc_level = 3
@@ -37,7 +38,12 @@ _Requires an Aperture Rule Trainer!_
 : A chart of colored arrows for decoding exercises.
 
 **[Barrel Card](/vision-therapy/barrel-card)**
-: ?
+: A card that is held up to your nose in order to force your eyes to combine two identically opposing images into one.
+: - > - > 
+    > - > Print off the chart at your chosen difficulty. 
+    > - > Fold or cut-and-glue the chart in half lengthways (hot-dog style).
+    > - > See the sidebar on the page for exercises.
+: The difficulty will increase as the barrels move further apart.
 
 **[Closed/Open/Flat](/vision-therapy/closed-open-flat)**
 : ?

@@ -1,5 +1,5 @@
 +++
-title = "GHS Pictograms"
+title = "GHS Labels"
 description = ""
 sort_by = "title"
 weight = 3000
