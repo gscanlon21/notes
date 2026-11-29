@@ -1,14 +1,16 @@
 +++
 title = "Performance Monitor"
-updated = 2021-05-24
+description = "Performance Monitor is an integrated Windows tool that provides a high-level overview of system resources. Such as processor, hard drive, memory, and network usage."
+
+[extra]
+updated = 2021-01-01
+see_also = []
 +++
 
 {{ <hidden page={page} section={section} /> }}
 
 
 
-# Performance Monitor
-Performance Monitor is an integrated Windows tool that provides a high-level overview of system resources. Such as processor, hard drive, memory, and network usage
 
 ## Start a collection
 
@@ -20,10 +22,8 @@ Inside the new data collector set window, click the green plus (+) button (Ctrl-
 
 Some notable counters are:
 
-- .NET CLR Exceptions
+**.NET CLR Exceptions**
+: View thrown exceptions by a .NET application.
 
-  View thrown exceptions by a .NET application
-
-- .NET CLR Memory
-
-  View garbage collection stats for a .NET application
+**.NET CLR Memory**
+: View garbage collection stats for a .NET application.

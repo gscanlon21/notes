@@ -1,8 +1,10 @@
 +++
 title = "Visual Studio"
+description = "An IDE for the .NET stack"
 sort_by = "title"
 
 [extra]
+updated = 2027-01-01
 site = "https://visualstudio.microsoft.com/"
 see_also = [
   { title = "C# Format Specifiers", href = "https://docs.microsoft.com/en-us/visualstudio/debugger/format-specifiers-in-csharp" }
@@ -10,9 +12,6 @@ see_also = [
 +++
 
 
-
-# Visual Studio
-An IDE for the .NET stack
 
 ## Debugging
 
@@ -29,8 +28,7 @@ The DebuggerDisplay attribute can be used to alter how the debugger shows variab
 #### Add [DebuggerDisplay] to external types
 
 
-###### ClassLibrary1
-```cs
+```cs,header=ClassLibrary1
 //using System.Diagnostics;
 
 namespace ClassLibrary1
@@ -42,10 +40,7 @@ namespace ClassLibrary1
     }
 }
 ```
-######
-
-###### ConsoleApp1
-```cs
+```cs,header=ConsoleApp1
 using System.Diagnostics;
 using System.Reflection;
 using ClassLibrary1;

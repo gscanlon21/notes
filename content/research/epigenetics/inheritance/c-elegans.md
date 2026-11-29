@@ -16,8 +16,8 @@ see_also = []
 # Research Articles
 
 **A histone methylation network regulates transgenerational epigenetic memory in C. elegans**
-? ? 
-_[Author Manuscript](/doi/10.1016/j.celrep.2014.02.044.pdf)_ 
+Greer et al. 2014 
+_[Article](https://www.cell.com/cell-reports/pdf/S2211-1247(14)00158-2.pdf)_ 
 : ?
 
 **Hypoxia induces transgenerational epigenetic inheritance of small RNAs**

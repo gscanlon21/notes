@@ -155,7 +155,7 @@ article.v1 {
 			}
 
 			dd {
-				margin-inline-start: revert;
+				margin-inline-start: $base-padding * 2;
 
 				&:has(+dt) {
 					padding-block-end: $base-padding * 0.5;

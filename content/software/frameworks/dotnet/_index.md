@@ -1,5 +1,6 @@
 +++
 title = ".NET"
+description = ".NET is a free, cross-platform, open source developer platform for building many different types of applications."
 sort_by = "title"
 
 [extra]
@@ -18,6 +19,3 @@ see_also = [
 {{ <hidden page={page} section={section} /> }}
 
 
-
-# .NET
-.NET is a free, cross-platform, open source developer platform for building many different types of applications.

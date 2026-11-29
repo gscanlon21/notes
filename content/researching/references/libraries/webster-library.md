@@ -1,9 +1,10 @@
 +++
 title = "Webster Library"
-updated = 2025-01-17
+description = ""
 
 [extra]
 site = "https://library.webster.edu"
+updated = 2025-01-01
 see_also = [
   { title = "APA Styleguide", href="https://library.webster.edu/apa" },
 ]
@@ -15,5 +16,6 @@ see_also = [
 
 # Databases
 
-- APA Psychinfo
-  - Preferred
+**APA PsychInfo**
+_Preferred_
+: ?

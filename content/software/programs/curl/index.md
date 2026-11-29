@@ -1,17 +1,18 @@
 +++
 title = "Curl"
-updated = 2021-05-23
+description = "A command line tool and library for transferring data with URLs."
+
 
 [extra]
 site = "https://curl.se/"
+updated = 2021-01-01
+see_also = []
 +++
 
 {{ <hidden page={page} section={section} /> }}
 
 
 
-# Curl
-A command line tool and library for transferring data with URLs
 
 ## Pretty-Print JSON Response
 Combines the JSON response with [jq](/jq#jq) to output the JSON results to the terminal window. That can further be piped to `Set-ClipBoard` to save the results to the system clipboard.

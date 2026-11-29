@@ -1,6 +1,6 @@
 +++
 title = "Conventional Commits"
-description = ""
+description = "A specification for adding human and machine readable meaning to commit messages."
 
 [extra]
 site = "https://www.conventionalcommits.org"
@@ -12,10 +12,6 @@ see_also = []
 
 
 
-# Conventional Commits
-A specification for adding human and machine readable meaning to commit messages
-
-
 ## Format
 ```
 type(scope): subject
@@ -25,23 +21,33 @@ Footer
 ```
 
 ## Type
-**feat** - A New Feature
+**feat** 
+: A New Feature
 
-**fix** - A bug fix
+**fix**
+: A bug fix
 
-**docs** - Changes in documentation
+**docs**
+: Changes in documentation
 
-**style** - Styles changes, formatting, missing semicolons or whitespace
+**style**
+: Styles changes, formatting, missing semicolons or whitespace
 
-**refactor** - Code changes that neither fixes a bug or adds a feature
+**refactor**
+: Code changes that neither fixes a bug or adds a feature
 
-**perf** - Changes that improve performance
+**perf**
+: Changes that improve performance
 
-**test** - Add missing tests
+**test**
+: Add missing tests
 
-**chore** or **build** - Changes to the build process
+**chore**
+**build**
+: Changes to the build process
 
-**improvement** - Improves a current implementation without adding a new feature or fixing a bug
+**improvement**
+: Improves a current implementation without adding a new feature or fixing a bug
 
 ## Scope
 

@@ -33,7 +33,10 @@
 		margin-block-start: $site-padding * 2;
 
 		& + .subtitle {
-			margin-block-start: $base-padding * 0.25;
+			margin-block-start: $base-padding * 0.1;
+			color: color(--color-italic);
+			font-style: italic;
+			font-weight: 500;
 		}
 	}
 

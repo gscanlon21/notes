@@ -10,7 +10,6 @@ toc_level = 2
 see_also = [
   { title = "PowerStep", href = "https://powerstep.com/" },
   { title = "Run Pacer Elite", href = "https://www.superfeet.com/products/run-pacer-elite" },
-  { title = "Carbon Fiber Insole", href = "https://www.myfootshop.com/products/xlt-carbon-fiber-spring-plate-graphite-insole" },
 ]
 +++
 
@@ -18,20 +17,12 @@ see_also = [
 
 
 
-> [!TIP]
-> Carbon fiber plates should be used with a stiff soled shoe or they might crack.
->> Carbon Fiber Plates
-
-> [!CAUTION]
-> Wash your hands after handling carbon fiber plates because they leach sharp nano fibers.
->> Carbon Fiber Plates
-
 # Brands
 
 **Aetrek**
-: > - [ ] 
-  > - [ ] 
-  > - [ ] 
+: > - [x] 
+  > - [x] 
+  > - [x] 
   > - [ ] 
   > - [ ] 
 
@@ -59,6 +50,18 @@ see_also = [
 
 # Products
 
+## Aetrek
+
+**Aetrek L2205**
+_Fit C_
+: Expensive.
+: > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [ ] 
+
+
 ## PowerStep
 
 **PowerStep ProTech Met Insoles**
@@ -79,30 +82,31 @@ _Size 11-11.5_
   > - [x] 
   > - [ ] 
 
+**PowerStep Pinnacle Plus Met Insoles**
+_Size 11-11.5_
+: Expensive.
+: > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [ ] 
+
+**PowerStep Pinnacle Maxx Support Insoles**
+_Size 11-11.5_
+: Expensive.
+: > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [ ] 
+
 **PowerStep ProTech High Arch Insoles**
 _Size 11-11.5_
 : Expensive.
 : Not enough metatarsal support.
-: > - [ ] 
-  > - [ ] 
-  > - [ ] 
-  > - [ ] 
-  > - [ ] 
-
-**MyFootShop XLT Carbon Fiber Spring Plate Graphite Insole**
-_Carbon Fiber_
-: Expensive.
-: > - [ ] 
-  > - [ ] 
-  > - [ ] 
-  > - [ ] 
+: > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x] 
   > - [ ] 
 
-**SuperFeet Run Pacer Elite**
-_Carbon Fiber_
-: Expensive.
-: > - [ ] 
-  > - [ ] 
-  > - [ ] 
-  > - [ ] 
-  > - [ ] 

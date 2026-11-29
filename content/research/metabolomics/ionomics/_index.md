@@ -17,7 +17,7 @@ see_also = []
 # Terminology
 
 **Ionome**
-: The genetically based variation in the elemental composition of plants
+: The genetically based variation in the elemental composition of plants.
 
 
 # Resource Articles

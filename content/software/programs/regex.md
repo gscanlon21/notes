@@ -14,7 +14,6 @@ see_also = [
 
 
 
-
 # Reference
 
 ## Character Classes
@@ -129,22 +128,19 @@ see_also = [
 
 # Snippets
 
-###### Remove Word Parts
-```
+```header=Remove Word Parts
 ^\w*/[aoi]$\n:.*\n
 ```
 
-###### Remove Suffixes
-```
+```header=Remove Suffixes
 ^-\w*$\n:.*\n
 ```
 
-###### Remove Prefixes
-```
+```header=Remove Prefixes
 ^\w*-$\n:.*\n
 ```
 
-```header=Delete Line Containing
+```header=Delete Lines Containing
 ^.*("Permalink").*\r?\n?
 ```
 
@@ -153,8 +149,8 @@ see_also = [
 
 **Find**
 : Capture groups are listed in parenthesis.
-: <h1>(.*)<\/h1>
+: `(.*)`
 
 **Replace**
 : Capture groups are referenced by $index.
-: # $1
+: `$1`

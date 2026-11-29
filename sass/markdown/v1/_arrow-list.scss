@@ -38,12 +38,12 @@ ul > li > blockquote > ul:has(> li > blockquote) {
 
 			&::before {
 				font-size: $site-font-size * 2;
-				transform: translateY(-.4ch);
+				transform: translateY(-.4ex);
 				position: absolute;
 				align-self: start;
 				line-height: 1;
+				left: -.25ch;
 				content: '=';
-				left: 0;
 			}
 
 			&:has(> blockquote) {

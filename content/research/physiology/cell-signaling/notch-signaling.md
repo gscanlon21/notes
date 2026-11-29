@@ -23,7 +23,7 @@ see_also = []
 # Review Articles
 
 **Notch signaling pathway: architecture, disease, and therapeutics**
-? ? 
-_[Review Article](/doi/10.1038/s41392-022-00934-y.pdf)_ 
+Zhou et al. 2022
+_[Review Article](https://www.nature.com/articles/s41392-022-00934-y)_ 
 : ?
 

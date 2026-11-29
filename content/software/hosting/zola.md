@@ -15,24 +15,24 @@ see_also = [
 
 
 
+# Root
 
-# Windows
-
-###### Build Subsections
-```bash
-cd /mnt/c/code/notes/content/submodule && for dir in */; do sudo zola --root "$PWD/$dir" build; done
-```
-```powershell
-cd "C:\code\notes\content\submodule"; Get-ChildItem -Directory | ForEach-Object { zola --root $_.FullName build; };
+```powershell, header=Serve
+cd "C:\code\notes"; zola serve --debounce 1000;
 ```
 
-
-###### Build and Serve
-```powershell
+```powershell, header=Build and Serve
 cd "C:\code\notes\content\submodule"; Get-ChildItem -Directory | ForEach-Object { zola --root $_.FullName build; }; cd "C:\code\notes"; zola serve --debounce 1000;
 ```
 
-###### Serve
-```powershell
-cd "C:\code\notes"; zola serve --debounce 1000;
+
+# Subsections
+
+```powershell, header=Build Subsections
+cd "C:\code\notes\content\submodule"; Get-ChildItem -Directory | ForEach-Object { zola --root $_.FullName build; };
 ```
+
+```bash, header=Build Subsections
+cd /mnt/c/code/notes/content/submodule && for dir in */; do sudo zola --root "$PWD/$dir" build; done
+```
+

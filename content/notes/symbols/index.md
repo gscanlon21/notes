@@ -392,6 +392,22 @@ _U+29F7_
 *U+279C*
 : `➜`
 
+**Halfwidth Rightwards Arrow**
+*U+FFEB*
+: `￫`
+
+**Rightwards Arrow from Bar**
+*U+21A6*
+: `↦`
+
+**Wide-Headed Rightwards Barb Arrow**
+*U+1F86A*
+: `🡪`
+
+**Wide-Headed Rightwards Light Barb Arrow**
+*U+1F862*
+: `🡢`
+
 **Fullwidth Greater-Than Sign**
 *U+FF1E*
 : `＞`

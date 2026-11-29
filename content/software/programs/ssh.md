@@ -1,8 +1,10 @@
 +++
 title = "SSH"
-updated = 2021-09-19
+description = ""
 
 [extra]
+updated = 2021-01-01
+see_also = []
 +++
 
 {{ <hidden page={page} section={section} /> }}

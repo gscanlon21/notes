@@ -3,15 +3,13 @@ title = "CSharp"
 description = ""
 
 [extra]
-updated = 2021-05-23
+updated = 2021-01-01
 see_also = []
 +++
 
 {{ <hidden page={page} section={section} /> }}
 
 
-
-# CSharp
 
 ## Async/Await
 

@@ -23,7 +23,7 @@ see_also = []
 # Review Articles
 
 **Wnt signaling pathways in biology and disease: mechanisms and therapeutic advances**
-? ? 
-_[Review Article](/doi/10.1038/s41392-025-02142-w.pdf)_ 
+Xue et al. 2025
+_[Review Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC11968978/)_ 
 : ?
 

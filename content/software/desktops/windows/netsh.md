@@ -1,17 +1,17 @@
 +++
 title = "netsh"
-updated = 2021-05-24
+description = "Network shell (netsh) is a command-line utility that allows you to configure and display the status of various network communications server roles and components."
 
 [extra]
 site = "https://docs.microsoft.com/en-us/windows-server/networking/technologies/netsh/netsh"
+updated = 2021-01-01
+see_also = []
 +++
 
 {{ <hidden page={page} section={section} /> }}
 
 
 
-# netsh
-Network shell (netsh) is a command-line utility that allows you to configure and display the status of various network communications server roles and components
 
 ## Reserved Ports
 Applications may reserve port ranges to make sure they don't run into 'port already in use' conflicts.

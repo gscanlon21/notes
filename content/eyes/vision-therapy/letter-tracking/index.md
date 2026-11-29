@@ -12,6 +12,7 @@ site_version = 1
 toc_level = 2
 see_also = [
   { title = "Alphabet Saccades", href = "https://aworkoutaday.com/exercises?Name=Alphabet+Saccades" },
+  { title = "Flipper Accommodation", href = "https://aworkoutaday.com/exercises?Name=Flipper+Accommodation" },
   { title = "Use light and bright colors." },
   { title = "Print Settings<br>☑ Background Graphics" },
 ]

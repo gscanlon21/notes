@@ -8,11 +8,13 @@ weight = 1500
 section_sort_by = "weight"
 updated = 2026-01-01
 subtitle = "HIE"
-see_also = []
+see_also = [
+  { title = "Bacterial Transformation Workflow", href = "https://www.thermofisher.com/us/en/home/life-science/cloning/cloning-learning-center/invitrogen-school-of-molecular-biology/molecular-cloning/transformation/bacterial-transformation-workflow.html" },
+  { title = "Perinatal Asphyxia Treatment", href = "https://tidsskriftet.no/en/2012/11/neuroprotective-treatment-perinatal-asphyxia" },
+]
 +++
 
 {{ <hidden page={page} section={section} /> }}
-
 
 
 
@@ -378,7 +380,3 @@ et al.
 _[Article](https://pubmed.ncbi.nlm.nih.gov/27443595/)_
 : ?
 
-
-- https://en.wikipedia.org/wiki/RNA_interference
-- https://www.thermofisher.com/us/en/home/life-science/cloning/cloning-learning-center/invitrogen-school-of-molecular-biology/molecular-cloning/transformation/bacterial-transformation-workflow.html
-- [https://tidsskriftet.no/en/2012/11/neuroprotective-treatment-perinatal-asphyxia](https://tidsskriftet.no/en/2012/11/neuroprotective-treatment-perinatal-asphyxia)

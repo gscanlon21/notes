@@ -1,9 +1,8 @@
 +++
-title = "Elements"
-description = "Hyper-Text Markup Language"
+title = "HTML Elements"
+description = ""
 
 [extra]
-key_words = ["Hyper-Text Markup Language", "HTML"]
 updated = 2027-01-01
 see_also = []
 +++

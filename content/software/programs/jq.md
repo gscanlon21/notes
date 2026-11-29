@@ -1,6 +1,6 @@
 +++
 title = "jq"
-description = ""
+description = "A command line json processor."
 
 [extra]
 site = "https://stedolan.github.io/jq/"
@@ -9,9 +9,6 @@ see_also = []
 +++
 
 
-
-# jq {#jq}
-A command line json processor
 
 ## Interact with the Clipboard
 

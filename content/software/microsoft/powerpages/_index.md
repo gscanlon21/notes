@@ -33,8 +33,7 @@ see_also = [
 # Notes
 # `annotation`
 
-###### Display PDF Attachments
-```html
+```html, header=Display PDF Attachments
 {% raw %}
 {% if note.mimetype == "application/pdf" and note.documentbody %}
 <div class="attachment-preview">

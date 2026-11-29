@@ -16,8 +16,7 @@ see_also = []
 > `cat .gitmodules`
 >> List Submodule Names
 
-###### Recommended Git Config
-```
+```header=Recommended Git Config
 [submodule "_notes"]
 ```
 ```
@@ -27,8 +26,7 @@ see_also = []
 
 # Help
 
-###### Submodule is Detached from Head
-```powershell
+```powershell, header=Submodule is Detached from Head
 cd C:/code/notes/content/submodule;
 ```
 ```powershell

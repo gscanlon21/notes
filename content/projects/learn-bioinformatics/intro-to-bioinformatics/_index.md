@@ -20,8 +20,7 @@ see_also = [
 
 # Overview
 
-###### Working Directory
-```powershell
+```powershell, header=Working Directory
 cd "C:\code\notes\content\research\bioinformatics\intro";
 ```
 
@@ -40,12 +39,10 @@ _Project 2_
 
 # Transcriptomics
 
-###### Data
-```powershell
+```powershell, header=Data
 C:\code\notes\content\research\bioinformatics\intro\transcriptomics-data.csv
 ```
-###### Transcriptomics Notebook
-```powershell
+```powershell, header=Transcriptomics Notebook
 C:\code\notes\content\research\bioinformatics\intro\transcriptomics.ipynb
 ```
 ```powershell
@@ -58,11 +55,9 @@ pip install seaborn
 
 # Genomics
 
-###### Data
-```powershell
+```powershell, header=Data
 C:\code\notes\content\research\bioinformatics\intro\genomics-data.csv
 ```
-###### Genomics Notebook
-```powershell
+```powershell, header=Genomics Notebook
 C:\code\notes\content\research\bioinformatics\intro\genomics.ipynb
 ```

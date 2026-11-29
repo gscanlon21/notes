@@ -12,10 +12,15 @@ see_also = []
 {{ <hidden page={page} section={section} /> }}
 
 
-# Notes
+
+# Autoclaving Empty Glasses
 
 > [!CAUTION]
 > Make sure lids are loose on containers so steam is able to vent!
+
+
+
+# Autoclaving Liquids
 
 > [!IMPORTANT]
 > Use secondary containment when autoclaving liquids.

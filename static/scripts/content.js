@@ -69,16 +69,18 @@ for (const element of Array.from(document.getElementsByTagName('code'))) {
 	});
 }
 
-// Copy links to headers.
+// Copy links to headers. Make sure it's not empty.
 for (const header of Array.from(document.querySelectorAll("h1, h2, h3, h4"))) {
-	const span = document.createElement('span');
-	header.insertAdjacentElement('beforeend', span);
-	span.addEventListener("click", () => {
-		if (header.hasAttribute('id')) {
-			window.location.hash = header.getAttribute('id');
-			navigator.clipboard.writeText(window.location.href);
-		}
-	});
+	if (header.textContent.length > 0) {
+		const span = document.createElement('span');
+		header.insertAdjacentElement('beforeend', span);
+		span.addEventListener("click", () => {
+			if (header.hasAttribute('id')) {
+				window.location.hash = header.getAttribute('id');
+				navigator.clipboard.writeText(window.location.href);
+			}
+		});
+	}
 }
 
 let i, j = 0; // Allow checking the list items.
