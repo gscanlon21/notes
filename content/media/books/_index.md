@@ -17,8 +17,10 @@ see_also = [
 
 # Reading List
 
-**High Functioning**
-Dr. Judith Jones
+**Slow Birding**
+Joan E. Strassmann
+_[Listen on Libro.fm](https://libro.fm/player/9780593632475)_
+: TODO
 : > - [ ] 
   > - [ ] 
   > - [ ] 
@@ -54,6 +56,16 @@ _[Listen on Libro.fm](https://libro.fm/player/9781977336408)_
   > - [ ] 
   > - [ ] 
   > - [ ] 
+
+
+**High Functioning**
+Dr. Judith Jones
+: > - [ ] 
+  > - [ ] 
+  > - [ ] 
+  > - [ ] 
+  > - [ ] 
+
 
 **Armageddon**
 Travis Bagwell
