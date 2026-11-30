@@ -126,24 +126,6 @@ see_also = [
 : match `ab` or `cd`
 
 
-# Snippets
-
-```header=Remove Word Parts
-^\w*/[aoi]$\n:.*\n
-```
-
-```header=Remove Suffixes
-^-\w*$\n:.*\n
-```
-
-```header=Remove Prefixes
-^\w*-$\n:.*\n
-```
-
-```header=Delete Lines Containing
-^.*("Permalink").*\r?\n?
-```
-
 
 # Find & Replace
 
