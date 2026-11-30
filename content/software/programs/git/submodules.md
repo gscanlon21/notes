@@ -26,6 +26,7 @@ see_also = []
 
 # Help
 
+{% <code header="Submodule is Detached from Head"> %}
 ```powershell, header=Submodule is Detached from Head
 cd C:/code/notes/content/submodule;
 ```
@@ -44,6 +45,7 @@ git pull origin main --rebase
 ```powershell
 git stash apply
 ```
+{% </code> %}
 
 > [!IMPORTANT]
 > Fetch from the root repository after making changes to the submodule.
