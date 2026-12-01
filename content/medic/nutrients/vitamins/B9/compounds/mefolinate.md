@@ -13,6 +13,22 @@ see_also = []
 {{ <hidden page={page} section={section} /> }}
 
 
+# Terminology
+
+**5-Methyltetrahydrofolate**
+5-MTHF
+: Also known as Mefolinate.
+
+**L-5-Methyltetrahydrofolate Calcium**
+L-5-MTHF Calcium
+: A form of 5-Methyltetrahydrofolate.
+: > Calcium Mefolinate 
+
+**L-5-Methyltetrahydrofolate Glucosamine**
+L-5-MTHF Glucosamine
+: A form of 5-Methyltetrahydrofolate.
+
+
 # Research
 
 **Treatment with Mefolinate (5-Methyltetrahydrofolate), but Not Folic Acid or Folinic Acid, Leads to Measurable 5-Methyltetrahydrofolate in Cerebrospinal Fluid in Methylenetetrahydrofolate Reductase Deficiency**
