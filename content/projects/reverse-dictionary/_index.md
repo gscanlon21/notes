@@ -14,7 +14,8 @@ see_also = [
 {{ <hidden page={page} section={section} /> }}
 
 
+# Overview
 
-# About
-
-Reverse Dictionary is an Android application that provides a front-end to the [Datamuse](https://www.datamuse.com/api/) word-finding API. The application is built with Kotlin Coroutines and the MVVM Architecture.
+**About**
+: Reverse Dictionary is an Android application that provides a front-end to the [Datamuse](https://www.datamuse.com/api/) word-finding API. 
+: The application is built with Kotlin Coroutines and the MVVM Architecture.
