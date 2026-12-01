@@ -16,19 +16,25 @@ see_also = [
 {{ <hidden page={page} section={section} /> }}
 
 
-
-
-# To Buy
-
-- [ ] Serious Steel Resistance Bands
-- [ ] Dinner Plates (~10in, round, plastic-free)
-
-
-
 # Boycotts
-- Twitter
-- Amazon
-- Tesla
-- Meta
-  - Facebook
-  - Instagram
+
+**Meta**
+: Owned by a billionaire.
+
+**Instagram**
+: Owned by a billionaire.
+
+**Facebook**
+: Owned by a billionaire.
+: Involved in the Cambridge Analytica data scandal[^1]. 
+
+**Twitter**
+: Owned by a far-right[^2] fascist[^3] billionaire.
+
+**Tesla**
+: Owned by a far-right[^2] fascist[^3] billionaire.
+
+
+[^1]: [Cambridge Analytica Data Harvest](https://en.wikipedia.org/wiki/Facebook%E2%80%93Cambridge_Analytica_data_scandal)
+[^2]: [Beyond AfD](https://globalextremism.org/post/tracking-elon-musks-support-for-the-global-far-right/)
+[^3]: [Salute Controversy](https://en.wikipedia.org/wiki/Elon_Musk_salute_controversy)
