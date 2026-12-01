@@ -13,4 +13,5 @@ see_also = []
 
 # Naming Conventions
 
-
+**Local Variables**
+: camelCase

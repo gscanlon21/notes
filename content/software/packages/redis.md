@@ -1,9 +1,11 @@
 +++
 title = "Redis"
-updated = 2021-02-21
+description = ""
 
 [extra]
 site = "https://redis.io/"
+updated = 2021-01-01
+see_also = []
 +++
 
 {{ <hidden page={page} section={section} /> }}

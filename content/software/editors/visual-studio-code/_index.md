@@ -1,10 +1,11 @@
 +++
 title = "Visual Studio Code"
-updated = 2025-01-01
+description = ""
 
 [extra]
 site = "https://code.visualstudio.com/"
 key_words = ["vscode"]
+updated = 2025-01-01
 see_also = []
 alerts = []
 +++
@@ -84,7 +85,7 @@ alerts = []
 // Custom tab names so less "index.md/_index.md".
 "workbench.editor.customLabels.enabled": true,
 "workbench.editor.customLabels.patterns": {
-  "**/{index,_index}.md": "${dirname}.${extname}",
+  "**/{index,_index}{,.no}.md": "${dirname}.${extname}",
   "**/*.md": "${filename}.${extname}"
 },
 ```
