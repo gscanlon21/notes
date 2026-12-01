@@ -80,6 +80,13 @@ alerts = []
 // Select first or last to open editors independently from the currently active one.
 // Select left or right to open editors to the left or right of the currently active one. 
 "workbench.editor.openPositioning": "last",
+
+// Custom tab names so less "index.md/_index.md".
+"workbench.editor.customLabels.enabled": true,
+"workbench.editor.customLabels.patterns": {
+  "**/{index,_index}.md": "${dirname}.${extname}",
+  "**/*.md": "${filename}.${extname}"
+},
 ```
 ```json, header=Language Settings
 
