@@ -17,17 +17,6 @@ see_also = [
 
 # Reading List
 
-**Slow Birding**
-Joan E. Strassmann
-_[Listen on Libro.fm](https://libro.fm/player/9780593632475)_
-: TODO
-: > - [ ] 
-  > - [ ] 
-  > - [ ] 
-  > - [ ] 
-  > - [ ] 
-
-
 **How Can I Help?**
 Douglas W. Tallamy
 _[Listen on Libro.fm](https://libro.fm/player/9781668646236)_
