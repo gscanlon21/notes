@@ -1,12 +1,13 @@
 #space-fixator {
-	display: flex;
-	overflow: clip;
-	position: relative;
 	justify-content: center;
+	align-items: center;
 	text-align: center;
+	position: relative;
 	font-weight: 600;
 	aspect-ratio: 1;
+	overflow: clip;
 	line-height: 1;
+	display: flex;
 	height: 100%;
 	width: 100%;
 }
@@ -17,7 +18,7 @@
 }
 
 #space-fixator.circle::after {
-	background-color: currentColor;
+	background-color: rgb(var(--color-outer));
 	height: var(--circle-size);
 	width: var(--circle-size);
 	border-radius: 50%;
@@ -32,7 +33,7 @@
 }
 
 #space-fixator *::after {
-	background-color: currentColor;
+	background-color: rgb(var(--color-inner));
 	height: var(--circle-size);
 	width: var(--circle-size);
 	position: absolute;

@@ -16,10 +16,13 @@ see_also = [
 ]
 options = [
   { name = "Reset", id = "reset", type = "reset" },
-  { name = "Font Size", id = "font-size-select", type = "range", min = 50, max = 150, value = 75 },
+  { name = "Center Circle?", id = "center-select", type = "checkbox", value = true },
+  { name = "Colored Circles?", id = "color-check", type = "checkbox", value = false },
+  { name = "Outer Circle Color", id = "outer-circle-color", type = "color", value = "#008000" },
+  { name = "Center Circle Color", id = "center-circle-color", type = "color", value = "#FF0000" },
+  { name = "Circle Size", id = "circle-size-range", type = "range", min = 50, max = 150, value = 75 },
   { name = "Circles", id = "circles-select", type = "range", min = 6, max = 24, value = 8 },
-  { name = "Radius", id = "radius-select", type = "range", min = 225, max = 450, value = 250 },
-  { name = "Center Circle?", id = "center-select", type = "checkbox" },
+  { name = "Radius", id = "radius-select", type = "range", min = 10, max = 50, value = 20 },
 ]
 +++
 

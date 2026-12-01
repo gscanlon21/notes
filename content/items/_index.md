@@ -5,10 +5,10 @@ sort_by = "title"
 [extra]
 updated = 2026-01-01
 see_also = [
+  { title = "Craigslist", href = "https://www.craigslist.org/area/stlouis" },
+  { title = "Facebook Marketplace", href = "https://www.facebook.com/marketplace/" },
   { title = "Free Tax USA (due 04-15)", href = "https://www.freetaxusa.com/" },
   { title = "Stop Overpaying Insurance", href = "https://stopoverpaying.org/" },
-  { title = "Facebook Marketplace", href = "https://www.facebook.com/marketplace/" },
-  { title = "Craigslist", href = "https://www.craigslist.org/area/stlouis" },
   { title = "The Brand Ledger: Worse on Purpose", href = "https://ledger.worseonpurpose.com/" },
 ]
 +++
