@@ -17,5 +17,9 @@ see_also = []
 
 **Treatment with Mefolinate (5-Methyltetrahydrofolate), but Not Folic Acid or Folinic Acid, Leads to Measurable 5-Methyltetrahydrofolate in Cerebrospinal Fluid in Methylenetetrahydrofolate Reductase Deficiency**
 Knowles et al. 2016
-_[Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC5059208/)_
-: ?
+_[Research Report](https://pmc.ncbi.nlm.nih.gov/articles/PMC5059208/)_
+_[Correction](https://pmc.ncbi.nlm.nih.gov/articles/PMC5059219/)_
+: "This report will focus on the various forms in which folate can be given in practice and their effects in MTHFR deficiency."
+: "Commercial synthetic folic acid is slowly converted to tetrahydrofolate by dihydrofolate reductase and may inhibit the uptake of 5-MTHF into the brain and cause further clinical deterioration."
+: "Calcium folinate is rapidly converted to tetrahydrofolate, but it can only cross the blood-brain barrier following further metabolism to 5-MTHF, a reaction that requires MTHFR activity."
+: "Only treatment with oral 5-MTHF given as calcium mefolinate at doses of 15–60 mg/day resulted in an increase in CSF 5-MTHF."
