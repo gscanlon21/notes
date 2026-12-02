@@ -7,6 +7,7 @@ updated = 2026-01-01
 see_also = [
   { title = "A Soil Profile", href = "https://www.nrcs.usda.gov/resources/education-and-teaching-materials/a-soil-profile" },
   { title = "Soil and Nutrient Management", href = "https://pressbooks.lib.vt.edu/emgtraining/chapter/2/" },
+  { title = "Soil Structure", href = "https://www.nrcs.usda.gov/state-offices/illinois/soil-tech-note-4a-soil-structure" },
 ]
 +++
 
@@ -30,5 +31,15 @@ USDA
 : ?
 
 **The Soil Survey Manual**
+USDA
+: ?
+
+
+**Soil Structure and Macropores**
+USDA
+: !!!
+
+
+**Soil Organic Matter**
 USDA
 : ?
