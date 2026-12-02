@@ -9,7 +9,6 @@ site_version = 1
 toc_level = 2
 see_also = [
   { title = "Drawing Vials", href = "https://www.youtube.com/watch?v=pCxzuq1jd8I" },
-  { title = "Intramuscular Injection", href = "https://www.youtube.com/watch?v=WgsgiFy63yc" },
 ]
 +++
 
@@ -22,25 +21,21 @@ see_also = [
 
 # Overview
 
-**Subcutaneous Needles**
+**Subcutaneous Injections**
 SubQ
 : Uses a smaller needle to deliver medication to the fatty layer just under the skin.
-: Injection Sites
-: - Upper Arm
-  - Abdomen
-  - Thigh
 
-**Intramuscular Needles**
+**Intramuscular Injections**
+IM
 : Uses a larger needle to deliver medication to the muscle.
-: Injection Sites
-: - Deltoid
-  - Quad
 
 
-# Supplies
-## Syringes
+> [!NOTE]
+> "Your injection site should be healthy, meaning there should be no redness, swelling, scarring, bruising, or other damage to your skin or the tissue below your skin."[^1]
 
-**VanishPoint Syringe**
-_1 ml_
-: $$25G \times 1"$$
-: $$0.50mm \times 25mm$$
+> [!NOTE]
+> "Change your injection site from one injection to the next, at least 1 in apart. This will keep your skin healthy and help your body absorb the medicine well."[^1]
+
+
+
+[^1]: https://medlineplus.gov/ency/patientinstructions/000430.htm

@@ -8,6 +8,7 @@ see_also = [
   { title = "A Soil Profile", href = "https://www.nrcs.usda.gov/resources/education-and-teaching-materials/a-soil-profile" },
   { title = "Soil and Nutrient Management", href = "https://pressbooks.lib.vt.edu/emgtraining/chapter/2/" },
   { title = "Soil Structure", href = "https://www.nrcs.usda.gov/state-offices/illinois/soil-tech-note-4a-soil-structure" },
+  { title = "MSD", href = "https://msdprojectclear.org/what-we-do/stormwater-management/bmp-toolbox/stormwater-quality/bioretention/" },
 ]
 +++
 
@@ -15,8 +16,29 @@ see_also = [
 
 
 > [!CAUTION]
-> Call _1 (800) DIG-RITE_ to locate underground utilities before modulating the soil.
+> Call _1 (800) DIG-RITE_ to locate underground utilities before digging up soil.
 
+
+
+# TODO
+
+**Types of Soil**
+: ?
+
+**Clay Soil**
+: ?
+
+**Loamy Soil**
+: ?
+
+**Silt**
+: ?
+
+**Sandy Soil**
+: ?
+
+
+# References
 
 **Field Book for Describing and Sampling Soils**
 USDA
@@ -33,12 +55,6 @@ USDA
 **The Soil Survey Manual**
 USDA
 : ?
-
-
-**Soil Structure and Macropores**
-USDA
-: !!!
-
 
 **Soil Organic Matter**
 USDA
