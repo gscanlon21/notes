@@ -45,10 +45,7 @@ document.querySelectorAll("table").forEach(table => {
 		});
 
 		if (includeToday && !data.find(r => r.x === getDate())) {
-			data.push({ 
-				x: getDate(), 
-				y: isBinary ? 0 : data.at(-1).y, 
-			});
+			data.push({ x: getDate(), y: undefined });
 		}
 		
 		return {
