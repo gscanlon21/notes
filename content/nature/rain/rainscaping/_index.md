@@ -12,14 +12,3 @@ see_also = [
 {{ <hidden page={page} section={section} /> }}
 
 
-# Terminology
-
-**Compacted Soil**
-: ?
-
-
-# Overview
-
-**Clay Subsoil**
-: ?
-
