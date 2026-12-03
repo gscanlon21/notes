@@ -129,7 +129,8 @@
 	<aside class="display--none">
 		<div id="chart-options" 
 			 data-type="{{ section?.extra?.chart?.type | default(value=page?.extra?.chart?.type | default(value='line')) }}"
-			 data-count="{{ section?.extra?.chart?.count | default(value=page?.extra?.chart?.count | default(value='10')) }}">
+			 data-count="{{ section?.extra?.chart?.count | default(value=page?.extra?.chart?.count | default(value='10')) }}"
+			 data-include-today="{{ section?.extra?.chart?.include_today | default(value=page?.extra?.chart?.include_today | default(value=0)) }}">
 		</div>
 	</aside>
 

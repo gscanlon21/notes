@@ -1,7 +1,12 @@
 const chartOptions = document.getElementById('chart-options');
 
+const includeToday = parseInt(chartOptions.dataset.includeToday);
+const rowCount = parseInt(chartOptions.dataset.count);
+const chartType = chartOptions.dataset.type;
+
 const parseNumber = (raw, def = 0) => Number(raw?.match(/[-\d.]+/)?.at(0) || def);
 const parseRaw = (row, col) => row.cells[col]?.textContent.trim();
+const getDate = () => new Date().toISOString().split('T')[0];
 
 document.querySelectorAll("table").forEach(table => {
 	const headers = Array.from(table.tHead?.rows[0]?.cells || []).map(c => c.textContent.trim());
@@ -19,8 +24,7 @@ document.querySelectorAll("table").forEach(table => {
     const valueColumns = headers.map((header, index) => ({ header, index })).filter(c =>
 		!nonIndexes.includes(c.index)
 	);
-
-	const rowCount = parseInt(chartOptions.dataset.count);
+	
     const rows = Array.from(table.tBodies[0]?.rows || []).reverse().slice(rowCount * -1);
     const labels = rows.map(row => row.cells[dateIndex].textContent.trim());
 	const title = valueColumns.map(column => column.header).join(", ");
@@ -29,17 +33,26 @@ document.querySelectorAll("table").forEach(table => {
     const datasets = valueColumns.map(column => {
 		const isBinary = rows.every(row => ["0", "1", ""].includes(parseRaw(row, column.index)));
 		const isLine = column.header.includes('(0-9)');
+		const data = rows.map(row => {
+			const raw = parseRaw(row, column.index);
+			const y = parseNumber(raw);
 
+			return {
+				y: raw.includes('<') ? y - 1 : y,
+				x: parseRaw(row, dateIndex),
+				value: raw,
+			};
+		});
+
+		if (includeToday && !data.find(r => r.x === getDate())) {
+			data.push({ 
+				x: getDate(), 
+				y: isBinary ? 0 : data.at(-1).y, 
+			});
+		}
+		
 		return {
-			data: rows.map(row => {
-				const raw = parseRaw(row, column.index);
-				const y = parseNumber(raw);
-				return {
-					y: raw.includes('<') ? y - 1 : y,
-					x: parseRaw(row, dateIndex),
-					value: raw,
-				};
-			}),
+			data: data,
 			borderWidth: 2,
 			label: column.header,
 			type: isLine ? 'line' : undefined,
@@ -93,7 +106,7 @@ document.querySelectorAll("table").forEach(table => {
 
 	Chart.defaults.font.size = 14;
 	new Chart(canvas, {
-		type: chartOptions.dataset.type,
+		type: chartType,
 		data: {
 			labels,
 			datasets: datasets,
