@@ -12,6 +12,7 @@ see_also = []
 
 
 **The biodiversity hypothesis and allergic disease: world allergy organization position statement**
-_[Article](https://www.sciencedirect.com/science/article/pii/S1939455119306313)_
-: ?
+Haahtela et al. 2013
+_[Research Article](https://www.sciencedirect.com/science/article/pii/S1939455119306313)_
+: 
 
