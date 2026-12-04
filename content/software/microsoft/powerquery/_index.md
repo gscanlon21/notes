@@ -16,6 +16,8 @@ see_also = [
 # Snippets
 
 ```header=Remove HTML from Rich Text Column
+{% raw %}
 if [column name] = null then null
 else Text.Combine(Html.Table([column name], {{"Text", ":root"}})[Text], " ")
+{% endraw %}
 ```

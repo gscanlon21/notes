@@ -36,6 +36,10 @@ const debounce = (func, wait) => {
 	};
 }
 
+const root = window.location.pathname.split('/content/')[0];
+const trimmedRoot = root.split('/').filter(x => x).join('/');
+const subPath = trimmedRoot ? `/${trimmedRoot}/content/` : '';
+
 const searchResults = document.getElementById('search-results');
 const searchInput = document.getElementById('search-input');
 const searchClear = document.getElementById('search-clear');
@@ -189,7 +193,7 @@ function formatSearchResultItem(item, terms) {
 	const title = [p2Path, p1Path, ' '].filter(Boolean).join(' / ');
 	
 	return '<div class="search-results__item">'
-		+ `<a href="${item.ref.replace("/content/no/", "/content/")}?search=${searchInput.value}">${title}<b>${item.doc.title}</b></a>`
+		+ `<a href="${item.ref.replace("/no/", subPath)}?search=${searchInput.value}">${title}<b>${item.doc.title}</b></a>`
 		+ (item.doc.description ? `<span> - ${item.doc.description}</span>` : '')
 		+ `<div>${makeTeaser(item.doc.body, terms)}</div>`
 		+ '</div>';
