@@ -15,6 +15,10 @@ see_also = [
 {{ <hidden page={page} section={section} /> }}
 
 
+> [!NOTE]
+> Make sure to mention the type of needles desired when placing an order.
+
+
 # Overview
 
 **Restart Department**
