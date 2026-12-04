@@ -160,11 +160,13 @@ _U+29F7_
 *U+03B8*
 : `θ`
 
+
 # Cooking Symbols
 
 **Degree Sign**
 *U+00B0*
 : `°`
+
 
 # Greek Symbols
 
@@ -192,6 +194,7 @@ _U+29F7_
 *U+03BD*
 : `ν`
 
+
 # Accent Marks
 
 **Latin Small Letter E With Grave**
@@ -213,6 +216,7 @@ _U+29F7_
 **Latin Small Letter N With Tilde**
 *U+00F1*
 : `ñ`
+
 
 # Fractions
 
@@ -240,6 +244,7 @@ _U+29F7_
 *U+00BE*
 : `¾`
 
+
 # Units
 
 **Prime**
@@ -253,6 +258,7 @@ _U+29F7_
 **Greek Small Letter Mu**
 *U+03BC*
 : `μ`
+
 
 # Superscripts
 
@@ -318,6 +324,7 @@ _U+29F7_
 *U+207B + U+00B9*
 : `⁻¹`
 
+
 # Subscripts
 
 ## Numbers
@@ -371,6 +378,7 @@ _U+29F7_
 **Latin Subscript Small Letter J**
 *U+2C7C*
 : `ⱼ`
+
 
 # Arrows
 
@@ -440,6 +448,7 @@ _U+29F7_
 *U+27F7*
 : `⟷`
 
+
 # Spaces
 
 **No-Break Space**
@@ -450,6 +459,7 @@ _U+29F7_
 *U+202F*
 : ` `
 
+
 # Icons
 
 **Black Sun With Rays**
@@ -459,6 +469,7 @@ _U+29F7_
 **Power Symbol**
 *U+23FB*
 : `⏻`
+
 
 # Shapes
 
@@ -533,3 +544,10 @@ _U+29F7_
 **Double Low-Reversed-9 Quotation Mark**
 *U+2E42*
 : `⹂`
+
+
+# Ellipses
+
+**Midline Horizontal Ellipsis**
+_U+22EF_
+: `⋯`

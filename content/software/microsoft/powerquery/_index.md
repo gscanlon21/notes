@@ -13,3 +13,9 @@ see_also = [
 {{ <hidden page={page} section={section} /> }}
 
 
+# Snippets
+
+```header=Remove HTML from Rich Text Column
+if [column name] = null then null
+else Text.Combine(Html.Table([column name], {{"Text", ":root"}})[Text], " ")
+```
