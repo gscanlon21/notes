@@ -53,6 +53,9 @@ NEI
 
 # Conservation
 
+**[FLAP Canada](https://www.flap.org/)**
+: Preventing Bird-Building Collisions Across Canada
+
 **[STL Bird of the Week](https://stlouisaudubon.org/bird-of-the-week/)**
 : A bird of the week for the St. Louis region.
 : > - [x] 
