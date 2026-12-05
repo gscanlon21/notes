@@ -193,8 +193,12 @@ document.addEventListener("selectionchange", () => {
 
 // Navigate to a random page according to what is in the search index.
 document.getElementById("random-page")?.addEventListener("click", () => {
+	const root = window.location.pathname.split('/content/')[0];
+	const trimmedRoot = root.split('/').filter(x => x).join('/');
+	const subPath = trimmedRoot ? `/${trimmedRoot}/content/` : '';
+	
     const pages = Object.keys(window.searchIndex.documentStore.docInfo)
-		.map(url => url.replace("/content/no/", "/content/"))
+		.map(url => url.replace("/no/", subPath))
 		.map(url => new URL(url, window.location.origin))
 		.filter(url => url.pathname.length > 1);
 
