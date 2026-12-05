@@ -32,7 +32,7 @@
 		{% for type in types %}
 			{% if asset is ending_with(pat=type) %}
 				{% if asset is not containing(pat="一一") and asset is not containing(pat="10.") %}
-					{{<macros.render_asset name={name} asset={asset} />}}
+					{{<macros.render_asset name={name} asset={asset} lang={lang} />}}
 				{% endif %}
 			{% endif %}
 		{% endfor %}
@@ -43,7 +43,7 @@
 			{% for type in types %}
 				{% if asset is ending_with(pat=type) %}
 					{% if asset is not containing(pat="一一") and asset is not containing(pat="10.") %}
-						{{<macros.render_asset name={name} asset={asset} />}}
+						{{<macros.render_asset name={name} asset={asset} lang={lang} />}}
 					{% endif %}
 				{% endif %}
 			{% endfor %}
@@ -56,20 +56,13 @@
 {#
     Renders a page's assets.
 #}
-{% component macros.render_asset(name: string, asset: string) %}
+{% component macros.render_asset(name: string, asset: string, lang: string) %}
 <dd class="summary-item asset {{ name }}">
 	{% set filename = asset | split(pat="/") | last | split(pat='\\') | last | split(pat='.')[:-1] | join(sep='.') %}
 	{% set title = filename | replace(from="---", to=" - ") | replace(from="--", to=": ") | replace(from="_", to=" ") | replace(from="一", to="") %}
 	{% set title = title | split(pat="[^") | first %}
-	{% if asset is starting_with(pat="/") %}
-		{% set url = get_url(path=asset) %}
-		<a class="reverse-indent" href="{{ url }}" target="_blank">{{ title | safe }}</a>
-	{% elif asset is not starting_with(pat="/") %}
-		{% set url = get_url(path=current_path ~ asset) %}
-		<a class="reverse-indent" href="{{ url }}" target="_blank">{{ title | safe }}</a>
-	{% else %}
-		<div class="reverse-indent">{{ title | safe }}</div>
-	{% endif %}
+	{% set url = get_url(path=asset, lang=lang) %}
+	<a class="reverse-indent" href="{{ url }}" target="_blank">{{ title | safe }}</a>	
 </dd>
 {% endcomponent macros.render_asset %}
 
