@@ -63,7 +63,7 @@ pre {
 			}
 		}
 
-		&::before {
+		&:not([data-lang="plain"])::before {
 			font-size: $site-font-size * 1.25;
 			content: attr(data-lang) "$";
 			font-weight: 500;
