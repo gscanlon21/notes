@@ -43,7 +43,11 @@ _[Review Article](https://www.cambridge.org/core/journals/renewable-agriculture-
 : "In a sandy loam from an organic dairy farm the number of earthworm burrows and consequently hydraulic conductivity was found to be higher than in a similar soil under conventional management."
 : "In addition to water infiltration at the soil surface, biopores also contribute to water percolation deeper in the soil profile."
 : "Since biopores allow water and solutes to be transported rapidly into deeper soil layers, they potentially have unwanted effects on nutrient leaching."
-: ... _"The distribution of roots in soil is a main determinant in the ability"_
+: "Additionally, biopores are attractive for roots because they provide higher oxygen concentrations in the gaseous phase and higher nutrient concentrations in the solid phase (i.e., the pore wall) as compared to the surrounding soil."
+: "Accordingly, root growth through biopores can facilitate the exploration of water and nutrients stored in the deep bulk soil."
+: "Nonetheless, the effects on subsoil structure generated during the period of increased population size and activity may remain, because biopores may be stable for decades."
+: "Furthermore, food quality parameters (such as C/N-ratio, polyphenol concentration and texture) were found to influence earthworm populations."
+: "Moreover, a high density of biopores could facilitate the acquisition of water and nutrients particularly under conditions of drought, thus contributing to increased cropping system stability, another overall aim of organic agriculture."
 : > - [x] 
   > - [x] 
   > - [x] 
@@ -63,7 +67,8 @@ _[Article](https://www.sciencedirect.com/science/article/abs/pii/S00167061220038
 _[Article](https://link.springer.com/article/10.1007/s11104-022-05406-4)_
 : ?
 
-**use_of_the_biopore_technique_to_improve_soil_quali.pdf**
-_[Article](use_of_the_biopore_technique_to_improve_soil_quali.pdf)_
+**The use of the biopore technique to improve soil quality and the growth of beach Casuarina plants on the reclaimed former tin mine land in Bangka Belitung Islands**
+Nugraha et al., 2024
+_[Research Article](一Use_of_the_Biopore_Technique_to_Improve_Soil_Quality.pdf)_
 : ?
 

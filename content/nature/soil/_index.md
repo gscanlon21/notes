@@ -19,14 +19,16 @@ see_also = [
 > Call _1 (800) DIG-RITE_ to locate underground utilities before digging up soil.
 
 
+# Overview
 
-# TODO
+## Types of Soil
 
-**Types of Soil**
+**Histosols**
 : ?
 
-**Clay Soil**
-: ?
+**Clay Soils**
+: Tend to compact easily and form less permeable layers with poor drainage. 
+: Have a higher capacity to retain nutrient cations and are more fertile.
 
 **Loamy Soil**
 : ?
@@ -36,6 +38,20 @@ see_also = [
 
 **Sandy Soil**
 : ?
+
+
+## Soil Phases
+
+**Solid Phase**
+Soil Matrix
+: The solid organic and inorganic components that make up soil.
+
+**Liquid Phase**
+: The thin, spread-out, layer of liquid (usually water) that makes permeates through the soil.
+
+**Gaseous Phase**
+: The thin, spread-out, layer of gas that makes permeates through the soil.
+
 
 
 # References
@@ -59,3 +75,12 @@ USDA
 **Soil Organic Matter**
 USDA
 : ?
+
+
+# Research
+
+**The Influence of Soil Decompaction and Amendments on Soil Quality**
+_[Research Article](https://auf.isa-arbor.com/content/49/4/179)_
+: "One of the disadvantages of vertical mulching is that although this process ameliorates compaction in each hole, the bulk soil between the holes remains largely compacted."
+: "Other researchers indicate vertical mulching to be more effective as a means of decompacting soil and improving soil microbial activity and plant quality when combined with fertilizer-based soil amendments, which was not undertaken in this study."
+: "A woodchip mulch layer was the most effective of the individual treatments and the most cost effective."
