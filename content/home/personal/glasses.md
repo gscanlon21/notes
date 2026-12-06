@@ -12,6 +12,12 @@ see_also = []
 
 
 
+> [!TIP]
+> Wrap some tape around the ends of the frame so they hold tightly against your head.
+>> Loose Glasses
+
+
+
 # Cleanser
 Mix dawn dish soap with warm water. Spray on the lens and rinse off with warm water. Dry with a clean microfiber cloth.
 

@@ -99,10 +99,13 @@ pre {
 	}
 
 	&[data-footer]::after {
+		margin-inline: $base-padding * 1.2;
+		margin-block: $base-padding * 0.1;
 		font-size: $site-font-size * 0.75;
+		color: color(--color-text, 0.75);
 		content: attr(data-footer);
 		font-weight: 500;
-		order: 2;
+		float: right;
 	}
 }
 
