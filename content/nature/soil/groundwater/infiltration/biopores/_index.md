@@ -16,8 +16,8 @@ see_also = []
 
 # Terminology
 
-**Dicotyledons**
-: ?
+**Soil Matrix**
+: The solid phase of soil.
 
 
 # Overview
@@ -39,7 +39,11 @@ see_also = []
 Kautz 2014
 _[Review Article](https://www.cambridge.org/core/journals/renewable-agriculture-and-food-systems/article/research-on-subsoil-biopores-and-their-functions-in-organically-managed-soils-a-review/A72F0E0E7B86FE904A5EC5EE37F6D6C9)_
 : "Biopores contribute to air transport through the soil, increase water infiltration, reduce water runoff and soil erosion, serve as preferential pathways for root elongation and can facilitate the acquisition of water and nutrients from the subsoil."
-: ... _"In recent times, biopores have attracted the attention of agronomists who focus on"_
+: "A single pore of 3 mm diameter can contribute more to water infiltration rate than the infiltration through the soil matrix in a 30 cm diameter area."
+: "In a sandy loam from an organic dairy farm the number of earthworm burrows and consequently hydraulic conductivity was found to be higher than in a similar soil under conventional management."
+: "In addition to water infiltration at the soil surface, biopores also contribute to water percolation deeper in the soil profile."
+: "Since biopores allow water and solutes to be transported rapidly into deeper soil layers, they potentially have unwanted effects on nutrient leaching."
+: ... _"The distribution of roots in soil is a main determinant in the ability"_
 : > - [x] 
   > - [x] 
   > - [x] 
