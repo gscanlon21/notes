@@ -11,8 +11,28 @@ see_also = []
 
 
 > [!NOTE]
-> Painted Crosswalks? Canopy Cover? Sidewalks? 
+> Painted Crosswalks? Canopy Cover? Sidewalks? Shade!
 
+
+# Terminology
+
+**Conspecifics**
+: Two or more organisms of the same species.
+
+**Coreopsis**
+: ?
+
+**Inflorescences**
+: ?
+
+**Pollinator Assemblage**
+: ?
+
+**Heteroscedasticity**
+: ?
+
+
+# Research
 
 **Road verges are corridors and roads barriers for the movement of flower-visiting insects**
 _[Article](https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.05847)_
@@ -32,14 +52,23 @@ _[Article](https://environment.fhwa.dot.gov/Env_topics/ecosystems/Pollinators_Ro
 : ?
 
 **Roads pose a significant barrier to bee movement, mediated by road size, traffic and bee identity**
+Fitch & Vaidya, 2021
 _[Research Article](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2664.13884)_
+: "Road width was the best predictor of pigment transfer, with a smaller effect of traffic volume."
+: "We calculated a community-weighted mean ITD per observation by multiplying the number of visits from each species by its ITD, summing these values and dividing by the total number of visits. We then performed linear regression of community-weighted mean ITD against plant species."
+: "The mean body size of visitors to coreopsis was significantly smaller than that of visitors to monarda, suggesting that smaller bees are more limited by roads."
 : "For coreopsis, the effect of bike paths on pigment transfer appeared similar to the effect of roads, while for monarda plant location relative to the bike path appeared to have no effect on pigment transfer, though sample size was small in both cases (N = 5 for coreopsis, N = 3 for monarda."
+: "For coreopsis, even narrow cycling paths impeded pigment transfer, though pedestrian-only paths and sidewalks appeared not to (Figure 1)."
+: "Mean body size of bees visiting coreopsis was significantly smaller than that of bees visiting monarda."
+: "The fact that ‘along’ coreopsis plants oriented downstream from pigment-added plants (i.e. in the direction of vehicle travel) received more pigment than plants located upstream suggests that traffic-induced airflow may influence small bee movement alongside roads."
+: "Our results are consistent with findings from Franzén et al. (2009) that only 10% of marked individuals of a solitary bee, Andrena hattorfiona, crossed a road <10-m wide, even though it was unpaved."
+: "In addition, bees may use road and path edges as navigational aids (Menzel et al., 2019), and, as our research suggests, traffic-induced patterns of airflow may channel bees’ flight along roadsides."
 : > - [x] 
   > - [x] 
   > - [x] 
   > - [x] 
   > - [x] 
-  
+
 **Roadside habitat: Boon or bane for pollinating insects?**
 _[Article](https://westerntransportationinstitute.org/wp-content/uploads/2024/01/20240114_Roadside_Habitat_Pollinators_BioScience.pdf)_
 : ?
@@ -52,3 +81,38 @@ _[Article](https://www.wettropics.gov.au/__data/assets/pdf_file/0016/2221045/Roa
 _[Article](https://link.springer.com/article/10.1007/s10980-024-02002-y)_
 : ?
 
+**Does body size predict the buzz-pollination frequencies used by bees?**
+_[Article](https://onlinelibrary.wiley.com/doi/10.1002/ece3.5092)_
+: Has intertegular distances.
+: > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x] 
+
+**Bee foraging ranges and their relationship to body size**
+_[Article](https://pubmed.ncbi.nlm.nih.gov/17483965/)_
+: ?
+: > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x] 
+
+**Guidance of Navigating Honeybees by Learned Elongated Ground Structures**
+_[Article](https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2018.00322/full)_
+: ?
+: > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x] 
+
+**Small local population sizes and high habitat patch fidelity in a specialised solitary bee**
+_[Article](https://link.springer.com/article/10.1007/s10841-007-9123-4)_
+: ?
+: > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x] 
