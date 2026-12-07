@@ -9,3 +9,17 @@ see_also = []
 
 {{ <hidden page={page} section={section} /> }}
 
+
+**Warm Temperatures Reduce Flower Attractiveness and Bumblebee Foraging**
+_[Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC8226554/)_
+: ?
+
+**Global warming impairs the olfactory floral signaling in strawberry**
+_[Article](https://link.springer.com/article/10.1186/s12870-023-04564-6)_
+: ?
+
+**Floral Volatiles: A Promising Method to Access the Rare Nocturnal and Crepuscular Bees**
+_[Article](https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2021.676743/full)_
+: ?
+
+

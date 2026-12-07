@@ -81,6 +81,15 @@ USDA
 
 **The Influence of Soil Decompaction and Amendments on Soil Quality**
 _[Research Article](https://auf.isa-arbor.com/content/49/4/179)_
+: "Two techniques for decompacting soils (air spading and vertical mulching) were evaluated alone and in combination with the soil amendment biochar and/or a woodchip mulch."
+: "Effects on soil quality (bulk density, organic matter, vegetation ground cover, cotton strip degradation, root dry mass, and earthworm counts) were monitored over 5 years."
 : "One of the disadvantages of vertical mulching is that although this process ameliorates compaction in each hole, the bulk soil between the holes remains largely compacted."
-: "Other researchers indicate vertical mulching to be more effective as a means of decompacting soil and improving soil microbial activity and plant quality when combined with fertilizer-based soil amendments, which was not undertaken in this study."
+: "Air spading (treatment 3), vertical mulching with native soil backfill (treatment 7), and vertical mulching with biochar amended backfill (treatment 8) had no significant effect on worm counts compared to the non-decompacted control soil at years 3 and 5."
 : "A woodchip mulch layer was the most effective of the individual treatments and the most cost effective."
+: _Effects of vertical mulching with organic composting matter backfill on earthworm abundance?_
+: > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x] 
+
