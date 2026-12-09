@@ -100,8 +100,9 @@ _[Article](https://pubmed.ncbi.nlm.nih.gov/17483965/)_
   > - [x] 
 
 **Guidance of Navigating Honeybees by Learned Elongated Ground Structures**
-_[Article](https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2018.00322/full)_
-: ?
+Menzel et al., 2019
+_[Research Article](https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2018.00322/full)_
+: Bees may use road and path edges as navigational aids.
 : > - [x] 
   > - [x] 
   > - [x] 
