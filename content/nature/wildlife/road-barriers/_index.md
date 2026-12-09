@@ -35,21 +35,14 @@ see_also = []
 # Research
 
 **Road verges are corridors and roads barriers for the movement of flower-visiting insects**
-_[Article](https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.05847)_
+Dániel-Ferreira et al., 2021
+_[Research Article](https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.05847)_
 : "To study this, we mimicked pollen transfer between flowers by applying fluorescent dye to experimentally placed flowers in high and low quality road verges on both sides of roads that varied in traffic intensity."
 : > - [x] 
   > - [x] 
   > - [x] 
   > - [x] 
   > - [x] 
-
-**Roads are partial barriers to foraging solitary bees in an urban landscape**
-_[Article](https://link.springer.com/article/10.1007/s00442-024-05652-6)_
-: ?
-
-**Pollinators and Roadsides: Best Management Practices for Managers and Decision Makers**
-_[Article](https://environment.fhwa.dot.gov/Env_topics/ecosystems/Pollinators_Roadsides/BMPs_pollinators_roadsides.aspx)_
-: ?
 
 **Roads pose a significant barrier to bee movement, mediated by road size, traffic and bee identity**
 Fitch & Vaidya, 2021
@@ -78,11 +71,13 @@ _[Article](https://www.wettropics.gov.au/__data/assets/pdf_file/0016/2221045/Roa
 : ?
 
 **Canopy cover has divergent effects on movement of closely related bumble bees in managed conifer forest landscapes**
+Zitomer et al., 2025
 _[Article](https://link.springer.com/article/10.1007/s10980-024-02002-y)_
 : ?
 
 **Does body size predict the buzz-pollination frequencies used by bees?**
-_[Article](https://onlinelibrary.wiley.com/doi/10.1002/ece3.5092)_
+De Luca et al., 2019
+_[Research Article](https://onlinelibrary.wiley.com/doi/10.1002/ece3.5092)_
 : Has intertegular distances.
 : > - [x] 
   > - [x] 
@@ -91,7 +86,8 @@ _[Article](https://onlinelibrary.wiley.com/doi/10.1002/ece3.5092)_
   > - [x] 
 
 **Bee foraging ranges and their relationship to body size**
-_[Article](https://pubmed.ncbi.nlm.nih.gov/17483965/)_
+Greenleaf et al., 2007
+_[Research Article](一Bee_foraging_ranges_and_their_relationship_to_body_size.pdf)_
 : ?
 : > - [x] 
   > - [x] 
@@ -110,7 +106,8 @@ _[Research Article](https://www.frontiersin.org/journals/behavioral-neuroscience
   > - [x] 
 
 **Small local population sizes and high habitat patch fidelity in a specialised solitary bee**
-_[Article](https://link.springer.com/article/10.1007/s10841-007-9123-4)_
+Franzén et al., 2007
+_[Research Article](https://link.springer.com/article/10.1007/s10841-007-9123-4)_
 : ?
 : > - [x] 
   > - [x] 
@@ -119,6 +116,16 @@ _[Article](https://link.springer.com/article/10.1007/s10841-007-9123-4)_
   > - [x] 
 
 **Urban indicators are linked to certain pollination-related plant and floral traits in traffic-exposed green spaces**
+Nylund et al., 2026
 _[Article](https://link.springer.com/article/10.1007/s11252-026-02006-3)_
 : ?
 
+**Roads are partial barriers to foraging solitary bees in an urban landscape**
+Markovits et al., 2024
+_[Student Research](https://link.springer.com/article/10.1007/s00442-024-05652-6)_
+: ?
+
+**Pollinators and Roadsides: Best Management Practices for Managers and Decision Makers**
+U.S. Department of Transportation
+_[Environmental Review](https://environment.fhwa.dot.gov/Env_topics/ecosystems/Pollinators_Roadsides/BMPs_pollinators_roadsides.aspx)_
+: ?

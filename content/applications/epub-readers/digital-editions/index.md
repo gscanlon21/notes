@@ -1,6 +1,6 @@
 +++
-title = "Epub Viewers"
-sort_by = "weight"
+title = "Adobe Digital Editions"
+description = ""
 
 [extra]
 updated = 2027-01-01
@@ -10,3 +10,4 @@ see_also = []
 +++
 
 {{ <hidden page={page} section={section} /> }}
+
