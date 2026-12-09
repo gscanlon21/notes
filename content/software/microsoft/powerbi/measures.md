@@ -18,8 +18,11 @@ see_also = []
 
 # Samples
 
-**Total Applications**
-: `Total Applications = COUNTROWS('table_name')`
+**Total Items**
+: `Total Items = COUNTROWS('table_name')`
+
+**Total Filtered Items**
+: `Total Items = CALCULATE(COUNTROWS('table_name'), 'table_name'[Active] = TRUE())`
 
 **Distinct Applications**
-: `Total Applications = DISTINCTCOUNT('table_name'[Column Name])`
+: `Total Items = DISTINCTCOUNT('table_name'[Column Name])`

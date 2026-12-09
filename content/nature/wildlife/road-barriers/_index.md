@@ -116,3 +116,8 @@ _[Article](https://link.springer.com/article/10.1007/s10841-007-9123-4)_
   > - [x] 
   > - [x] 
   > - [x] 
+
+**Urban indicators are linked to certain pollination-related plant and floral traits in traffic-exposed green spaces**
+_[Article](https://link.springer.com/article/10.1007/s11252-026-02006-3)_
+: ?
+

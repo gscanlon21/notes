@@ -1,39 +1,39 @@
 // Site footer
 #footer {
-	display: flex;
-	position: relative;
-	align-self: center;
-	width: calc(100% - 2em);
-	flex-wrap: wrap-reverse;
-	column-gap: $base-padding;
-	max-width: $body-width-max;
-	margin-inline: $base-padding;
-	padding-block-start: $base-padding;
+	border-top: 2px solid color(--color-text, 0.75);
 	margin-block-start: $base-padding * 2;
-	border-top: 2px solid color(--color-text);
-
+	padding-block-start: $base-padding;
+	margin-inline: $base-padding;
+	max-width: $body-width-max;
+	column-gap: $base-padding;
+	flex-wrap: wrap-reverse;
+	width: calc(100% - 2em);
+	align-self: center;
+	position: relative;
+	display: flex;
+	
 	> .footer-item {
-		flex: 1;
-		display: flex;
 		justify-content: center;
-
+		display: flex;
+		flex: 1;
+		
 		&.fixed {
-			left: 0;
-			right: 0;
-			z-index: 0;
-			margin: auto;
-			position: fixed;
-			width: max-content;
 			bottom: $base-padding;
-
+			width: max-content;
+			position: fixed;
+			margin: auto;
+			z-index: 0;
+			right: 0;
+			left: 0;
+			
 			&.left {
+				transform: translateX(calc(calc(var(--body-width) / -2) - 50%));
 				padding-inline-end: $base-padding / 2;
-				transform: translateX(calc(calc(var(--body-width) / -2) - 50%))
 			}
 
 			&.right {
+				transform: translateX(calc(calc(var(--body-width) / 2) + 50%));
 				padding-inline-start: $base-padding / 2;
-				transform: translateX(calc(calc(var(--body-width) / 2) + 50%))
 			}
 
 			@media (max-width: calc(#{$body-width-max} - #{$breakpoint-buffer})) {
@@ -45,6 +45,6 @@
 
 // Tera Context
 #templating-context {
-	margin-inline: $base-padding;
 	margin-block-start: $base-padding;
+	margin-inline: $base-padding;
 }
