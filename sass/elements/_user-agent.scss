@@ -83,6 +83,12 @@ a {
 	&.unstyle {
 		color: unset
 	}
+
+	&[href^="copy:"] {
+		text-decoration-style: dashed;
+		text-decoration-line: none;
+		color: unset;
+	}
 }
 
 em {

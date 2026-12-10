@@ -43,10 +43,11 @@ see_also = []
 
 # Research
 
-**Road verges are corridors and roads barriers for the movement of flower-visiting insects**
+[**Road verges are corridors and roads barriers for the movement of flower-visiting insects**](copy:10.1111/ecog.05847)
 Dániel-Ferreira et al., 2021
 _[Research Article](https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.05847)_
 : "To study this, we mimicked pollen transfer between flowers by applying fluorescent dye to experimentally placed flowers in high and low quality road verges on both sides of roads that varied in traffic intensity."
+: "The number of flower heads in all plant groups was maintained as constant as possible, either by 1) having several potted plants that in total had around 30 flower heads, or by 2) cutting off extra flower heads when one potted plant had too many (mean flower heads/group = 31.42, median = 30, min = 18, max = 57)."
 : > - [x] 
   > - [x] 
   > - [x] 

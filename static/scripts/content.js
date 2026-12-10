@@ -59,13 +59,30 @@ for (const element of Array.from(document.getElementsByTagName('code'))) {
 
 // Copy code elements when they are clicked. Flash the background.
 for (const element of Array.from(document.getElementsByTagName('code'))) {
-	element.addEventListener('click', () => {
-		navigator.clipboard.writeText(element.innerText.trim()).then(() => {
-			element.classList.remove('copied');
-			requestAnimationFrame(() => {
-				element.classList.add('copied');
+	if (element.parentElement.tagName !== 'A') {
+		element.addEventListener('click', () => {
+			navigator.clipboard.writeText(element.innerText.trim()).then(() => {
+				element.classList.remove('copied');
+				requestAnimationFrame(() => {
+					element.classList.add('copied');
+				});
 			});
 		});
+	}
+}
+
+// Copy scheme links.
+for (const element of Array.from(document.getElementsByTagName('a'))) {
+	element.addEventListener('click', (e) => {
+		if (element.href.startsWith('copy:')) {
+			e.preventDefault();
+			navigator.clipboard.writeText(element.href.replace('copy:', '')).then(() => {
+				element.children[0].classList.remove('copied');
+				requestAnimationFrame(() => {
+					element.children[0].classList.add('copied');
+				});
+			});
+		}
 	});
 }
 
