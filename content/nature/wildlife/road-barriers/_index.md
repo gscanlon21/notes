@@ -43,7 +43,7 @@ see_also = []
 
 # Research
 
-[**Road verges are corridors and roads barriers for the movement of flower-visiting insects**](copy:10.1111/ecog.05847)
+**[Road verges are corridors and roads barriers for the movement of flower-visiting insects](copy:10.1111/ecog.05847)**
 Dániel-Ferreira et al., 2021
 _[Research Article](https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.05847)_
 : "To study this, we mimicked pollen transfer between flowers by applying fluorescent dye to experimentally placed flowers in high and low quality road verges on both sides of roads that varied in traffic intensity."
@@ -54,7 +54,7 @@ _[Research Article](https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog
   > - [x] 
   > - [x] 
 
-**Roads pose a significant barrier to bee movement, mediated by road size, traffic and bee identity**
+**[Roads pose a significant barrier to bee movement, mediated by road size, traffic and bee identity](copy:10.1111/1365-2664.13884)**
 Fitch & Vaidya, 2021
 _[Research Article](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2664.13884)_
 : "Road width was the best predictor of pigment transfer, with a smaller effect of traffic volume."
