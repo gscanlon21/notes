@@ -18,18 +18,18 @@ see_also = [
 # Root
 
 ```powershell, header=Serve
-cd "C:\code\notes"; zola serve --debounce 1000;
+cd \code\notes; zola serve --debounce 1000;
 ```
 
 ```powershell, header=Build and Serve
-cd "C:\code\notes\content\submodule"; Get-ChildItem -Directory -Exclude '_*' | ForEach-Object { zola --root $_.FullName build; }; cd "C:\code\notes"; zola serve --debounce 1000;
+cd \code\notes\content\submodule; Get-ChildItem -Directory -Exclude '_*' | ForEach-Object { zola --root $_.FullName build; }; cd "C:\code\notes"; zola serve --debounce 1000;
 ```
 
 
 # Subsections
 
 ```powershell, header=Build Subsections
-cd "C:\code\notes\content\submodule"; Get-ChildItem -Directory -Exclude '_*' | ForEach-Object { zola --root $_.FullName build; };
+cd \code\notes\content\submodule; Get-ChildItem -Directory -Exclude '_*' | ForEach-Object { zola --root $_.FullName build; };
 ```
 
 ```bash, header=Build Subsections
@@ -40,11 +40,9 @@ cd /mnt/c/code/notes/content/submodule && for dir in */; do sudo zola --root "$P
 # Git
 
 ```powershell, header=Pull
-cd C:\code\notes\content\submodule; git checkout main; git pull origin main;
-cd \code\notes; git submodule update --remote --merge;
+cd \code\notes; git submodule update --remote --merge; git pull origin main;
 ```
 
 ```powershell, header=Push
-cd C:\code\notes\content\submodule; git add -A; git commit -m "s"; git push;
-cd \code\notes; git add -A; git commit -m "s"; git push;
+cd \code\notes\content\submodule; git add -A; git commit -m "s"; git push origin main; cd \code\notes; git add -A; git commit -m "s"; git push origin main;
 ```
