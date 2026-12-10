@@ -40,7 +40,7 @@ cd /mnt/c/code/notes/content/submodule && for dir in */; do sudo zola --root "$P
 # Git
 
 ```powershell, header=Pull
-cd C:\code\notes\content\submodule; git checkout main; git pull;
+cd C:\code\notes\content\submodule; git checkout main; git pull origin main;
 cd \code\notes; git submodule update --remote --merge;
 ```
 

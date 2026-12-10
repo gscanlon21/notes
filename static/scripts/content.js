@@ -61,7 +61,8 @@ for (const element of Array.from(document.getElementsByTagName('code'))) {
 for (const element of Array.from(document.getElementsByTagName('code'))) {
 	if (element.parentElement.tagName !== 'A') {
 		element.addEventListener('click', () => {
-			navigator.clipboard.writeText(element.innerText.trim()).then(() => {
+			const copyText = `${element.innerText.trim()}\n`;
+			navigator.clipboard.writeText(copyText).then(() => {
 				element.classList.remove('copied');
 				requestAnimationFrame(() => {
 					element.classList.add('copied');
