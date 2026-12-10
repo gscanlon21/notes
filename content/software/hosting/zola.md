@@ -36,3 +36,15 @@ cd "C:\code\notes\content\submodule"; Get-ChildItem -Directory -Exclude '_*' | F
 cd /mnt/c/code/notes/content/submodule && for dir in */; do sudo zola --root "$PWD/$dir" build; done
 ```
 
+
+# Git
+
+```powershell, header=Pull
+cd C:\code\notes\content\submodule; git checkout main; git pull;
+cd \code\notes; git submodule update --remote --merge;
+```
+
+```powershell, header=Push
+cd C:\code\notes\content\submodule; git add -A; git commit -m "s"; git push;
+cd \code\notes; git add -A; git commit -m "s"; git push;
+```
