@@ -31,6 +31,15 @@ see_also = []
 **Heteroscedasticity**
 : ?
 
+**Connectivity**
+: How a landscape facilitates or impedes the movement among populations.
+
+**Structural Connectivity**
+: Relates the landscape's physical features to organismal movement.
+
+**Functional Connectivity**
+: Relates an organism's behaviors to how well they move among their landscapes.
+
 
 # Research
 
@@ -63,16 +72,18 @@ _[Research Article](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111
   > - [x] 
 
 **Roadside habitat: Boon or bane for pollinating insects?**
-_[Article](https://westerntransportationinstitute.org/wp-content/uploads/2024/01/20240114_Roadside_Habitat_Pollinators_BioScience.pdf)_
+Meinzen et al., 2024
+_[Review Article](https://westerntransportationinstitute.org/wp-content/uploads/2024/01/20240114_Roadside_Habitat_Pollinators_BioScience.pdf)_
 : ?
 
-**Roads in Rainforest**
-_[Article](https://www.wettropics.gov.au/__data/assets/pdf_file/0016/2221045/RoadsInRainforest_ScienceBehindTheGuidelines.pdf)_
+**Roads in Rainforest: Science Behind the Guidelines**
+Goosem et al., 2010
+_[Environmental Review](https://www.wettropics.gov.au/__data/assets/pdf_file/0016/2221045/RoadsInRainforest_ScienceBehindTheGuidelines.pdf)_
 : ?
 
 **Canopy cover has divergent effects on movement of closely related bumble bees in managed conifer forest landscapes**
 Zitomer et al., 2025
-_[Article](https://link.springer.com/article/10.1007/s10980-024-02002-y)_
+_[Research Article](https://link.springer.com/article/10.1007/s10980-024-02002-y)_
 : ?
 
 **Does body size predict the buzz-pollination frequencies used by bees?**
@@ -117,7 +128,12 @@ _[Research Article](https://link.springer.com/article/10.1007/s10841-007-9123-4)
 
 **Urban indicators are linked to certain pollination-related plant and floral traits in traffic-exposed green spaces**
 Nylund et al., 2026
-_[Article](https://link.springer.com/article/10.1007/s11252-026-02006-3)_
+_[Research Article](https://link.springer.com/article/10.1007/s11252-026-02006-3)_
+: ?
+
+**Roads may act as barriers to flying insects: species composition of bees and wasps differs on two sides of a large highway**
+Andersson et al., 2017
+_[Research Article](https://www.sciencedirect.com/org/science/article/pii/S1314694717000215)_
 : ?
 
 **Roads are partial barriers to foraging solitary bees in an urban landscape**
