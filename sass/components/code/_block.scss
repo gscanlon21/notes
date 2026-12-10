@@ -35,11 +35,16 @@ pre {
 			&:only-child {
 				width: auto;
 			}
+
+			& > span:last-child {
+				padding-inline-end: $base-padding;
+			}
 		}
 		
 		&[data-header] {
 			& > span {
 				&:first-child {
+					border-top-color: color(--color-code, 0.5);
 					padding-block-start: $base-padding * 0.7;
 					margin-block-start: $base-padding * 0.3;
 					border-top-style: solid;

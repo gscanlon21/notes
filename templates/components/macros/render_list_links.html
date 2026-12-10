@@ -10,12 +10,8 @@
 	{% if item.extra.in_sitemap | default(value=true) or show_localhost %}
         {% if item.relative_path == current_path %}
             <li class="current">{{ item.title | trim_start(pat="一") }}</li>
-        {#{% elif item.description %}
-            <li>
-				<a href="{{ get_url(path="@/" ~ item.relative_path) }}">{{ item.title | trim_start(pat="一") }}
-					<ul><li>{{ item.description }}</li></ul>
-				</a>
-			</li>#}
+        {% elif item.extra.subtitle | default(value="") is starting_with(pat="10.") %}
+            <li><a href="{{ get_url(path="@/" ~ item.relative_path) }}">{{ item.extra.subtitle }}<br>{{ item.title | trim_start(pat="一") }}</a></li>
 		{% else %}
 			<li><a href="{{ get_url(path="@/" ~ item.relative_path) }}">{{ item.title | trim_start(pat="一") }}</a></li>
         {% endif %}
