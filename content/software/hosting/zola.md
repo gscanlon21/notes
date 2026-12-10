@@ -22,14 +22,14 @@ cd "C:\code\notes"; zola serve --debounce 1000;
 ```
 
 ```powershell, header=Build and Serve
-cd "C:\code\notes\content\submodule"; Get-ChildItem -Directory | ForEach-Object { zola --root $_.FullName build; }; cd "C:\code\notes"; zola serve --debounce 1000;
+cd "C:\code\notes\content\submodule"; Get-ChildItem -Directory -Exclude '_*' | ForEach-Object { zola --root $_.FullName build; }; cd "C:\code\notes"; zola serve --debounce 1000;
 ```
 
 
 # Subsections
 
 ```powershell, header=Build Subsections
-cd "C:\code\notes\content\submodule"; Get-ChildItem -Directory | ForEach-Object { zola --root $_.FullName build; };
+cd "C:\code\notes\content\submodule"; Get-ChildItem -Directory -Exclude '_*' | ForEach-Object { zola --root $_.FullName build; };
 ```
 
 ```bash, header=Build Subsections
