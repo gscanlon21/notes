@@ -23,6 +23,7 @@
 </summary>
 
 ![{{ title | replace(from="^", to="") }}]({{ file | replace(from="/", to="") }})
+{{ body | default(value="") }}
 </details>
 {% if inline %}</dd>{% endif %}
 {% endcomponent image %}
