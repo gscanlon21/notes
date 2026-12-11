@@ -4,11 +4,12 @@ pre {
 	background-color: unset !important;
 
 	& > code {
-		scrollbar-color: color(--color-scrollbar, .5) color(--color-scrollbar-bg);
+		scrollbar-color: color(--color-scrollbar, 0.5) color(--color-scrollbar-bg);
 		background-color: color(--color-code-bg, 1) !important;
-		border: .2em solid color(--color-code-bg, .5);
-		padding-block-start: $site-padding * .5;
-		padding-block-end: $site-padding * .5;
+		border-color: color(--color-code-bg, 0.75);
+		padding-block-start: $site-padding * 0.5;
+		padding-block-end: $site-padding * 0.5;
+		border-width: $base-padding * 0.2;
 		font-size: $site-font-size * 1.1;
 		padding-inline: $site-padding;
 		background-attachment: local;
@@ -17,6 +18,7 @@ pre {
 		align-items: baseline;
 		align-content: start;
 		scrollbar-width: 1em;
+		border-style: solid;
 		position: relative;
 		margin-inline: 0;
 		overflow-x: auto;
@@ -77,6 +79,7 @@ pre {
 
 		@media (prefers-color-scheme: dark) {
 			background-color: color(--color-code-bg, 0.25) !important;
+			border-color: color(--color-code-bg, 0.5);
 		}
 	}
 
