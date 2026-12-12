@@ -62,7 +62,7 @@ for (const element of Array.from(document.getElementsByTagName('code'))) {
 	if (element.parentElement.tagName !== 'A') {
 		element.addEventListener('click', () => {
 			const innerText = element.innerText.trim();
-			const copyText = innerText.length > 1 ? `${element.innerText.trim()}\n` : innerText;
+			const copyText = innerText.length > 9 ? `${innerText}\n` : innerText;
 			navigator.clipboard.writeText(copyText).then(() => {
 				element.classList.remove('copied');
 				requestAnimationFrame(() => {
