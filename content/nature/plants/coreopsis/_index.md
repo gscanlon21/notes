@@ -12,5 +12,12 @@ see_also = []
 {{ <hidden page={page} section={section} /> }}
 
 **Pollinator cultivar choice: An assessment of season-long pollinator visitation among coreopsis, aster, and salvia cultivars**
-_[Article](https://www.frontiersin.org/journals/sustainable-cities/articles/10.3389/frsc.2022.988966/full)_
-: ?
+Braman et al., 2022
+_[Research Article](https://www.frontiersin.org/journals/sustainable-cities/articles/10.3389/frsc.2022.988966/full)_
+: "The most frequent visitors to coreopsis were the small bees with over 77% of visitors falling into this category."
+: > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x]
+   
