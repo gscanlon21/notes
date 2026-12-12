@@ -36,6 +36,9 @@ _[Article](https://jcp.bmj.com/content/45/4/328)_
 _[Article](https://www.degruyterbrill.com/document/doi/10.1515/cclm-2022-0523/html)_
 : ?
 
+**Provider “B”-ware: Using Methylmalonic Acid Levels to Diagnose B12-deficiency Neuropathy (P6-4.005)**
+_[Article](https://www.neurology.org/doi/10.1212/WNL.0000000000208306)_
+: ?
 
 
 # Thrombocytopenia

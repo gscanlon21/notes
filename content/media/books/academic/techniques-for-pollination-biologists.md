@@ -13,1100 +13,412 @@ see_also = []
 {{ <hidden page={page} section={section} /> }}
 
 
+# Terminology
+
+**_Coreopsis verticillata_**
+: ?
+
+
+
 # Table of Contents
 
-**1**
-1
-: `Introduction`
-
-**2**
-11
-: `Plants`
-
-**A**
-11
-: `Collecting and Preserving Plants`
-
-**B**
-12
-: `Marking or Tagging Plants`
-
-**C**
-13
-: `Preventing Visitation`
-
-**D**
-19
-: `Abiotic Pollination`
-
-**1**
-19
-: `Hydrophily`
-
-**2**
-20
-: `Anemophily`
-
-**E**
-22
-: `Flowering Phenology`
-
-**F**
-29
-: `Seeds`
-
-**1**
-29
-: `Seed Predation`
-
-**2**
-30
-: `Seed Viability`
-
-**G**
-33
-: `Suggestions for Planning Studies`
-
-**3**
-35
-: `Flowers`
-
-**A**
-35
-: `Marking or Tagging Flowers`
-
-**B**
-37
-: `Preventing Visitation`
-
-**C**
-39
-: `Morphological Measurements`
-
-**1**
-39
-: `Floral Measurements And Intercorrelations`
-
-**a**
-41
-: `Corolla tubes`
-
-**b**
-42
-: `Other floral measurements`
-
-**c**
-44
-: `Flower orientation`
-
-**2**
-45
-: `Inflorescence Structure`
-
-**3**
-46
-: `Energy Content`
-
-**D**
-47
-: `Floral Fragrance`
-
-**E**
-57
-: `Flower Color`
-
-**1**
-58
-: `Visual Appearance to Humans`
-
-**2**
-58
-: `Measuring Visible Light Reflectance Levels`
-
-**3**
-59
-: `Measuring Spectral Reflectance`
-
-**4**
-63
-: `Ultraviolet Reflectance Patterns`
-
-**F**
-65
-: `Gynoecium`
-
-**1**
-65
-: `Stigma Secretions`
-
-**2**
-67
-: `Stigma Receptivity`
-
-**3**
-71
-: `Techniques for Observing Ovules`
-
-**4**
-75
-: `Ovule Viability`
-
-**G**
-75
-: `Suggestions for Planning Studies`
-
-**4**
-77
-: `Pollen`
-
-**A**
-78
-: `Pollen Identification`
-
-**1**
-79
-: `Preparing Pollen for Viewing`
-
-**a**
-79
-: `Light microscopy`
-
-**i**
-79
-: `Acetolysis`
-
-**ii**
-83
-: `Glycerin (Glycerol) jelly slides`
-
-**iii**
-84
-: `Hoyer's medium`
-
-**iv**
-85
-: `Polyvinyl lactophenol mounting medium`
-
-**b**
-85
-: `Scanning electron microscopy`
-
-**c**
-89
-: `Transmission electron microscopy`
-
-**B**
-89
-: `Pollen Size`
-
-**C**
-90
-: `Collecting Pollen`
-
-**1**
-91
-: `Anemophilous Pollen Sticky Traps`
-
-**2**
-92
-: `Collecting from Anthers`
-
-**D**
-94
-: `Pollen Quanitification`
-
-**1**
-96
-: `Hemacytometers`
-
-**2**
-96
-: `Particle Counters`
-
-**3**
-97
-: `Other Methods`
-
-**E**
-98
-: `Pollen Viability`
-
-**1**
-100
-: `Germination Tests`
-
-**a**
-100
-: `In vivo`
-
-**b**
-101
-: `In vitro`
-
-**c**
-106
-: `Semi-vivo growth of pollen tubes`
-
-**2**
-106
-: `Fluorochromatic Procedure`
-
-**3**
-108
-: `Tests for Enzyme Activity`
-
-**a**
-108
-: `Nitro blue tetrazolium`
-
-**b**
-109
-: `Triphenyl tetrazolium chloride`
-
-**c**
-109
-: `Peroxidase reaction`
-
-**4**
-109
-: `Stain`
-
-**a**
-110
-: `Alexander's stain`
-
-**b**
-111
-: `Lactophenolaniline blue`
-
-**c**
-111
-: `Acetocarmine jelly`
-
-**5**
-112
-: `Nuclear Magnetic Resonance`
-
-**F**
-112
-: `Storing Pollen to Maintain Viability`
-
-**G**
-113
-: `Testing the Effects of External Factors on Pollen Viability`
-
-**H**
-115
-: `Counting Pollen Grains on Stigmas`
-
-**J**
-119
-: `Hand-pollination`
-
-**1**
-120
-: `Application`
-
-**2**
-123
-: `Estimating Numbers of Pollen Grains Applied`
-
-**K**
-124
-: `Pollen Tubes`
-
-**1**
-126
-: `Light and Fluorescence Microscopic Examination of Pollen Tubes`
-
-**a**
-126
-: `Aniline blue epifluorescence`
-
-**b**
-130
-: `Basic fuchsin/fast green`
-
-**c**
-130
-: `Acidified aniline blue/acetocarmine`
-
-**d**
-131
-: `Acetocarmine/basic fuchsin`
-
-**e**
-131
-: `Aniline blue in lactophenol`
-
-**f**
-131
-: `Alexander's combination of four stains`
-
-**2**
-132
-: `Electron Microscopy of Pollen Tubes Following Semi-Vivo Culture`
-
-**L**
-133
-: `Pollen Dispersal`
-
-**1**
-134
-: `Anemophilous Systems`
-
-**2**
-135
-: `Entomophilous Systems`
-
-**a**
-135
-: `Stains`
-
-**b**
-136
-: `Fluorescent powder dyes`
-
-**c**
-140
-: `Radioactive labels`
-
-**d**
-142
-: `Neutron activation analysis`
-
-**e**
-144
-: `Genetic markers`
-
-**f**
-145
-: `Backscatter SEM and X-ray microanalysis`
-
-**M**
-146
-: `Pollen Interference: Mechanical and Biochemical`
-
-**N**
-147
-: `Pollen as a Resource`
-
-**O**
-148
-: `Pollen as an Attractant`
-
-**P**
-148
-: `Pollen Presentation Schedules`
-
-**Q**
-150
-: `Staining Pollen Components`
-
-**R**
-150
-: `Electrostatic Effects on Pollen Transfer`
-
-**S**
-151
-: `Suggestions for Planning Studies`
-
-**5**
-153
-: `Nectar`
-
-**A**
-155
-: `Locating Nectaries`
-
-**B**
-155
-: `Nectar Volumes and Standing Crop`
-
-**1**
-160
-: `Collection Techniques`
-
-**a**
-161
-: `Capillary tubes`
-
-**b**
-161
-: `Syringes`
-
-**c**
-162
-: `Centrifugation`
-
-**d**
-163
-: `Wicks`
-
-**e**
-164
-: `Rinsing flowers`
-
-**f**
-165
-: `Homogenization`
-
-**g**
-166
-: `Micrometer measurements`
-
-**2**
-166
-: `Rate of Secretion`
-
-**3**
-167
-: `Cost of Nectar Production`
-
-**4**
-168
-: `Determining Organic Carbon Content`
-
-**C**
-168
-: `Sugar Concentration`
-
-**1**
-169
-: `Refractometers`
-
-**2**
-171
-: `Spot-Staining Technique`
-
-**3**
-174
-: `Photometric Procedures`
-
-**4**
-181
-: `Freezing-Point Depression`
-
-**D**
-182
-: `Sugar Identifications`
-
-**1**
-184
-: `Paper Chromatography`
-
-**a**
-184
-: `Methods`
-
-**b**
-187
-: `Additional reagents for visualizing chromatograms`
-
-**2**
-190
-: `Thin-Layer Chromatography (TLC)`
-
-**3**
-191
-: `Gas Chromatography`
-
-**4**
-193
-: `High-performance Liquid Chromatography`
-
-**E**
-194
-: `Identifying and Determining Amino Acid Concentrations`
-
-**1**
-195
-: `Ninhydrin Test for Total Amino Acid Content`
-
-**2**
-196
-: `Paper Chromatography`
-
-**3**
-196
-: `Thin-Layer Chromatography`
-
-**4**
-197
-: `Gas Chromatography`
-
-**5**
-199
-: `High-Performance Liquid Chromatography`
-
-**6**
-200
-: `Amino Acid Analyzers`
-
-**F**
-200
-: `Other Nectar Constituents`
-
-**1**
-200
-: `Alkaloids`
-
-**2**
-203
-: `Vitamins`
-
-**3**
-205
-: `Proteins`
-
-**a**
-205
-: `Electrophoresis`
-
-**b**
-206
-: `Photometric procedures`
-
-**c**
-207
-: `Spot staining`
-
-**d**
-207
-: `Protein test strips`
-
-**4**
-208
-: `Phenolics`
-
-**5**
-208
-: `Lipids`
-
-**6**
-209
-: `Organics`
-
-**7**
-209
-: `Microorganisms`
-
-**8**
-210
-: `Flavonoids`
-
-**9**
-210
-: `Iridoids`
-
-**10**
-210
-: `Acids`
-
-**11**
-210
-: `Ions`
-
-**G**
-211
-: `Nectar Viscosity`
-
-**H**
-212
-: `Nectar in Insects`
-
-**I**
-213
-: `Other Floral Rewards: Oils and Resins`
-
-**J**
-215
-: `Suggestions for Planning Studies`
-
-**6**
-217
-: `Mating Systems`
-
-**A**
-218
-: `Field Tests for the Ability to Self-Pollinate`
-
-**B**
-222
-: `Quantitative Studies of Mating System Parameters`
-
-**1**
-223
-: `Electrophoresis and Molecular Techniques`
-
-**2**
-225
-: `Models`
-
-**a**
-225
-: `Inbreeding coefficients`
-
-**b**
-226
-: `Mixed mating model`
-
-**c**
-228
-: `Biparental inbreeding and correlated mating models`
-
-**d**
-229
-: `Multilocus estimates of outcrossing`
-
-**e**
-229
-: `Paternity analysis`
-
-**f**
-230
-: `Computer programs for mating system analysis`
-
-**C**
-231
-: `Analyzing Differential Reproductive Success`
-
-**D**
-231
-: `Neighborhood`
-
-**E**
-234
-: `Carryover`
-
-**F**
-235
-: `Optimal Outcrossing Distance`
-
-**G**
-236
-: `Self-Incompatibility`
-
-**1**
-236
-: `Gametophytic Systems`
-
-**2**
-237
-: `Sporophytic Systems`
-
-**3**
-238
-: `Distinguishing Gametophytic and Sporophytic Self-Incompatibility`
-
-**4**
-238
-: `Heteromorphic Systems`
-
-**5**
-239
-: `Cryptic Self-Fertility`
-
-**6**
-239
-: `Overcoming Incompatibility Mechanisms`
-
-**H**
-240
-: `Functional Gender`
-
-**I**
-244
-: `Gender Adjustment and Gender Diphasy`
-
-**J**
-247
-: `Pollen-Ovule (P/O) Ratios`
-
-**K**
-248
-: `Gametophytic Competition`
-
-**L**
-249
-: `Pollinator Efficiency`
-
-**M**
-253
-: `Pollen and Resource Limitation of Seed Production`
-
-**N**
-259
-: `Phenotypic Selection`
-
-**O**
-260
-: `Isolation of Gametes`
-
-**P**
-260
-: `Suggestions for Planning Studies`
-
-**7**
-263
-: `Animals`
-
-**A**
-263
-: `Collecting Insects`
-
-**1**
-263
-: `Insect Nets`
-
-**2**
-264
-: `Killing Jars`
-
-**3**
-267
-: `CO2`
-
-**4**
-268
-: `Sticky Traps and Water Traps`
-
-**5**
-270
-: `Vacuum Collectors`
-
-**6**
-271
-: `Baits`
-
-**7**
-273
-: `Malaise Traps and Window Traps`
-
-**8**
-274
-: `Light Traps`
-
-**9**
-274
-: `Fly Larvae`
-
-**B**
-276
-: `Preparing Collections`
-
-**1**
-276
-: `Pinning and Preserving Insects`
-
-**2**
-279
-: `Preserving Insects in Alcohol`
-
-**3**
-279
-: `Labeling Specimens`
-
-**C**
-281
-: `Identifying Insects`
-
-**D**
-284
-: `Collecting Other Types of Pollinators`
-
-**1**
-284
-: `Birds`
-
-**2**
-288
-: `Bats and Other Mammals`
-
-**E**
-288
-: `Collection of Pollen from Pollinators`
-
-**1**
-288
-: `Pollen Carried Externally`
-
-**a**
-289
-: `Insects`
-
-**b**
-294
-: `Birds and other vertebrates`
-
-**2**
-297
-: `Gut Contents or Feces Containing Pollen`
-
-**3**
-299
-: `Collecting Pollen from Insect Nests`
-
-**F**
-300
-: `Collecting Nectar from Pollinators`
-
-**G**
-305
-: `Morphological Measurements`
-
-**1**
-305
-: `Proboscis Length`
-
-**2**
-311
-: `Mass`
-
-**3**
-312
-: `Bird Bills and Tongues`
-
-**4**
-314
-: `Other Morphological Measurements`
-
-**H**
-315
-: `Pollinator Vision`
-
-**I**
-316
-: `Physiological Measurements`
-
-**1**
-316
-: `Body or Flight Temperatures`
-
-**2**
-318
-: `Energy Budgets`
-
-**3**
-320
-: `Electrolyte Balance`
-
-**J**
-321
-: `Marking or Banding Animals`
-
-**1**
-321
-: `Insects`
-
-**a**
-321
-: `General techniques`
-
-**b**
-324
-: `Hymenoptera and Diptera`
-
-**c**
-328
-: `Lepidoptera`
-
-**d**
-330
-: `Coleoptera`
-
-**2**
-332
-: `Birds`
-
-**3**
-334
-: `Mammals`
-
-**K**
-335
-: `Foraging Behavior`
-
-**1**
-335
-: `Visitation Rates`
-
-**2**
-343
-: `Patterns of Movement`
-
-**3**
-347
-: `Artificial Flowers`
-
-**a**
-347
-: `Making them`
-
-**i**
-347
-: `Insects`
-
-**ii**
-358
-: `Hummingbirds`
-
-**iii**
-361
-: `Manipulating real flowers`
-
-**b**
-362
-: `Training animals to use them`
-
-**4**
-364
-: `Choice Experiments`
-
-**5**
-367
-: `Color Preferences`
-
-**6**
-369
-: `Manipulating Resources`
-
-**7**
-371
-: `Pollen-Harvesting Rates`
-
-**8**
-373
-: `Nectar-Harvesting Rates`
-
-**9**
-373
-: `Pollen Deposition and Carryover`
-
-**10**
-374
-: `Flower Constancy`
-
-**11**
-376
-: `Photographic Studies of Behavior`
-
-**12**
-378
-: `Manipulating Cues for Pollinators`
-
-**L**
-381
-: `Estimating Pollinator Population Size`
-
-**M**
-383
-: `Trap-Nesting Pollinators in the Field`
-
-**N**
-385
-: `Maintaining Pollinators in Captivity`
-
-**O**
-388
-: `Methods for Nocturnal Pollination Studies`
-
-**P**
-390
-: `Suggestions for Planning Studies`
-
-**8**
-393
-: `Environmental Measurements for Pollination Studies`
-
-**A**
-394
-: `Air Temperature`
-
-**B**
-395
-: `Flower Temperature`
-
-**C**
-395
-: `Solar Radiation`
-
-**D**
-397
-: `Relative Humidity`
-
-**E**
-400
-: `Wind Speed`
-
-**F**
-401
-: `Soil Moisture`
-
-**G**
-403
-: `Reporting Time of Day`
-
-**H**
-403
-: `Suggestions for Planning Studies`
-
-**9**
-405
-: `Experimental Considerations`
-
-**A**
-405
-: `Documenting Studies`
-
-**B**
-406
-: `Sample Sizes`
-
-**C**
-407
-: `Natural Systems with Characteristics Good for Certain Types of Work`
-
-**Appendix 1**
-411
-: `References to the Pollen Literature`
-
-**Appendix 2**
-416
-: `Sources of Equipment and Supplies`
-
-**Appendix 3**
-445
-: `Chemicals and Stains`
-
-**Appendix 4**
-464
-: `Computer Programs`
-
-**Appendix 5**
-473
-: `Glossary`
-
-**—**
-493
-: `Bibliography`
-
-**—**
-561
-: `Index of Subjects`
-
-**—**
-572
-: `Index of Plants`
-
-**—**
-576
-: `Index of Animals`
-
-**—**
-579
-: `Index of Chemicals`
-
-**—**
-xv
-: `Preface`
+# 1. Introduction — 1
+
+# 2. Plants — 11
+
+## A. Collecting and Preserving Plants — 11
+## B. Marking or Tagging Plants — 12
+## C. Preventing Visitation — 13
+## D. Abiotic Pollination — 19
+
+### 1. Hydrophily — 19
+### 2. Anemophily — 20
+
+## E. Flowering Phenology — 22
+## F. Seeds — 29
+
+### 1. Seed Predation — 29
+### 2. Seed Viability — 30
+
+## G. Suggestions for Planning Studies — 33
+
+# 3. Flowers — 35
+
+## A. Marking or Tagging Flowers — 35
+## B. Preventing Visitation — 37
+## C. Morphological Measurements — 39
+
+### 1. Floral Measurements and Intercorrelations — 39
+
+#### a. Corolla Tubes — 41
+#### b. Other Floral Measurements — 42
+#### c. Flower Orientation — 44
+
+### 2. Inflorescence Structure — 45
+### 3. Energy Content — 46
+
+## D. Floral Fragrance — 47
+## E. Flower Color — 57
+
+### 1. Visual Appearance to Humans
+
+**Overview**
+Page 58
+: Pollinator floral pigments differ in appearance to pollinators and humans.
+: To help standardize against the subjective nature of colors, map the colors to a color chart. 
+: > Naturalist's Color Guide
+: > R. H. S. Colour Chart
+: "A study by Reese and Barrows (1980) found evidence that light reflectance alone might affect visitation by pollinators."
+
+
+
+### 2. Measuring Visible Light Reflectance Levels
+
+**Overview**
+Page 58
+: **Three Ways to Measure Reflectance**
+: - Use a light meter.
+  - Apply monochromatic filters to photographs.
+  - Use a spectrophotometer with a reflectance unit.
+: "Magnesium carbonate or barium sulfate are usually used as a white standard for calibration and assumed to be 100% reflective at all wavelengths measured."
+: Ultraviolet reflectance may be measured by taking photographs under only ultraviolet light.
+: - "An ordinary glass camera lens will work for the portion of the spectrum visible to humans and partway into the ultraviolet, but in order to photograph ultraviolet as insects can see it, one must use a lens made with a material other than glass (glass lenses don't pass ultraviolet below about 350380 nm; McCrea and Levy 1983)."
+
+### 3. Measuring Spectral Reflectance — 59
+### 4. Ultraviolet Reflectance Patterns — 63
+
+## F. Gynoecium — 65
+
+### 1. Stigma Secretions — 65
+### 2. Stigma Receptivity — 67
+### 3. Techniques for Observing Ovules — 71
+### 4. Ovule Viability — 75
+
+## G. Suggestions for Planning Studies — 75
+
+# 4. Pollen — 77
+
+## A. Pollen Identification — 78
+
+### 1. Preparing Pollen for Viewing — 79
+
+#### a. Light Microscopy — 79
+
+##### i. Acetolysis — 79
+##### ii. Glycerin (Glycerol) Jelly Slides — 83
+##### iii. Hoyer's Medium — 84
+##### iv. Polyvinyl Lactophenol Mounting Medium — 85
+
+#### b. Scanning Electron Microscopy — 85
+#### c. Transmission Electron Microscopy — 89
+
+## B. Pollen Size — 89
+## C. Collecting Pollen — 90
+
+### 1. Anemophilous Pollen Sticky Traps — 91
+### 2. Collecting from Anthers — 92
+
+## D. Pollen Quantification — 94
+
+### 1. Hemacytometers — 96
+### 2. Particle Counters — 96
+### 3. Other Methods — 97
+
+## E. Pollen Viability — 98
+
+### 1. Germination Tests — 100
+
+#### a. In Vivo — 100
+#### b. In Vitro — 101
+#### c. Semi-vivo Growth of Pollen Tubes — 106
+
+### 2. Fluorochromatic Procedure — 106
+### 3. Tests for Enzyme Activity — 108
+
+#### a. Nitro Blue Tetrazolium — 108
+#### b. Triphenyl Tetrazolium Chloride — 109
+#### c. Peroxidase Reaction — 109
+
+### 4. Stains — 109
+
+#### a. Alexander's Stain — 110
+#### b. Lactophenol-Aniline Blue — 111
+#### c. Acetocarmine Jelly — 111
+
+### 5. Nuclear Magnetic Resonance — 112
+
+## F. Storing Pollen to Maintain Viability — 112
+## G. Testing the Effects of External Factors on Pollen Viability — 113
+## H. Counting Pollen Grains on Stigmas — 115
+
+## J. Hand-pollination — 119
+
+### 1. Application — 120
+### 2. Estimating Numbers of Pollen Grains Applied — 123
+
+## K. Pollen Tubes — 124
+
+### 1. Light and Fluorescence Microscopic Examination of Pollen Tubes — 126
+
+#### a. Aniline Blue Epifluorescence — 126
+#### b. Basic Fuchsin/Fast Green — 130
+#### c. Acidified Aniline Blue/Acetocarmine — 130
+#### d. Acetocarmine/Basic Fuchsin — 131
+#### e. Aniline Blue in Lactophenol — 131
+#### f. Alexander's Combination of Four Stains — 131
+
+### 2. Electron Microscopy of Pollen Tubes Following Semi-vivo Culture — 132
+
+## L. Pollen Dispersal — 133
+
+### 1. Anemophilous Systems — 134
+### 2. Entomophilous Systems — 135
+
+#### a. Stains — 135
+#### b. Fluorescent Powder Dyes — 136
+#### c. Radioactive Labels — 140
+#### d. Neutron Activation Analysis — 142
+#### e. Genetic Markers — 144
+#### f. Backscatter SEM and X-ray Microanalysis — 145
+
+## M. Pollen Interference: Mechanical and Biochemical — 146
+## N. Pollen as a Resource — 147
+## O. Pollen as an Attractant — 148
+## P. Pollen Presentation Schedules — 148
+## Q. Staining Pollen Components — 150
+## R. Electrostatic Effects on Pollen Transfer — 150
+## S. Suggestions for Planning Studies — 151
+
+# 5. Nectar — 153
+
+## A. Locating Nectaries — 155
+## B. Nectar Volumes and Standing Crop — 155
+
+### 1. Collection Techniques — 160
+
+#### a. Capillary Tubes — 161
+#### b. Syringes — 161
+#### c. Centrifugation — 162
+#### d. Wicks — 163
+#### e. Rinsing Flowers — 164
+#### f. Homogenization — 165
+#### g. Micrometer Measurements — 166
+
+### 2. Rate of Secretion — 166
+### 3. Cost of Nectar Production — 167
+### 4. Determining Organic Carbon Content — 168
+
+## C. Sugar Concentration — 168
+
+### 1. Refractometers — 169
+### 2. Spot-Staining Technique — 171
+### 3. Photometric Procedures — 174
+### 4. Freezing-Point Depression — 181
+
+## D. Sugar Identifications — 182
+
+### 1. Paper Chromatography — 184
+
+#### a. Methods — 184
+#### b. Additional Reagents for Visualizing Chromatograms — 187
+
+### 2. Thin-Layer Chromatography (TLC) — 190
+### 3. Gas Chromatography — 191
+### 4. High-Performance Liquid Chromatography — 193
+
+## E. Identifying and Determining Amino Acid Concentrations — 194
+
+### 1. Ninhydrin Test for Total Amino Acid Content — 195
+### 2. Paper Chromatography — 196
+### 3. Thin-Layer Chromatography — 196
+### 4. Gas Chromatography — 197
+### 5. High-Performance Liquid Chromatography — 199
+### 6. Amino Acid Analyzers — 200
+
+## F. Other Nectar Constituents — 200
+
+### 1. Alkaloids — 200
+### 2. Vitamins — 203
+### 3. Proteins — 205
+
+#### a. Electrophoresis — 205
+#### b. Photometric Procedures — 206
+#### c. Spot Staining — 207
+#### d. Protein Test Strips — 207
+
+### 4. Phenolics — 208
+### 5. Lipids — 208
+### 6. Organics — 209
+### 7. Microorganisms — 209
+### 8. Flavonoids — 210
+### 9. Iridoids — 210
+### 10. Acids — 210
+### 11. Ions — 210
+
+## G. Nectar Viscosity — 211
+## H. Nectar in Insects — 212
+## I. Other Floral Rewards: Oils and Resins — 213
+## J. Suggestions for Planning Studies — 215
+
+# 6. Mating Systems — 217
+
+## A. Field Tests for the Ability to Self-Pollinate — 218
+## B. Quantitative Studies of Mating System Parameters — 222
+
+### 1. Electrophoresis and Molecular Techniques — 223
+### 2. Models — 225
+
+#### a. Inbreeding Coefficients — 225
+#### b. Mixed Mating Model — 226
+#### c. Biparental Inbreeding and Correlated Mating Models — 228
+#### d. Multilocus Estimates of Outcrossing — 229
+#### e. Paternity Analysis — 229
+#### f. Computer Programs for Mating System Analysis — 230
+
+## C. Analyzing Differential Reproductive Success — 231
+## D. Neighborhood — 231
+## E. Carryover — 234
+## F. Optimal Outcrossing Distance — 235
+## G. Self-Incompatibility — 236
+
+### 1. Gametophytic Systems — 236
+### 2. Sporophytic Systems — 237
+### 3. Distinguishing Gametophytic and Sporophytic Self-Incompatibility — 238
+### 4. Heteromorphic Systems — 238
+### 5. Cryptic Self-Fertility — 239
+### 6. Overcoming Incompatibility Mechanisms — 239
+
+## H. Functional Gender — 240
+## I. Gender Adjustment and Gender Diphasy — 244
+## J. Pollen-Ovule (P/O) Ratios — 247
+## K. Gametophytic Competition — 248
+## L. Pollinator Efficiency — 249
+## M. Pollen and Resource Limitation of Seed Production — 253
+## N. Phenotypic Selection — 259
+## O. Isolation of Gametes — 260
+## P. Suggestions for Planning Studies — 260
+
+# 7. Animals — 263
+
+## A. Collecting Insects — 263
+
+### 1. Insect Nets — 263
+### 2. Killing Jars — 264
+### 3. CO2 — 267
+### 4. Sticky Traps and Water Traps — 268
+### 5. Vacuum Collectors — 270
+### 6. Baits — 271
+### 7. Malaise Traps and Window Traps — 273
+### 8. Light Traps — 274
+### 9. Fly Larvae — 274
+
+## B. Preparing Collections — 276
+
+### 1. Pinning and Preserving Insects — 276
+### 2. Preserving Insects in Alcohol — 279
+### 3. Labeling Specimens — 279
+
+## C. Identifying Insects — 281
+## D. Collecting Other Types of Pollinators — 284
+
+### 1. Birds — 284
+### 2. Bats and Other Mammals — 288
+
+## E. Collection of Pollen from Pollinators — 288
+
+### 1. Pollen Carried Externally — 288
+
+#### a. Insects — 289
+#### b. Birds and Other Vertebrates — 294
+
+### 2. Gut Contents or Feces Containing Pollen — 297
+### 3. Collecting Pollen from Insect Nests — 299
+
+## F. Collecting Nectar from Pollinators — 300
+## G. Morphological Measurements — 305
+
+### 1. Proboscis Length — 305
+### 2. Mass — 311
+### 3. Bird Bills and Tongues — 312
+### 4. Other Morphological Measurements — 314
+
+## H. Pollinator Vision — 315
+## I. Physiological Measurements — 316
+
+### 1. Body or Flight Temperatures — 316
+### 2. Energy Budgets — 318
+### 3. Electrolyte Balance — 320
+
+## J. Marking or Banding Animals — 321
+
+### 1. Insects — 321
+
+#### a. General Techniques — 321
+#### b. Hymenoptera and Diptera — 324
+#### c. Lepidoptera — 328
+#### d. Coleoptera — 330
+
+### 2. Birds — 332
+### 3. Mammals — 334
+
+## K. Foraging Behavior — 335
+
+### 1. Visitation Rates — 335
+### 2. Patterns of Movement — 343
+### 3. Artificial Flowers — 347
+
+#### a. Making Them — 347
+
+##### i. Insects — 347
+##### ii. Hummingbirds — 358
+##### iii. Manipulating Real Flowers — 361
+
+#### b. Training Animals to Use Them — 362
+
+### 4. Choice Experiments — 364
+### 5. Color Preferences — 367
+### 6. Manipulating Resources — 369
+### 7. Pollen-Harvesting Rates — 371
+### 8. Nectar-Harvesting Rates — 373
+### 9. Pollen Deposition and Carryover — 373
+### 10. Flower Constancy — 374
+### 11. Photographic Studies of Behavior — 376
+### 12. Manipulating Cues for Pollinators — 378
+
+## L. Estimating Pollinator Population Size — 381
+## M. Trap-Nesting Pollinators in the Field — 383
+## N. Maintaining Pollinators in Captivity — 385
+## O. Methods for Nocturnal Pollination Studies — 388
+## P. Suggestions for Planning Studies — 390
+
+# 8. Environmental Measurements for Pollination Studies — 393
+
+## A. Air Temperature — 394
+## B. Flower Temperature — 395
+## C. Solar Radiation — 395
+## D. Relative Humidity — 397
+## E. Wind Speed — 400
+## F. Soil Moisture — 401
+## G. Reporting Time of Day — 403
+## H. Suggestions for Planning Studies — 403
+
+# 9. Experimental Considerations — 405
+
+## A. Documenting Studies — 405
+## B. Sample Sizes — 406
+## C. Natural Systems with Characteristics Good for Certain Types of Work — 407
+
+# Appendices
+
+## Appendix 1. References to the Pollen Literature — 411
+## Appendix 2. Sources of Equipment and Supplies — 416
+## Appendix 3. Chemicals and Stains — 445
+## Appendix 4. Computer Programs — 464
+## Appendix 5. Glossary — 473
+
+# Bibliography — 493
+
+# Index of Subjects — 561
+# Index of Plants — 572
+# Index of Animals — 576
+# Index of Chemicals — 579
