@@ -6,7 +6,9 @@ sort_by = "title"
 [extra]
 subtitle = "Coreopsis"
 updated = 2026-01-01
-see_also = []
+see_also = [
+  { title = "Floral Reflectance", href = "https://www.reflectance.co.uk//simplesearch.php?search=coreopsis" },
+]
 +++
 
 {{ <hidden page={page} section={section} /> }}
@@ -20,4 +22,3 @@ _[Research Article](https://www.frontiersin.org/journals/sustainable-cities/arti
   > - [x] 
   > - [x] 
   > - [x]
-   
