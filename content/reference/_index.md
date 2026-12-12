@@ -1,7 +1,7 @@
 +++
-title = "Research"
+title = "Reference"
+aliases = ["reference"]
 sort_by = "title"
-aliases = ["research"]
 
 [extra]
 section_sort_by = "weight"

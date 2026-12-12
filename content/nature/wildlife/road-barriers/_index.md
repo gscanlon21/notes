@@ -77,15 +77,20 @@ Meinzen et al., 2024
 _[Review Article](https://westerntransportationinstitute.org/wp-content/uploads/2024/01/20240114_Roadside_Habitat_Pollinators_BioScience.pdf)_
 : ?
 
-**Roads in Rainforest: Science Behind the Guidelines**
-Goosem et al., 2010
-_[Environmental Review](https://www.wettropics.gov.au/__data/assets/pdf_file/0016/2221045/RoadsInRainforest_ScienceBehindTheGuidelines.pdf)_
-: ?
 
 **Canopy cover has divergent effects on movement of closely related bumble bees in managed conifer forest landscapes**
 Zitomer et al., 2025
 _[Research Article](https://link.springer.com/article/10.1007/s10980-024-02002-y)_
-: ?
+: "Foraging and dispersal movement in heterogeneous or fragmented habitats are dependent on the permeability of matrix habitat and the availability of new habitat to disperse to or forage in (Iles et al. 2018; Kupfer et al. 2006), both of which are mediated by species-specific movement capacity (Darvill et al. 2006, 2010; Lepais et al. 2010; Mola and Williams 2019)."
+: "Several studies in temperate systems have concluded that closed-canopy forests are a barrier to insect pollinator movement and pollen transfer among open habitat patches (Bowers 1985; Westerbergh and Saura 1994; Kwak et al. 1998; Ricketts 2001; Lennartsson 2002; Townsend and Levey 2005)."
+: "Foraging bees also appear to use roads and other linear landscape features as navigational aids (Cranmer et al. 2012; Kheradmand and Nieh 2019; Brebner et al. 2021), so roads may act as movement corridors."
+: "Some studies have also found that insect pollinator movement across roads is inhibited even as movement along roadsides is facilitated (Bhattacharya et al. 2003; Dániel-Ferreira et al. 2022)."
+: _Good background information, but not relevant itself._
+: > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [ ] 
+  > - [ ] 
 
 **Does body size predict the buzz-pollination frequencies used by bees?**
 De Luca et al., 2019
@@ -110,7 +115,8 @@ _[Research Article](一Bee_foraging_ranges_and_their_relationship_to_body_size.p
 **Guidance of Navigating Honeybees by Learned Elongated Ground Structures**
 Menzel et al., 2019
 _[Research Article](https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2018.00322/full)_
-: Bees may use road and path edges as navigational aids.
+: "Here, we ask how honeybees learn such structures and how they are used during their homing flights after being released at an unexpected location (catch-and-release paradigm)."
+: "We found that bees use elongated ground structures, e.g., a field boundary separating two pastures close to the hive (Experiment 1), an irrigation channel (Experiment 2), a hedgerow along which the bees were trained (Experiment 3), a gravel road close to the hive and the feeder (Experiment 4), a path along an irrigation channel with its vegetation close to the feeder (Experiment 5) and a gravel road along which bees performed their homing flights (Experiment 6)."
 : > - [x] 
   > - [x] 
   > - [x] 
@@ -136,6 +142,30 @@ _[Research Article](https://link.springer.com/article/10.1007/s11252-026-02006-3
 Andersson et al., 2017
 _[Research Article](https://www.sciencedirect.com/org/science/article/pii/S1314694717000215)_
 : ?
+
+**Roads in Rainforest: Science Behind the Guidelines**
+Goosem et al., 2010
+_[Environmental Review](https://www.wettropics.gov.au/__data/assets/pdf_file/0016/2221045/RoadsInRainforest_ScienceBehindTheGuidelines.pdf)_
+: "Studies have shown that smaller species were inhibited from crossing relatively narrow roads (eight metres wide) with canopy cover but managed to cross occasionally (Goosem 2000a, b; 2001). Crossing movements by the same species were further restricted by wider road clearings (twenty metres) with no canopy cover and grassy verges, animals failing to cross during the breeding season. Finally, monitoring of a highway indicated that few small mammals were attempting to cross the wide busy road (Goosem 2000a)."
+: "The least change in microclimate occurs where the rainforest canopy is completely closed above a narrow road: in this case, changes were only discernible to a distance of three to seven metres (Siegenthaler and Turton 2000)."
+: "Edge effects associated with unsealed roads in temperate forests include reduced leaf litter depth and decreased abundance and richness of larger invertebrates for up to one hundred metres into the forest (Haskell 2000). Wider roads and roads with more open canopy tend to produce steeper declines in animal species richness and abundance and litter depth, but even narrow roads show an edge effect.  Decomposition rates of leaf litter and dung are also affected by changes in insect species composition associated with fragmentation (Didham et al. 1996)."
+: "The disturbance associated with a road, including the canopy gap and the barrier effect, may also restrict the movements of ground dwelling and understory bird species (Laurance 2001)."
+: "Road kill of some species of possum can be reduced by maintaining or re-establishing canopy connectivity, i.e. where branches of trees touch above a road (Goosem 2000c). Although canopy connections are preferred as movement routes, barrier effects on arboreal species can be ameliorated by inclusion of arboreal overpasses such as rope ladders, at least for road clearings of fifteen metres or less (Goosem and Weston 2002; Weston 2003)."
+: "Studies of beetles in Germany indicate that they also will not cross wide roads (Mader 1984). "
+: "Together, these approaches to maintaining canopy closure over a road will provide:"
+: - "Increased habitat connectivity for arboreal species (Wilson et al. 2007);"
+  - "Greater likelihood of road crossings by terrestrial species (Goosem and Turton 2000);"
+  - "Increased shading along edges, with the effect of limiting weed growth (Goosem and Turton 2002);"
+  - "Reduced edge effects (more similar to rainforest interior environment; Goosem 2000b; 2002)."
+  - "Limited capacity for non-native fauna species to establish (Goosem and Marsh 1997; Goosem and Turton 2000, 2002)."
+  - "Reduced cost of roadside maintenance through less mowing and reduced herbicide applications, which also limits potential pollutants (Goosem 2008)."
+  - "Improved road longevity (especially for gravel roads) through reduced erosion (Bacon 1998); and"
+  - "Reduced sediment reaching waterways and impacting water quality (Goosem 2007)."
+: > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [ ] 
+  > - [ ] 
 
 **Roads are partial barriers to foraging solitary bees in an urban landscape**
 Markovits et al., 2024

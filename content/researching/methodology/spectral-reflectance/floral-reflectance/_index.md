@@ -5,10 +5,13 @@ description = ""
 
 [extra]
 updated = 2026-01-01
-see_also = []
+see_also = [
+  { title = "Floral Reflectance Database", href = "https://www.reflectance.co.uk/" },
+]
 +++
 
 {{ <hidden page={page} section={section} /> }}
+
 
 **FReD: The Floral Reflectance Database — A Web Portal for Analyses of Flower Colour**
 _[Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000818/)_

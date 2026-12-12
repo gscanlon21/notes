@@ -12,10 +12,10 @@ if (options && options.enabledCheckbox) {
 	options.minWidth = parseInt(options.minSize);
 
 	const effect = VANTA.BIRDS({
+		el: "#ascallion-birds",
 		touchControls: false,
 		mouseControls: false,
 		backgroundAlpha: 0,
-		el: "#birds",
 		...options,
 	});
 

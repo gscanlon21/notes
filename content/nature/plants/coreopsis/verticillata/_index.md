@@ -11,3 +11,7 @@ see_also = []
 
 {{ <hidden page={page} section={section} /> }}
 
+https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=243949
+https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=e421
+https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=243950&isprofile=0&basic=coreopsis
+https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c260
