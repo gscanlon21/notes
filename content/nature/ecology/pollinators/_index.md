@@ -14,3 +14,7 @@ see_also = [
 
 {{ <hidden page={page} section={section} /> }}
 
+
+**Native Insect Pollinators and Their Habitats**
+_[MU](https://extension.missouri.edu/publications/m404)_
+: "Habitats with coarse vegetation and other kinds of natural debris and rodent activity are most favorable for bumble bee populations."

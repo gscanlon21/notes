@@ -34,6 +34,10 @@ article.v1 {
 
 			& > strong, & > em {
 				display: block;
+
+				& > a {
+					display: inline-flex;
+				}
 			}
 		}
 
