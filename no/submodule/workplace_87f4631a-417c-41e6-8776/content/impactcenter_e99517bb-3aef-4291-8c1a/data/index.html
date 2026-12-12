@@ -1,0 +1,1635 @@
+<!DOCTYPE html>
+<html lang=no data-theme="">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="mobile-web-app-capable" content="yes">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="">
+	
+	
+		<title>Data Tables</title>
+	
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+	<link rel="manifest" href="/site.webmanifest?h=d3283d8cdd099d8504a1">
+
+	
+	<link rel="stylesheet" type="text/css" href="/site.css?h=a1534f793a05cc54a6c4" media="all">
+	
+	
+	
+	<script defer src="/elasticlunr.min.js?h=4f648b9e42abdef9c436"></script>
+	<script defer src="/search_index.en.js?h=56d40e531f6e6a61c2a6"></script>
+
+	
+		
+		
+		<script defer src="/scripts/lunr.stemmer.js?h=e017028ea92174715af2"></script>
+		<script defer src="/scripts/lunr.no.js?h=4993417f9c2ff596dbdf"></script>
+		<script defer src="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/public/search_index.no.js?h=R/BdNnsMMuQ4+2Pmz0pfNcKqL5DcdUP4pBoPlc6KQKMTq1zzYTSiBoxMlpy1Dbd2"></script>
+	
+
+	<script type="module" src="/scripts/content.js?h=02d366bacc87969a5742"></script>
+	<script type="module" src="/scripts/flashcards.js?h=e46f26d3fa6080cfbead"></script>
+	<script type="module" src="/scripts/search.js?h=cb4091f30f9c89706878"></script>
+	<script type="module" src="/scripts/chart.js?h=d57003d36832b69a4f5c"></script>
+	<script type="module" src="/scripts/table.js?h=d48a7a8e79f64ce839d5"></script>
+
+	
+
+	
+
+	
+	
+		
+		
+
+		
+		
+	
+	
+    
+	
+		
+		
+
+		
+		
+	
+
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css">
+	<script defer="defer" src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js"></script>
+	<script defer="defer" src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body);"></script>
+</head>
+
+<body>
+	
+	<header id="site-header">
+		<nav id="site-nav">
+			<div class="nav-item">
+
+<div id="search">
+	<div id="search-form">
+		<input id="search-input" type="text" placeholder="Search" autofocus />
+		<span id="search-clear">✕</span>
+	</div>
+
+	<div id="search-results" style="display: none;">
+		<ul id="search-results__items"></div>
+	</div>
+</div></div>
+			<div class="nav-item"><a class="unstyle" href="/">ascallion</a></div>
+			
+				<div class="nav-item"><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/">Previous</a></div>
+			
+		</nav>
+
+		<nav class="print context">
+			<div class="left">
+				<span>2026-12-12</span>
+				<span>
+					
+						<span>Webster Impact Center</span>
+						<span>/</span>
+					
+					<span>Data Tables</span>
+				</span>
+			</div>
+			<div class="right">
+				<span></span>
+			</div>
+		</nav>
+	</header>
+
+	<main id="main">
+		
+	<div class="sidebar-left header">
+		<div class="header-wrap">
+			
+<form id="options" class="header-item">
+    <header id="summary">
+        <h2 class="header-title">
+            
+                <span>Data Tables</span>
+            
+        </h2> 
+        
+
+		
+
+		
+
+        <dl>
+            
+
+            
+
+            
+
+			
+			
+
+             
+				<dt>See Also</dt>
+				
+					<dd class="summary-item">
+						 
+							<a class="reverse-indent" href="https://make.powerapps.com/environments/133e3195-95df-ec80-bf60-e3ccb086e41d/entities" target="_blank" rel="noreferrer">
+								Dataverse Tables: Graham
+							</a>
+						
+					</dd>
+				
+					<dd class="summary-item">
+						 
+							<a class="reverse-indent" href="https://make.powerpages.microsoft.com/environments/133e3195-95df-ec80-bf60-e3ccb086e41d/portals/home" target="_blank" rel="noreferrer">
+								Power Pages Home: Graham
+							</a>
+						
+					</dd>
+				
+					<dd class="summary-item">
+						 
+							<a class="reverse-indent" href="https://admin.powerplatform.microsoft.com/manage/environments/environment/133e3195-95df-ec80-bf60-e3ccb086e41d/hub?geo=Na" target="_blank" rel="noreferrer">
+								Environment API Settings
+							</a>
+						
+					</dd>
+				
+					<dd class="summary-item">
+						 
+							<a class="reverse-indent" href="https://learn.microsoft.com/en-us/power-pages/configure/web-api-overview" target="_blank" rel="noreferrer">
+								WebApi Overview
+							</a>
+						
+					</dd>
+				
+            
+
+			
+
+			
+
+
+
+
+
+			
+
+
+
+
+
+			
+
+
+
+
+
+			
+
+
+
+
+
+			
+
+
+
+
+
+			
+
+
+
+
+
+			
+
+
+
+
+
+			
+
+
+
+
+
+			
+
+
+
+
+
+			
+
+
+
+
+
+			
+
+
+
+
+
+
+			
+			
+
+             
+				<dt>Last Updated</dt>
+				<dd>2026-01-01</dd>
+            
+            
+			
+				<dt>Reading Time</dt>
+            	<dd>1 minute(s)</dd>
+
+				<dt>Word Count</dt>
+				<dd><span id="word-count">169</span> words</dd>
+			
+            
+			
+			
+			
+        </dl>
+
+		<div id="flashcard-container"></div>
+		
+
+
+
+
+    </header>
+</form>
+			
+
+
+<div class="header-item">
+	<h3 class="sitemap-title header-title">Table of Contents</h3>
+	<nav class="sitemap condensed">
+		
+			
+<ul class="sitemap-list">
+	
+		
+		
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+				<li>
+					<a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/data/#backend">Backend</a>
+				</li>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+		
+		
+	
+		
+		
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+				
+<ul class="sitemap-list">
+	
+		
+		
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+				<li>
+					<a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/data/#tables">Tables</a>
+				</li>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+		
+		
+	
+</ul>
+
+			
+		
+		
+	
+		
+		
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+				<li>
+					<a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/data/#frequently-asked-questions">Frequently Asked Questions</a>
+				</li>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+		
+		
+	
+		
+		
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+				<li>
+					<a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/data/#api">API</a>
+				</li>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+		
+		
+	
+</ul>
+
+		
+	</nav>
+</div>
+
+
+
+			<div class="header-wrap screen-small">
+				<div class="header-item">
+					
+<h3 class="sitemap-title header-title">Ancestors</h3>
+<nav class="sitemap">
+	
+	
+	<menu class="sitemap-list">
+		
+			
+			
+		
+			
+			
+		
+			
+			
+		
+			
+			
+		
+			
+			
+				
+					
+					<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/">Webster Impact Center</a></li>
+				
+			
+		
+		
+	</menu>
+	
+		<details open="open">
+			<summary class="current">Data Tables</summary>
+			<menu class="sitemap-list">
+				
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/data/choices/">Choices</a></li>
+        
+    
+	
+
+
+
+				
+					
+				
+				
+			</menu>
+		</details>
+	
+</nav>
+
+				</div>
+
+				<div class="header-item">
+					
+<h3 class="sitemap-title">Siblings</h3>
+<nav class="sitemap">
+	
+		
+		
+			
+				
+
+
+
+	
+
+
+
+
+	
+		
+		
+		
+			
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/admin/">Admin</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/admin/migration/">Migration</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/admin/solutions/">Solutions</a></li>
+        
+    
+	
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+		
+			
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/automate/">Power Automate</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+		
+			
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					<summary class="font-weight--bold">Data Tables</summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/data/choices/">Choices</a></li>
+        
+    
+	
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+		
+			
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/forms/">Forms</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+		
+			
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/liquid/">Liquid</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+		
+			
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/">Power BI</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+
+			
+					
+						
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/power-query/">Snippets</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+					
+						
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/">Semantic Model</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/applicationlogs/">Application Logs</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/applications/">Applications</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/choices/">Choices</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/opportunities/">Opportunities</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/opportunitylogs/">Opportunity Logs</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/pageevents/">Page Events</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/pageviews/">Page Views</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/profile/">Profile</a></li>
+        
+    
+	
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+					
+						
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/statistics/">Statistics</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/statistics/opportunity-view/">Opportunity View</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/statistics/user-view/">User View</a></li>
+        
+    
+	
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+					
+				</menu>
+			</details>
+		
+	
+
+
+		
+			
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/styles/">Styles</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/styles/colors/">Colors</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/styles/custom/">Custom</a></li>
+        
+    
+	
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+		
+	
+
+
+			
+		
+	
+</nav>
+
+				</div>
+			</div>
+		</div>
+
+		<div class="flex--1 screen-medium-up">
+			<div class="footer-item fixed left"><a class="unstyle" href="#">Back to Top</a></div>
+		</div>
+	</div>
+	
+	
+	
+	<article id="content" class="section v1" data-slug="Data Tables" data-orientation="">
+		<h1 id="backend">Backend</h1>
+<h1 id="dataverse">_DataVerse</h1>
+<dl>
+<dt><strong>Delete a Table</strong></dt>
+<dd>Go to the PowerApps home page and select 'Tables' in the sidebar.</dd>
+</dl>
+<h2 id="tables">Tables</h2>
+<dl>
+<dt><strong><a rel="noopener noreferrer external" target="_blank" href="https://make.powerapps.com/environments/133e3195-95df-ec80-bf60-e3ccb086e41d/entities/a88c6599-f9a9-f111-aaac-000d3a35ad7c">Page Event</a></strong>
+<code>icci_pageevent</code></dt>
+<dd><code>icci_buttonname</code>, <code>icci_destinationurl</code>, <code>icci_eventname</code>, <code>icci_name</code>, <code>icci_sourceurl</code>, <code>icci_userid</code></dd>
+<dt><strong><a rel="noopener noreferrer external" target="_blank" href="https://make.powerapps.com/environments/133e3195-95df-ec80-bf60-e3ccb086e41d/entities/243a2238-64a2-f111-b8db-7ced8d6f1037">Application: Graham</a></strong>
+<code>icci_application</code></dt>
+<dd><code>icci_applicationid</code>, <code>icci_opportunity</code>, <code>icci_personalstatement</code>,
+<code>icci_studentid</code>, <code>icci_name</code>, <code>icci_contactemail</code>, <code>icci_student</code></dd>
+<dt><strong><a rel="noopener noreferrer external" target="_blank" href="https://make.powerapps.com/environments/133e3195-95df-ec80-bf60-e3ccb086e41d/entities/0f4074a2-64a2-f111-b8db-7ced8d6f1037">Opportunity: Graham</a></strong>
+<code>icci_opportunity</code></dt>
+<dd><code>icci_opportunityid</code>, <code>icci_active</code>, <code>icci_language</code>, <code>icci_duration</code>, <code>icci_department</code>,
+<code>icci_delivery</code>, <code>icci_creditbearing</code>, <code>icci_commitment</code>, <code>icci_academicyear</code>,
+<code>icci_compensation</code>, <code>icci_minimumgpa</code>, <code>icci_name</code>, <code>icci_type</code>,
+<code>icci_description</code>, <code>icci_contactemail</code>, <code>icci_applylink</code>,
+<code>icci_location</code>, <code>icci_deadline</code>, <code>icci_startdate</code>, <code>icci_enddate</code></dd>
+</dl>
+<h1 id="frequently-asked-questions">Frequently Asked Questions</h1>
+<dl>
+<dt><strong>Associate Current Portal User on Insert</strong></dt>
+<dd>Power Pages Management &gt; Basic Form &gt; Additional Settings &gt; Associate Current Portal User on Insert</dd>
+</dl>
+<h1 id="api">API</h1>
+<dl>
+<dt><strong>URL</strong></dt>
+<dd><code>https://site-f7dqi.powerappsportals.com/_api/icci_pageevents</code></dd>
+<dd><code>https://orgc302603f.crm.dynamics.com/api/data/v9.2/icci_pageevents</code></dd>
+</dl>
+<blockquote class="markdown-alert-note">
+<p>Get access token with az login:
+<code>az account get-access-token --resource "https://orgc302603f.crm.dynamics.com" --query accessToken --output tsv</code>
+<code>$TOKEN = az account get-access-token --resource "https://orgc302603f.crm.dynamics.com" --query accessToken --output tsv</code></p>
+</blockquote>
+<pre class="giallo" style="color: #B392F0; background-color: #1F1F1F;" data-lang="plain"><code data-lang="plain"><span class="giallo-l"><span>$TOKEN = az account get-access-token `</span></span>
+<span class="giallo-l"><span>  --resource &quot;https://orgc302603f.crm.dynamics.com&quot; `</span></span>
+<span class="giallo-l"><span>  --query accessToken `</span></span>
+<span class="giallo-l"><span>  --output tsv</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>$headers = @{</span></span>
+<span class="giallo-l"><span>    Authorization = &quot;Bearer $TOKEN&quot;</span></span>
+<span class="giallo-l"><span>    Accept        = &quot;application/json&quot;</span></span>
+<span class="giallo-l"><span>}</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>$url = &quot;https://orgc302603f.crm.dynamics.com/api/data/v9.2/EntityDefinitions(LogicalName=&#39;icci_pageevent&#39;)?`$expand=ManyToOneRelationships&quot;</span></span>
+<span class="giallo-l"><span>$url = &quot;https://orgc302603f.crm.dynamics.com/api/data/v9.2/EntityDefinitions(LogicalName=&#39;icci_pageevent&#39;)?`$select=LogicalName,SchemaName&amp;`$expand=ManyToOneRelationships(`$select=SchemaName,ReferencedEntity,ReferencingEntity,ReferencingAttribute,ReferencedAttribute)&quot;</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>try {</span></span>
+<span class="giallo-l"><span>    $response = Invoke-RestMethod `</span></span>
+<span class="giallo-l"><span>        -Uri $url `</span></span>
+<span class="giallo-l"><span>        -Headers $headers `</span></span>
+<span class="giallo-l"><span>        -Method Get `</span></span>
+<span class="giallo-l"><span>        -ErrorAction Stop</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>    $response | ConvertTo-Json -Depth 20</span></span>
+<span class="giallo-l"><span>}</span></span>
+<span class="giallo-l"><span>catch {</span></span>
+<span class="giallo-l"><span>    Write-Host &quot;===== ERROR =====&quot; -ForegroundColor Red</span></span>
+<span class="giallo-l"><span>    Write-Host $_.Exception.Message</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>    Write-Host &quot;&quot;</span></span>
+<span class="giallo-l"><span>    Write-Host &quot;===== EXCEPTION TYPE =====&quot; -ForegroundColor Yellow</span></span>
+<span class="giallo-l"><span>    Write-Host $_.Exception.GetType().FullName</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>    Write-Host &quot;&quot;</span></span>
+<span class="giallo-l"><span>    Write-Host &quot;===== HTTP STATUS =====&quot; -ForegroundColor Yellow</span></span>
+<span class="giallo-l"><span>    if ($_.Exception.Response) {</span></span>
+<span class="giallo-l"><span>        Write-Host $_.Exception.Response.StatusCode</span></span>
+<span class="giallo-l"><span>        Write-Host $_.Exception.Response.StatusDescription</span></span>
+<span class="giallo-l"><span>    }</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>    Write-Host &quot;&quot;</span></span>
+<span class="giallo-l"><span>    Write-Host &quot;===== RESPONSE BODY =====&quot; -ForegroundColor Yellow</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>    if ($_.ErrorDetails.Message) {</span></span>
+<span class="giallo-l"><span>        Write-Host $_.ErrorDetails.Message</span></span>
+<span class="giallo-l"><span>    }</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>    Write-Host &quot;&quot;</span></span>
+<span class="giallo-l"><span>    Write-Host &quot;===== FULL ERROR =====&quot; -ForegroundColor Yellow</span></span>
+<span class="giallo-l"><span>    $_ | Format-List * -Force</span></span>
+<span class="giallo-l"><span>}</span></span></code></pre>
+	</article>
+
+	<div class="sidebar-right header">
+		<div class="header-item">
+			
+<h3 class="sitemap-title header-title">Ancestors</h3>
+<nav class="sitemap">
+	
+	
+	<menu class="sitemap-list">
+		
+			
+			
+		
+			
+			
+		
+			
+			
+		
+			
+			
+		
+			
+			
+				
+					
+					<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/">Webster Impact Center</a></li>
+				
+			
+		
+		
+	</menu>
+	
+		<details open="open">
+			<summary class="current">Data Tables</summary>
+			<menu class="sitemap-list">
+				
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/data/choices/">Choices</a></li>
+        
+    
+	
+
+
+
+				
+					
+				
+				
+			</menu>
+		</details>
+	
+</nav>
+
+		</div>
+
+		<div class="header-item">
+			
+<h3 class="sitemap-title">Siblings</h3>
+<nav class="sitemap">
+	
+		
+		
+			
+				
+
+
+
+	
+
+
+
+
+	
+		
+		
+		
+			
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/admin/">Admin</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/admin/migration/">Migration</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/admin/solutions/">Solutions</a></li>
+        
+    
+	
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+		
+			
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/automate/">Power Automate</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+		
+			
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					<summary class="font-weight--bold">Data Tables</summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/data/choices/">Choices</a></li>
+        
+    
+	
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+		
+			
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/forms/">Forms</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+		
+			
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/liquid/">Liquid</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+		
+			
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/">Power BI</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+
+			
+					
+						
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/power-query/">Snippets</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+					
+						
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/">Semantic Model</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/applicationlogs/">Application Logs</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/applications/">Applications</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/choices/">Choices</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/opportunities/">Opportunities</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/opportunitylogs/">Opportunity Logs</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/pageevents/">Page Events</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/pageviews/">Page Views</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/semantic-model/profile/">Profile</a></li>
+        
+    
+	
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+					
+						
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/statistics/">Statistics</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/statistics/opportunity-view/">Opportunity View</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/powerbi/statistics/user-view/">User View</a></li>
+        
+    
+	
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+					
+				</menu>
+			</details>
+		
+	
+
+
+		
+			
+
+
+
+	
+
+
+
+
+	
+		
+			<details >
+				
+					
+					<summary><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/styles/">Styles</a></summary>
+				
+				
+				<menu class="sitemap-list">
+					
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/styles/colors/">Colors</a></li>
+        
+    
+	
+
+	
+    
+	
+        
+			<li><a href="/no/submodule/workplace_87f4631a-417c-41e6-8776/content/impactcenter_e99517bb-3aef-4291-8c1a/styles/custom/">Custom</a></li>
+        
+    
+	
+
+
+			
+					
+				</menu>
+			</details>
+		
+	
+
+
+		
+	
+
+
+			
+		
+	
+</nav>
+
+		</div>
+
+		
+
+		<div class="flex--1">
+			<div class="footer-item fixed right"><a class="unstyle" href="#">Back to Top</a></div>
+		</div>
+	</div>
+
+	</main>
+
+	<footer id="footer">
+		<span class="footer-item"><a href="/">Sitemap</a></span>
+		<span class="footer-item"><a class="unstyle" href="#">Back to Top</a></span>
+		<span class="footer-item"><a href="https://github.com/gscanlon21">Github</a></span>
+	</footer>
+
+	
+		<section id="birds">
+	<script src="/scripts/birds/p5.min.js?h=bb35f94bb16d30d40302" defer="defer"></script>
+	<script src="/scripts/birds/three.r95.min.js?h=bc5ccd5a7e3f095f1b72" defer="defer"></script>
+	<script src="/scripts/birds/vanta.birds.min.js?h=c71c5602c81b83fa889a" defer="defer"></script>
+	<script src="/scripts/birds/index.js?h=b3bc0c347c2b479c368d" type="module"></script>
+</section>
+
+		<section id="clock">
+	<div class="hand hour rotate-hour base">
+		<div class="hand minute rotate-minute base"></div>
+		<div class="hand second rotate-second base"></div>
+	</div>
+	<script src="/scripts/clock.js?h=d231d8c08025392612e7" type="module"></script>
+</section>
+
+	
+
+	<aside class="display--none">
+		<div id="chart-options" 
+			 data-type="line"
+			 data-count="10"
+			 data-include-today="0">
+		</div>
+	</aside>
+
+	
+	
+</body>
+
+</html>
