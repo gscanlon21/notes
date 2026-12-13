@@ -19,7 +19,13 @@ see_also = []
 : `.git/modules/_notes/config`
 
 
-# Recommended Settings
+# Global Settings
+```powershell, header=Enable Long Paths
+git config --global core.longpaths true
+```
+
+
+# Local Settings
 
 ###### .git/config
 ```yaml
