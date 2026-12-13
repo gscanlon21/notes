@@ -24,7 +24,7 @@ article.v1 {
 			}
 		}
 
-		& > p:last-of-type {
+		& > p:not(:first-of-type) {
 			margin-block-start: $base-padding * -0.5;
 			padding: $base-padding * 0.5;
 			color: color(--color-italic);
