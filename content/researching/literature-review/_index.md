@@ -7,9 +7,9 @@ sort_by = "title"
 section_sort_by = "title"
 updated = 2026-01-01
 see_also = [
-  { title = "Literature Review", href = "https://www.lib.sfu.ca/about/branches-depts/slc/writing/assignments/lit-review" },
-  { title = "Literature Review", href = "https://owl.purdue.edu/owl/research_and_citation/conducting_research/writing_a_literature_review.html" },
-  { title = "Literature Review", href = "https://guides.library.jhu.edu/c.php?g=388754&p=8804148" },
+  { title = "SFU: What is a Literature Review?", href = "https://www.lib.sfu.ca/about/branches-depts/slc/writing/assignments/lit-review" },
+  { title = "Writing a Literature Review", href = "https://owl.purdue.edu/owl/research_and_citation/conducting_research/writing_a_literature_review.html" },
+  { title = "Write a Literature Review", href = "https://guides.library.jhu.edu/c.php?g=388754&p=8804148" },
   { title = "Video: Literature Reviews", href = "https://www.lib.ncsu.edu/videos/literature-reviews-overview-graduate-students" },
 ]
 +++
