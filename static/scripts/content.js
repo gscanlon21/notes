@@ -66,8 +66,10 @@ for (const element of Array.from(document.getElementsByTagName('code'))) {
 			const copyText = isBlock ? `${innerText}\n` : innerText;
 			navigator.clipboard.writeText(copyText).then(() => {
 				element.classList.remove('copied');
-				requestAnimationFrame(() => {
-					element.classList.add('copied');
+				requestAnimationFrame(() => { 
+					requestAnimationFrame(() => {
+						element.classList.add('copied');
+					});
 				});
 			});
 		});
@@ -83,7 +85,9 @@ for (const element of Array.from(document.getElementsByTagName('a'))) {
 			navigator.clipboard.writeText(copyText).then(() => {
 				copyElement.classList.remove('copied');
 				requestAnimationFrame(() => {
-					copyElement.classList.add('copied');
+					requestAnimationFrame(() => {
+						copyElement.classList.add('copied');
+					});
 				});
 			});
 			e.preventDefault();
