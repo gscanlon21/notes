@@ -71,14 +71,6 @@
 				</dd>
             {% endif %}
 
-			{% set key_words = page?.extra?.key_words | default(value=section?.extra?.key_words) %}
-			{% if key_words %} 
-				<dt>Key Words</dt>
-				{% for key_word in key_words %}
-					<dd>{{ key_word | safe }}</dd>
-				{% endfor %}
-            {% endif %}
-
             {% if page?.extra?.see_also | default(value=section?.extra?.see_also) %} 
 				<dt>See Also</dt>
 				{% for also in page?.extra?.see_also | default(value=section?.extra?.see_also) %}
@@ -209,6 +201,14 @@
 				<dt>Permalinks</dt>
 				{% for alias in page_aliases | default(value=section_aliases) %}
 					<dd><a href="/{{ alias | safe }}">/{{ alias | safe }}</a></dd>
+				{% endfor %}
+            {% endif %}
+
+			{% set key_words = page?.extra?.key_words | default(value=section?.extra?.key_words) %}
+			{% if key_words %} 
+				<dt>Key Words</dt>
+				{% for key_word in key_words %}
+					<dd>{{ key_word | safe }}</dd>
 				{% endfor %}
             {% endif %}
         </dl>

@@ -80,7 +80,7 @@ for (const element of Array.from(document.getElementsByTagName('code'))) {
 for (const element of Array.from(document.getElementsByTagName('a'))) {
 	element.addEventListener('click', (e) => {
 		if (element.href.startsWith('copy:')) {
-			const copyText = element.href.replace('copy:', '');
+			const copyText = decodeURIComponent(element.href.replace('copy:', '')) || element.innerText;
 			const copyElement = element.childElementCount > 0 ? element[0] : element;
 			navigator.clipboard.writeText(copyText).then(() => {
 				copyElement.classList.remove('copied');

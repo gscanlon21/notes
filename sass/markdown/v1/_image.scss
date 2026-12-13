@@ -14,7 +14,7 @@ article.v1 {
 			}
 		}
 
-		& > p {
+		& > p:first-of-type {
 			margin-block-start: $base-padding * 0.25;
 			padding: $base-padding * 0.5;
 
@@ -22,6 +22,13 @@ article.v1 {
 				max-height: 80vh;
 				max-width: 100%;
 			}
+		}
+
+		& > p:last-of-type {
+			margin-block-start: $base-padding * -0.5;
+			padding: $base-padding * 0.5;
+			color: color(--color-italic);
+			font-style: italic;
 		}
 	}
 }

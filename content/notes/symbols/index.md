@@ -451,6 +451,9 @@ _U+29F7_
 
 # Spaces
 
+**Encoded Space**
+: `%20`
+
 **No-Break Space**
 *U+00A0*
 : ` `
