@@ -59,8 +59,9 @@
 			padding-inline: $base-padding * 1;
 			padding-block: $base-padding * 2;
 			min-height: min-content;
+			box-sizing: border-box;
 			position: relative;
-			width: stretch;
+			width: 100%;
 
 			& > strong {
 				font-size: $base-font-size * 1.75;
