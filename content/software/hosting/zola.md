@@ -1,10 +1,10 @@
 +++
 title = "Zola"
 description = "Your one-stop static site engine."
-updated = 2027-01-01
 
 [extra]
 site = "https://www.getzola.org"
+updated = 2027-01-01
 see_also = [
 	{ title = "Tera Templating", href = "https://keats.github.io/tera/docs/"},
 	{ title = "Zola Documentation", href = "https://www.getzola.org/documentation/getting-started/overview/"},
