@@ -14,3 +14,10 @@ see_also = []
 : Exacerbates
 : Perpetuates
 : Reinforces
+
+**...heightened...**
+: Amplified
+: Enhanced
+: Reinforced
+: Magnified
+: Compounded
