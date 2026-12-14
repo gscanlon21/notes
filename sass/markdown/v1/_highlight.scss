@@ -1,0 +1,7 @@
+article.v1 {
+	strong > em, em > strong {	
+		color: color(--color-italic);
+		font-style: normal;
+		font-weight: 500;
+	}
+}
