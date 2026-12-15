@@ -11,14 +11,15 @@ article.v1 {
 
 	// Table headers
 	h6:has(+ .table-wrapper) {
+		margin-block-start: $base-padding * 1.1;
 		border-top-right-radius: $border-radius;
 		border-top-left-radius: $border-radius;
 		margin-block-end: $base-padding * -0.1;
-		margin-block-start: $base-padding / 2;
+		padding-block: $base-padding * 0.5;
 		font-size: $base-font-size * 0.9;
-		padding-block: $base-padding / 2;
 		padding-inline: $base-padding;
 		max-width: max-content;
+		font-weight: 500;
 
 		&:empty {
 			display: none;
