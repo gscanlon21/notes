@@ -1,6 +1,6 @@
 +++
 title = "Filters"
-in_search_index = false
+description = ""
 
 [extra]
 updated = 2026-01-01

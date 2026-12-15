@@ -1,6 +1,6 @@
 +++
 title = "Date Tables"
-in_search_index = false
+description = ""
 
 [extra]
 updated = 2026-01-01
@@ -15,6 +15,7 @@ see_also = [
 # Power Query (M)
 
 ```
+{% raw %}
 let
     Source = List.Dates(
         #date(2020, 1, 1),
@@ -34,11 +35,13 @@ let
     AddDayNumber = Table.AddColumn(AddDayName, "Day Number", each Date.DayOfWeek([Date], Day.Monday) + 1, Int64.Type)
 in
     AddDayNumber
+{% endraw %}
 ```
 
 # DAX
 
 ```
+{% raw %}
 DateTable = ADDCOLUMNS(
     CALENDAR(
         DATE(2020, 1, 1),
@@ -54,10 +57,13 @@ DateTable = ADDCOLUMNS(
     "Day Name", FORMAT([Date], "DDDD"),
     "Day Number", WEEKDAY([Date], 2)
 )
+{% endraw %}
 ```
 
 
 # DateTime Column to DateOnly
 ```
+{% raw %}
 #"Inserted date" = Table.AddColumn(#"Renamed Columns", "Submitted Date", each DateTime.Date([Submitted]), type nullable date)
+{% endraw %}
 ```

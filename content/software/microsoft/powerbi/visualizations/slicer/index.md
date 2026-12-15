@@ -1,7 +1,6 @@
 +++
 title = "Slicer"
 description = ""
-sort_by = "title"
 
 [extra]
 updated = 2026-01-01
