@@ -13,6 +13,15 @@ see_also = [
 
 
 
+**Newsletters**
+: "Melissa, The Melittologist's Newsletter, is a regular newsletter for the dissemination of information on the study of solitary and social bees"
+: "Bumble Bee Quest Newsletter,"
+: "Bee-L is an electronic bulletin board,"
+: "International Bee Research Association...IBRA publishes Bee World, Apicultural Abstracts, and the Journal of Apicultural Research"
+: "International Commission for Plant-Bee Relationships The ICPBR "
+
+
+
 # Health
 
 **[Arnold's Pump Club](https://arnoldspumpclub.com/)**
