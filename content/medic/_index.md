@@ -10,7 +10,9 @@ see_also = [
   { title = "Fullscript Supplements", href = "https://fullscript.com/" },
   { title = "Debrox Earwax Removal Aid", href = "https://www.debrox.com/" },
   { title = "Radiology Assist", href = "https://radiologyassist.com/" },
-  { title = "Clinical Trails", href = "https://clinicaltrials.gov/" }
+  { title = "Clinical Trails", href = "https://clinicaltrials.gov/" },
+  { title = "Mayo Clinical Trials", href = "https://www.mayo.edu/research/clinical-trials" },
+  { title = "Clinical Trials", href = "https://medicine.washu.edu/patient-care/clinical-trials/" },
 ]
 +++
 
