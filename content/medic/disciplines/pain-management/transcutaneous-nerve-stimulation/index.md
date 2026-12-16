@@ -1,6 +1,6 @@
 +++
 title = "Transcutaneous Nerve Stimulation"
-description = "Electrically stimulating nerves with the goal of overwhelming and resetting errant signals."
+description = "Transcutaneous Electrical Nerve Stimulation (TENS) uses electrical impulses delivered via skin-contact electrodes to stimulate nerves."
 aliases = ["transcutaneous-nerve-stimulation"]
 
 [extra]
