@@ -109,6 +109,33 @@ for (const header of Array.from(document.querySelectorAll("h1, h2, h3, h4"))) {
 	}
 }
 
+// Update query string hash to current header in view.
+const headers = document.querySelectorAll("h1[id], h2[id], h3[id], h4[id]");
+const observer = new IntersectionObserver((items) => {
+	const visibleHeaders = items.filter(item => item.isIntersecting)
+		.sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+
+	if (visibleHeaders.length) {
+		const id = visibleHeaders[0].target.id;
+		history.replaceState(null, "", `#${id}`);
+	}
+}, { rootMargin: "20% 0px -80% 0px", threshold: 0 });
+headers.forEach(header => observer.observe(header));
+
+// Go to hash after refresh.
+window.addEventListener("load", () => {
+	if (!window.location.hash || window.navigation.activation.navigationType !== 'reload') {
+		return;
+	}
+
+	const id = decodeURIComponent(window.location.hash.slice(1));
+	const header = document.getElementById(id);
+	header?.scrollIntoView({
+		behavior: "instant",
+		block: "start"
+	});
+});
+
 let i, j = 0; // Allow checking the list items.
 for (const element of Array.from(document.getElementsByClassName("checklist-wrapper"))) {
 	for (const inputElement of element.getElementsByTagName("input")) {
