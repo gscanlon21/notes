@@ -40,7 +40,7 @@ see_also = [
 : - [x] Match Case
 
 **Find**
-: `([a-z]{2}\.) ([A-Z][a-z])`
+: `(\s\b[a-z]{4,}\.|\s\b[\d\w]{4}\)\.) ([A-Z])`
 
 **Replace**
 : `$1\n$2`
