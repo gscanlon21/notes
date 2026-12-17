@@ -34,3 +34,14 @@ see_also = [
 ^.*("Permalink").*\r?\n?
 ```
 
+# Newline Sentences
+
+**Options**
+: - [x] Match Case
+
+**Find**
+: `([a-z]{2}\.) ([A-Z][a-z])`
+
+**Replace**
+: `$1\n$2`
+

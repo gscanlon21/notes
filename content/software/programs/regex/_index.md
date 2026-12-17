@@ -127,7 +127,7 @@ see_also = [
 
 
 
-# Find & Replace
+# Capture Groups
 
 **Find**
 : Capture groups are listed in parenthesis.
@@ -136,3 +136,4 @@ see_also = [
 **Replace**
 : Capture groups are referenced by $index.
 : `$1`
+
