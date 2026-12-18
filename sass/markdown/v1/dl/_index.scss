@@ -57,10 +57,14 @@ article.v1 {
 				padding-block-end: $base-padding * 0.3;
 			}
 
-			&:has(> strong):has(+dd > ul), 
-			&:has(> strong):has(+dd > ol),
-			&:has(> strong):has(+dd > menu) {
+			&:has(+dd > ul), 
+			&:has(+dd > ol),
+			&:has(+dd > menu) {
 				padding-block-end: $base-padding * 0.2;
+
+				& > strong {
+					font-weight: 500;
+				}
 			}
 
 			&:has(+dt) {

@@ -43,16 +43,15 @@ $breakpoint-large: calc(#{$body-margin} + #{$body-margin} + #{$body-width-min} +
 
 @mixin light-theme() {
 	--color-bg: #{to-rgb(#fff)};
-	--color-bg-alt: #{to-rgb(#333)};
 
 	--color-text: #{to-rgb(#000)};
-	--color-text-alt: #{to-rgb(#fff)};
 	--color-italic: #{to-rgb(#800000)};
+	--color-selection: #{to-rgb(rgb(150, 100, 150))};
 	--color-complete: #{to-rgb(#008000)};
 	--color-copy: #{to-rgb(#7FFFD4)};
 
 	// Header colors
-	--color-h1: #{to-rgb(#000)};
+	--color-h1: var(--color-text);
 	--color-h2: #{to-rgb(#DC143C)};
 	--color-h3: #{to-rgb(#32CD32)};
 	--color-h4: #{to-rgb(#1E90FF)};
@@ -78,24 +77,23 @@ $breakpoint-large: calc(#{$body-margin} + #{$body-margin} + #{$body-width-min} +
 }
 
 @mixin dark-theme() {
-	--color-bg: #{to-rgb(#333)};
-	--color-bg-alt: #{to-rgb(#fff)};
+	--color-bg: #{to-rgb(rgb(27, 30, 32))};
 	
-	--color-text: #{to-rgb(#fff)};
-	--color-text-alt: #{to-rgb(#000)};
-	--color-italic: #{to-rgb(#FFB6C1)};
+	--color-text: #{to-rgb(rgb(214, 216, 218))};
+	--color-italic: #{to-rgb(rgb(250, 182, 193))};
+	--color-selection: #{to-rgb(rgb(150, 100, 150))};
 	--color-complete: #{to-rgb(#008000)};
 	--color-copy: #{to-rgb(#66CDAA)};
 
 	// Header colors
-	--color-h1: #{to-rgb(#fff)};
+	--color-h1: var(--color-text);
 	--color-h2: #{to-rgb(#DC143C)};
 	--color-h3: #{to-rgb(#32CD32)};
 	--color-h4: #{to-rgb(#1E90FF)};
 
 	// Link coloring
-	--color-link: 109,182,255;
-	--color-link-visited: 182,109,255;
+	--color-link: #{to-rgb(rgb(109, 182, 255))};
+	--color-link-visited: #{to-rgb(rgb(182, 109, 255))};
 	--color-link: var(--color-link-visited);
 
 	// Color of code
