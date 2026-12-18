@@ -57,6 +57,10 @@ article.v1 {
 				padding-block-end: $base-padding * 0.3;
 			}
 
+			& > strong {
+				font-weight: 500;
+			}
+
 			&:has(+dd > ul), 
 			&:has(+dd > ol),
 			&:has(+dd > menu) {
