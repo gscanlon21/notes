@@ -140,7 +140,6 @@ function updateActiveHeader() {
 }
 window.addEventListener("scroll", updateActiveHeader, { passive: true });
 window.addEventListener("resize", updateActiveHeader);
-updateActiveHeader();
 
 let i, j = 0; // Allow checking the list items.
 for (const element of Array.from(document.getElementsByClassName("checklist-wrapper"))) {
