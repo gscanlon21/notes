@@ -1,11 +1,3 @@
 ::selection {
-    background-color: color(--color-selection);
-}
-
-::-moz-selection {
-    background-color: color(--color-selection);
-}
-
-::-webkit-selection {
-    background-color: color(--color-selection);
+    background-color: color(--color-selection, 0.75);
 }

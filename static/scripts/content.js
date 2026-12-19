@@ -109,32 +109,38 @@ for (const header of Array.from(document.querySelectorAll("h1, h2, h3, h4"))) {
 	}
 }
 
-// Update query string hash to current header in view.
-const headers = document.querySelectorAll("h1[id], h2[id], h3[id], h4[id]");
-const observer = new IntersectionObserver((items) => {
-	const visibleHeaders = items.filter(item => item.isIntersecting)
-		.sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-
-	if (visibleHeaders.length) {
-		const id = visibleHeaders[0].target.id;
-		history.replaceState(null, "", `#${id}`);
-	}
-}, { rootMargin: "20% 0px -80% 0px", threshold: 0 });
-headers.forEach(header => observer.observe(header));
-
-// Go to hash after refresh.
-window.addEventListener("load", () => {
-	if (!window.location.hash || window.navigation.activation.navigationType !== 'reload') {
-		return;
-	}
-
+// Go to hash after refresh. Do this before the hash is updated.
+if (window.location.hash && window.navigation.activation.navigationType === 'reload') {
 	const id = decodeURIComponent(window.location.hash.slice(1));
 	const header = document.getElementById(id);
 	header?.scrollIntoView({
 		behavior: "instant",
-		block: "start"
+		block: "start",
 	});
-});
+}
+
+// Update query string hash to current header in view.
+const headers = document.querySelectorAll("h1[id], h2[id], h3[id], h4[id]");
+function updateActiveHeader() {
+	const pxFromTopOfScreen = 100;
+	let closestDistance = Infinity;
+	let closestHeader = null;
+	
+	for (const header of headers) {
+		const distance = Math.abs(header.getBoundingClientRect().top - pxFromTopOfScreen);
+		if (distance < closestDistance) {
+			closestDistance = distance;
+			closestHeader = header;
+		}
+	}
+
+	if (closestHeader && location.hash !== `#${closestHeader.id}`) {
+		history.replaceState(null, "", `#${closestHeader.id}`);
+	}
+}
+window.addEventListener("scroll", updateActiveHeader, { passive: true });
+window.addEventListener("resize", updateActiveHeader);
+updateActiveHeader();
 
 let i, j = 0; // Allow checking the list items.
 for (const element of Array.from(document.getElementsByClassName("checklist-wrapper"))) {
