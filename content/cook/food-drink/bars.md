@@ -1,8 +1,9 @@
 +++
 title = "Bars"
-updated = 2027-01-01
+description = ""
 
 [extra]
+updated = 2027-01-01
 site_version = 1
 toc_level = 2
 see_also = []
@@ -12,10 +13,10 @@ see_also = []
 
 
 **TruBar**
-: > - [ ]
-  > - [ ]
-  > - [ ]
-  > - [ ]
+: > - [x]
+  > - [x]
+  > - [x]
+  > - [x]
   > - [ ]
 
   

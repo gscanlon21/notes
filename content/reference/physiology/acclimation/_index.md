@@ -274,7 +274,7 @@ _[Article](https://pubmed.ncbi.nlm.nih.gov/37689750/)_
 
 **?**
 et al.
-_[ArticlePMC13076645/](https://pmc.ncbi.nlm.nih.gov/articles/PMC13076645/)_
+_[Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13076645/)_
 : ?
 
 **?**
@@ -284,7 +284,7 @@ _[Article](https://pubmed.ncbi.nlm.nih.gov/30956140/)_
 
 **?**
 et al.
-_[Article//github.gersteinlab.org/exceRpt/)_
+_[Article](https://github.gersteinlab.org/exceRpt/)_
 : ?
 
 **?**
