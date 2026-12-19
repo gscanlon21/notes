@@ -150,3 +150,24 @@ alerts = []
 // Increase the font size of the file explorer.
 "window.zoomLevel": 1,
 ```
+
+
+# Themes
+
+**Light Modern**
+_Light Theme_
+: > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x]
+
+
+**Kimbie Dark**
+_Dark Theme_
+: > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x] 
+  > - [x]
+  
