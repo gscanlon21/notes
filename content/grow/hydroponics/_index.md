@@ -40,7 +40,7 @@ EC
 
 ## Units
 
-**Parts per Million**
+**parts per million**
 ppm
 : A unit that describes dimensionless quantities such as volume fractions. 
 : For describing carbon dioxide concentrations it is a molar basis.
@@ -50,7 +50,8 @@ ppm
 : A unit of measurement for electrical conductivity.
 
 **mole**
-: A number of anything equal to 6.02 x 10<sup>23</sup> items. We use it to quantify the number of photons between 400-700 nm of PAR light plants receive.
+: A number of anything equal to $$6.02 \times 10^{23}$$ items.
+: Used to quantify the number of photons between 400-700 nm of PAR light plants receive.
 
 **moles per square meter per day**
 mol/m²/d
