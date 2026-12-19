@@ -1,25 +1,22 @@
 +++
-title = "SQL Server"
+title = "Microsoft SQL Server"
 sort_by = "title"
 
 [extra]
-version = 2019
+updated = 2025-01-01
 see_also = [
-    { title = "Powershell Commands", href = "https://dbatools.io/" }
+  { title = "Powershell Commands", href = "https://dbatools.io/" },
 ]
 +++
 
 {{ <hidden page={page} section={section} /> }}
 
 
-
 # Microsoft SQL Server
 
 ## Metadata
 
-### View the service name and account
-
-```sql
+```sql, header=View the Service Name and Account
 
 SELECT servicename, service_account
 FROM sys.dm_server_services
@@ -30,18 +27,15 @@ GO
 
 ### Creating Indexes
 
-#### Create a unique index
-```sql
+```sql, header=Create a Unique Index
 CREATE UNIQUE INDEX idx_tablename_columnname ON tablename (columnname);
 ```
 
-#### Create a clustered index
-```sql
+```sql, header=Create a Clustered Index
 CREATE UNIQUE INDEX idx_tablename_columnname ON tablename (columnname);
 ```
 
-#### Create a non clustered index
-```sql
+```sql, header=Create a Non-Clustered Index
 CREATE INDEX idx_tablename_columnname ON tablename (columnname);
 ```
 
@@ -58,9 +52,7 @@ FROM (VALUES (@Id, @title), (1123, 'title')) AS literals (Id, Title)
 
 ## Table Types
 
-View user-defined table types
-
-```sql
+```sql, header=View User-Defined Table Types
 
 SELECT * FROM [sys].[objects]
 WHERE [type] = 'TT'
