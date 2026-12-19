@@ -9,6 +9,7 @@ toc_level = 2
 see_also = [
   { title = "Libro.fm", href = "https://libro.fm/" },
   { title = "The StoryGraph", href = "https://thestorygraph.com/" },
+  { title = "Bookshop.org", href = "https://bookshop.org/" },
 ]
 +++
 
