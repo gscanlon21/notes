@@ -10,10 +10,6 @@ see_also = []
 {{ <hidden page={page} section={section} /> }}
 
 
-> [!NOTE]
-> Painted Crosswalks? Canopy Cover? Sidewalks? Shade!
-
-
 # Terminology
 
 **Conspecifics**
