@@ -19,35 +19,23 @@ see_also = []
 >> Algae Growth
 
 
-# Types of Equipment
+# Supplies
 
 **Mason Jars**
 : Get 64oz jars so you don't have to re-fill the water halfway through a crop of lettuce. 
 
+
+## Grow Mediums
+
+**Clay Pebbles**
+: ?
+
 **Rapid Rooter**
-: Rapid Rooter Replacement Plugs
-
-**Plant Food**
-: ?
-
-
-## Mediums
-**Clay Pellets**
-: ?
-
-
-## Plant Food
-**AeroGarden Liquid Plant Food**
-: How much goes in a half gallon for lettuce? basil?
+: Don't use these because they are peat moss and over-harvesting harms ecosystems.
 
 
 ## Fertilizers
 
-
-
-# Growing Kits
-
-- [ ] 1 64oz Mason Jar
-
-
+**Jack's 12-4-16 RO**
+: ?
 
