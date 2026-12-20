@@ -17,11 +17,7 @@ see_also = [
 
 {{ <hidden page={page} section={section} /> }}
 
+
 > [!NOTE]
 > Plants do not contain the flexible protein keratin.
 
-
-- Green Algae EyeSpots
-- Magnetic Field Detection
-- Evolution of consumer of numerous proteins.
-  - Fungi eating keratin and chitin.
