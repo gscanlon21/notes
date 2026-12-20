@@ -11,7 +11,6 @@ see_also = []
 
 
 
-
 # Commentaries
 
 **Oxygen and mammalian cell culture: are we repeating the experiment of Dr. Ox?**
@@ -33,7 +32,6 @@ _[Research Article](/doi/10.1371/journal.pone.0299661.pdf)_
   > - [x] 
   > - [x] 
   > - [x] 
-
 
 
 # Review Articles

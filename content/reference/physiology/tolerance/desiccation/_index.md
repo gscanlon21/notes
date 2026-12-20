@@ -14,7 +14,6 @@ see_also = []
 
 
 
-
 # Editorials
 
 **Cas12a-mediated gene targeting by sequential transformation strategy in _Arabidopsis_ thaliana**

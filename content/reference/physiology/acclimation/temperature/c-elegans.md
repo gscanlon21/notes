@@ -12,7 +12,6 @@ see_also = []
 
 
 
-
 # Research Articles
 
 **Natural variations of cold tolerance and temperature acclimation in Caenorhabditis elegans**

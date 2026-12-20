@@ -55,17 +55,12 @@ _[Review Article](/doi/10.1111/nyas.13974.pdf)_
 # Research Articles
 
 **Formation and regulation of adaptive response in nematode Caenorhabditis elegans**
-? ? 
-_[Research Article](/doi/10.1155/2012/564093.pdf)_ 
+Zhao & Wang, 2012
+_[Research Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC3446806/)_ 
 : ?
 
 
 # Uncategorized
-
-**Rapid adaptation through genomic and epigenomic responses following translocations in an endangered salmonid**
-et al. 
-_[Article](/doi/10.1111/eva.13267.pdf)_ 
-: ?
 
 **Vitamin E supplementation and lifespan in model organisms**
 ? ? 

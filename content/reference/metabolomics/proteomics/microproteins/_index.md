@@ -13,8 +13,6 @@ see_also = []
 {{ <hidden page={page} section={section} /> }}
 
 
-
-
 # Review Articles
 
 **Small ORFs, Big Insights: Drosophila as a Model to Unraveling Microprotein Functions**
@@ -56,59 +54,4 @@ Mackowiak et al. 2015
 _[Research Article](/doi/10.1186/s13059-015-0742-x.pdf)_ 
 : "Taken together, we identify hundreds of previously unknown conserved sORFs in major model organisms."
 : "We thus provide an integrated resource of putatively functional micropeptides for functional validation in vivo."
-
-
-# Uncategorized
-
-**Finding functional microproteins**
-Azam et al. 2025 
-_[Author Manuscript](/doi/10.1016/j.tig.2024.12.001.pdf)_ 
-: ?
-
-
-**Mining for Micropeptides**
-Makarewich et al. 2017
-_[Author Manuscript](/doi/10.1016/j.tcb.2017.04.006.pdf)_ 
-: ?
-
-**Microproteins in Metabolism**
-Wadding-Lee et al. 2025 
-_[Review Article](/doi/10.3390/cells14120859.pdf)_ 
-: ?
-
-**The Small Open Reading Frame-Encoded Peptides: Advances in Methodologies and Functional Studies**
-Chen et al. 2021 
-_[Article](https://ira.lib.polyu.edu.hk/bitstream/10397/95716/1/Chen_Open_Reading_Frame%E2%80%90Encoded.pdf)_ 
-: ?
-
-
-**Casting CRISPR-Cas13d to fish for microprotein functions in animal development**
-Treichel et al. 2022 
-_[Review Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC9700322/)_ 
-: ?
-
-
-**Eukaryotic Microproteins**
-Jaunbocus et al. 2025
-_[Review Article](/doi/10.1146/annurev-biochem-080124-012840.pdf)_ 
-: ?
-
-
-**Long non-coding RNA-encoded micropeptides: functions, mechanisms and implications**
-Xiao et al. 2024
-_[Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC11499885/)_ 
-: ?
-
-
-**Noncanonical microprotein regulation of immunity**
-Nichols et al. 2024
-_[Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC11403233/)_ 
-: ?
-
-
-**Unveiling the multifaceted roles of long non-coding RNA CTBP1-DT in human diseases: Special attention to its microprotein-encoding potential**
-Yang 2025
-_[Article](https://pubmed.ncbi.nlm.nih.gov/40020329/)_ 
-: ?
-
 

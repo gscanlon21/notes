@@ -18,7 +18,6 @@ see_also = [
 
 
 
-
 # Terminology
 
 **Virus-Induced Genome Editing**

@@ -13,35 +13,10 @@ see_also = []
 
 
 
-
-
-# Uncategorized
+# Review Articles
 
 **Dissecting the mechanisms of cell division**
 Ong & Torres 2019
 _[Review Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC6663871/)_ 
 : ?
 
-
-**Proteomics in Cell Division**
-? ? 
-_[Article](/doi/10.1002/pmic.201600100.pdf)_ 
-: ?
-
-
-**Symmetry Does not Come for Free: Cellular Mechanisms to Achieve a Symmetric Cell Division**
-? ? 
-_[Article](/doi/10.1007/978-3-319-53150-2_14.pdf)_ 
-: ?
-
-
-**Genetic elements promote retention of extrachromosomal DNA in cancer cells**
-? ? 
-_[Article](/doi/10.1038/s41586-025-09764-8.pdf)_ 
-: ?
-
-
-**Hitchhiking on chromosomes: A persistence strategy shared by diverse selfish DNA elements**
-? ? 
-_[Article](/doi/10.1016/j.plasmid.2019.01.004.pdf)_ 
-: ?

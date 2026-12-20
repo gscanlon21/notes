@@ -14,8 +14,6 @@ see_also = []
 
 
 
-
-
 # Data Articles
 
 **Transcriptomic dataset from _Arabidopsis thaliana_ seedlings in response to Pseudomonas aeruginosa mono-rhamnolipids**

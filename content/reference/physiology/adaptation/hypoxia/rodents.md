@@ -12,7 +12,6 @@ see_also = []
 
 
 
-
 # Research Articles
 
 **Prenatal hypoxia produces memory deficits associated with impairment of long-term synaptic plasticity in young rats**
@@ -59,7 +58,6 @@ Wollen et al. 2013
 _[Research Article](/doi/10.1038/pr.2013.140.pdf)_ 
 : ?
 
-
 **Transcriptome profiling of the newborn mouse brain after hypoxia–reoxygenation: hyperoxic reoxygenation induces inflammatory and energy failure responsive genes**
 Wollen et al. 2014
 _[Research Article](/doi/10.1038/pr.2013.249.pdf)_ 
@@ -75,25 +73,4 @@ _[Review Article](/doi/10.1016/j.siny.2020.101078.pdf)_
 : "The premature infant is to some extent protected from hypoxia, however defense against hyperoxia is poorly developed."
 : "In the lungs of newborn mice reoxygenated with hyperoxia (60 or 100% oxygen) differentially expression of several hundreds of genes was induced compared to reoxygenation with air. This effect was enhanced remarkably when hyperoxia followed hypoxia with almost a doubling of induced genes. Hyperoxia resulted in up-regulation of genes related to HIF-1 responsive genes, pathways related to cell cycling, nucleotide excision, nucleotide excision repair, mammalian target of rapamycin (mTOR) signaling pathway including genes related to growth (VegfC, Pgf) and signal transduction. DNA polymerase was downregulated by hyperoxia, hence reducing DNA replication."
 : "In the mouse brain, hyperoxia down regulated genes related to DNA replication and to oxidative phosphorylation and increased cell death in the brainstem. In general, following hypoxia, hyperoxic reoxygenation induced a stronger brain inflammatory gene response than reoxygenation with air."
-
-
-
-# Uncategorized
-
-**Impact of Room Air Resuscitation on Early Growth Response Gene-1 in a Neonatal Piglet Model of Cerebral Hypoxic Ischemia**
-Tyree et al. 2006 
-_[Research Article](/doi/10.1203/01.pdr.0000199908.30751.ef.pdf)_ 
-: ?
-
-
-**Temporal Patterns of Gene Expression Profiles in the Neonatal Mouse Lung after Hypoxia-Reoxygenation**
-Rognlien et al. 2016 
-_[Research Article](/doi/10.1159/000447322.pdf)_ 
-: ?
-
-
-**Differential Effects of Normoxic and Hyperoxic Reperfusion on Global Myocardial Ischemia-Reperfusion Injury**
-Peng et al. 2018 
-_[Research Article](/doi/10.1053/j.semtcvs.2018.09.018.pdf)_ 
-: ?
 

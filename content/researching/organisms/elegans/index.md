@@ -13,8 +13,6 @@ see_also = [
 {{ <hidden page={page} section={section} /> }}
 
 
-
-
 # Review Articles
 
 **Caenorhabditis elegans: A Convenient In Vivo Model for Assessing the Impact of Food Bioactive Compounds on Obesity, Aging, and Alzheimer's Disease**
@@ -49,62 +47,4 @@ _[Data Article](/doi/10.1016/j.dib.2019.104152.pdf)_
 : - "Possibility to select genes with the desired features of the expression values (high/low, with high or low standard deviation from the mean among a large number of individuals, usefulness as a reference gene in gene expression studies).
 : - "Possibility to select genomic segments with high/low expression values (mean of expression values of the genes contained in the segment), thus also identifying genomic open chromatin domains."
 : - "The quantitative reference values of the enzyme mRNAs might be used in metabolic network models for the validation of hypotheses about the relationships among mRNA levels, corresponding enzymatic proteins and the quantities of their substrates or products obtained by metabolome experiments."
-
-
-# Uncategorized
-
-**Modeling Alzheimer's Disease in Caenorhabditis elegans**
- et al. 
-_[Article](/doi/10.3390/biomedicines10020288.pdf)_ 
-: ?
-
-**A C. elegans model of familial Alzheimer's disease shows age-dependent synaptic degeneration independent of amyloid β-peptide**
- et al. 
-_[Article](/doi/10.1016/j.nbd.2026.107267.pdf)_ 
-: ?
-
-**Oxidative stress mechanisms underlying Parkinson's disease-associated neurodegeneration in C. elegans**
- et al. 
-_[Article](/doi/10.3390/ijms141123103.pdf)_ 
-: ?
-
-**Defense against oxidative stress in Caenorhabditis elegans by dark tea**
- et al. 
-_[Article](/doi/10.3389/fvets.2023.1342747.pdf)_ 
-: ?
-
-**Application of Caenorhabditis elegans for Research on Endoplasmic Reticulum Stress**
- et al. 
-_[Article](/doi/10.3746/pnf.2018.23.4.275.pdf)_ 
-: ?
-
-**Chemically induced models of Parkinson's disease**
-et al.
-_[Article](https://pubmed.ncbi.nlm.nih.gov/34673252/)_
-: ?
-
-**Worms under stress: C. elegans stress response and its relevance to complex human disease and aging**
-et al.
-_[Article](https://pubmed.ncbi.nlm.nih.gov/23428113/)_
-: ?
-
-**Using C. elegans as a model for neurodegenerative diseases: Methodology and evaluation**
-et al.
-_[Article](https://pubmed.ncbi.nlm.nih.gov/38880519/)_
-: ?
-
-**FOXO transcription factors as mediators of stress adaptation**
-et al.
-_[Article](https://pubmed.ncbi.nlm.nih.gov/37710009/)_
-: ?
-
-**C. elegans as a model to study mitochondrial biology and disease**
-et al.
-_[Article](https://pubmed.ncbi.nlm.nih.gov/37149409/)_
-: ?
-
-**Modeling stress-induced proteinopathies in Caenorhabditis elegans**
-et al.
-_[Article](https://pubmed.ncbi.nlm.nih.gov/41724566/)_
-: ?
 
