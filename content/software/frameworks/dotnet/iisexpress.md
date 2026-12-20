@@ -15,8 +15,7 @@ see_also = []
 
 ## Configuration Info
 
-###### applicationhost.config
-```config
+```config, header=applicationhost.config
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
     IIS configuration sections.
@@ -43,20 +42,15 @@ see_also = []
 
 ## Enable Directory Browsing
 
-###### <project>/web.config
-```config
-
+```config, header=<project>/web.config
 <configuration>
   <system.webServer>
     <directoryBrowse enabled="true" />
   </system.webServer>
 </configuration>
 ```
-######
 
-###### applicationhost.config
-```config
-
+```config, header=applicationhost.config
 <configuration>
   <configSections>
     <sectionGroup name="system.webServer">
@@ -68,11 +62,9 @@ see_also = []
 
 ## Disable Logging
 
-Comment out the following modules
 
-###### applicationhost.config
-```config
 
+```config, header=Comment out the following modules, footer=applicationhost.config
 <!--<add name="HttpLoggingModule" image="%IIS_BIN%\loghttp.dll" />-->
 <!--<add name="HttpLoggingModule" lockItem="true" />-->
 ```
@@ -82,7 +74,6 @@ Comment out the following modules
 ### Use a self-signed certificate
 
 ```powershell
-
 cd "C:\Program Files\IIS Express"
 .\IisExpressAdminCmd.exe setupsslUrl -url:https://localhost:443/ -UseSelfSigned
 ```
