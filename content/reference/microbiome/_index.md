@@ -12,27 +12,11 @@ see_also = []
 
 
 
-
 # Uncategorized
-
-**Recent Advances in Folates and Autoantibodies against Folate Receptors in Early Pregnancy and Miscarriage**
- et al. 
-_[Article](/doi/10.3390/nu15234882.pdf)_ 
-: ?
 
 **The Role of Folate Receptor α Autoantibodies in Folate Deficiency, Disease Severity, and Treatment Response in Adolescents with Major Depressive Disorder**
  et al. 
 _[Article](/doi/10.1016/j.tjnut.2025.05.012.pdf)_ 
-: ?
-
-**Identification and characterization of a skin microbiome on Caenorhabditis elegans suggests environmental microbes confer cuticle protection**
- et al. 
-_[Article](/doi/10.1128/spectrum.00169-24.pdf)_ 
-: ?
-
-**Absorption and Metabolism of Urolithin A and Ellagic Acid in Mice and Their Cytotoxicity in Human Colorectal Cancer Cells**
- et al. 
-_[Article](/doi/10.1155/2023/8264716.pdf)_ 
 : ?
 
 **Microbial genetic composition regulates host social behavior**
