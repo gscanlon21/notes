@@ -30,8 +30,8 @@ const generateCircleChart = (elem, circles, radius) => {
 	chart.style.height = `${radius * 2}px`;
 	for (let i = 0; i < circles; i++) {
 		const rotation = 360 / circles * i;
-		const cell = document.createElement("div").aWithClass('circle');
-		const text = document.createElement("div").aWithClass('letter');
+		const cell = document.createElement("div").addClass('circle');
+		const text = document.createElement("div").addClass('letter');
 		cell.style.transform = `rotate(${rotation}deg)`;
 
 		redGreenCheck.checked ? cell.classList.add(redOrGreen()) : void(0);

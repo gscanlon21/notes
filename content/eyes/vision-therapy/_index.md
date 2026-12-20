@@ -64,7 +64,8 @@ _Requires an Aperture Rule Trainer!_
 : ?
 
 **[Line Counting](/vision-therapy/line-counting)**
-: ?
+: A barcode-like display of vertical lines that are tallied together.
+: The difficulty increases as the number of lines increase.
 
 **[Number Dots](/vision-therapy/number-dots)**
 : ?

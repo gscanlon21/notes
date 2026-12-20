@@ -44,7 +44,7 @@ const generateLetterSearch = (_, count, gap) => {
 	const placedLetters = [];
 	const chartRect = chart.getBoundingClientRect();
 	for (let i = 0; i < count; i++) {
-		const letter = document.createElement("div").aWithClass('letter');
+		const letter = document.createElement("div").addClass('letter');
 
 		redGreenCheck.checked ? letter.classList.add(redOrGreen()) : void(0);
 

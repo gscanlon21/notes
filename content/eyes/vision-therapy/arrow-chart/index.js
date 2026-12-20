@@ -22,7 +22,7 @@ const generateArrowChart = () => {
 	chart.style.gridTemplateColumns = `repeat(${Consts.ROWS_COLS}, minmax(0, 1fr))`;
 
 	for (let i = 0; i < Consts.ROWS_COLS * Consts.ROWS_COLS; i++) {
-		const cell = document.createElement("div").aWithClass('arrow');
+		const cell = document.createElement("div").addClass('arrow');
 
 		redGreenCheck.checked ? cell.classList.add(redOrGreen()) : void(0);
 		

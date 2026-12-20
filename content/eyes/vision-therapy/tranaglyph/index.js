@@ -21,8 +21,8 @@ const generateChart = () => {
 	chartRight.innerHTML = null;
 
 	const imageArr = getImageArray().aShuffle();
-	const left = document.createElement("div").aWithClass('image');
-	const right = document.createElement("div").aWithClass('image');
+	const left = document.createElement("div").addClass('image');
+	const right = document.createElement("div").addClass('image');
 
 	if (redGreenCheck.checked) {
 		left.classList.add('red');

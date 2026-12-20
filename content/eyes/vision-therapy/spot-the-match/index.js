@@ -45,8 +45,8 @@ const generateChart = () => {
 	const images = [];
 	const imageArr = getImageArray().aShuffle();
 	for (let i = 1; i < Consts.ROWS * Consts.COLS; i++) {
-		const left = document.createElement("div").aWithClass('image');
-		const right = document.createElement("div").aWithClass('image');
+		const left = document.createElement("div").addClass('image');
+		const right = document.createElement("div").addClass('image');
 
 		redGreenCheck.checked ? left.classList.add(redOrGreen()) : void(0);
 		redGreenCheck.checked ? right.classList.add(redOrGreen()) : void(0);

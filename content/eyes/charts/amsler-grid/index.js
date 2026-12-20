@@ -10,7 +10,7 @@ const generateChart = () => {
 
 	const rowsCols = parseInt(rowsColsRange.value);
 	for (let i = 0; i < rowsCols * 2; i++) {
-		const cell = document.createElement("div").aWithClass('line');
+		const cell = document.createElement("div").addClass('line');
 		
 		const index = Math.floor(i / 2) + 1;
 		if (i % 2 === 0) {
@@ -24,7 +24,7 @@ const generateChart = () => {
 		chart.appendChild(cell);
 	}
 
-	const dot = document.createElement("div").aWithClass('dot');
+	const dot = document.createElement("div").addClass('dot');
 	dot.style.gridColumn = Math.ceil(rowsCols / 2);
 	dot.style.gridRow = Math.ceil(rowsCols / 2);
 	chart.appendChild(dot);

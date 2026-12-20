@@ -25,10 +25,10 @@ const generateHartChart = () => {
 	const rowRefNumbers = Array.from(numbers).toReversed();
 	const colRefNumbers = Array.from(numbers).toReversed();
 	for (let i = 0; i < Consts.ROWS_COLS * Consts.ROWS_COLS; i++) {
-		const cell = document.createElement("div").aWithClass('letter');
+		const cell = document.createElement("div").addClass('letter');
 		
 		if (gridRefCheck.checked && i === 0) {
-			const ref = document.createElement("div").aWithClass('ref').aWithClass('row').aWithClass('col');
+			const ref = document.createElement("div").addClass('ref').addClass('row').addClass('col');
 			if (startCheck.checked) {
 				rowRefNumbers.pop();
 				colRefNumbers.pop();
@@ -37,10 +37,10 @@ const generateHartChart = () => {
 		}
 
 		if (gridRefCheck.checked && i % (Consts.ROWS_COLS) === 0) {
-			const rowRef = document.createElement("div").aWithClass('ref').aWithClass('row');
+			const rowRef = document.createElement("div").addClass('ref').addClass('row');
 			rowRef.textContent = rowRefNumbers.pop();
 			chart.appendChild(rowRef);
-			const colRef = document.createElement("div").aWithClass('ref').aWithClass('col');
+			const colRef = document.createElement("div").addClass('ref').addClass('col');
 			colRef.textContent = colRefNumbers.pop();
 			chart.appendChild(colRef);
 		}

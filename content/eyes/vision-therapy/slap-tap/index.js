@@ -22,9 +22,9 @@ const generateSlapTapGrid = () => {
 
 	for (let i = 0; i < Consts.ROWS_COLS * Consts.ROWS_COLS; i++) {
 		const actions = ["right-hand", "right-foot", "left-hand", "left-foot"].aShuffle();
-		const cell = document.createElement("div").aWithClass('symbol');
+		const cell = document.createElement("div").addClass('symbol');
 		for (let a = 0; a <= Math.floor(Math.random() * parseInt(difficultyRange.value)); a++) {
-			cell.aWithClass(actions.pop());
+			cell.addClass(actions.pop());
 		}
 
 		redGreenCheck.checked ? cell.classList.add(redOrGreen()) : void(0);

@@ -40,7 +40,7 @@ const generateNumberSearch = (_, count, gap) => {
 	const placedNumbers = [];
 	const chartRect = chart.getBoundingClientRect();
 	for (let i = 0, nextNum = 0; i < count; i++) {
-		const number = document.createElement("div").aWithClass('number');
+		const number = document.createElement("div").addClass('number');
 
 		redGreenCheck.checked ? number.classList.add(redOrGreen()) : void(0);
 

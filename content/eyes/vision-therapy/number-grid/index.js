@@ -23,18 +23,18 @@ const generateArrowChart = () => {
 	const rowRefLetters = Array.from(letters).toReversed();
 	const colRefLetters = Array.from(letters).toReversed();
 	for (let i = 0; i < Consts.ROWS_COLS  * Consts.ROWS_COLS; i++) {
-		const cell = document.createElement("div").aWithClass('number');
+		const cell = document.createElement("div").addClass('number');
 		
 		if (gridRefCheck.checked && i === 0) {
-			const ref = document.createElement("div").aWithClass('ref').aWithClass('row').aWithClass('col');
+			const ref = document.createElement("div").addClass('ref').addClass('row').addClass('col');
 			chart.appendChild(ref);
 		}
 
 		if (gridRefCheck.checked && i % (Consts.ROWS_COLS) === 0) {
-			const rowRef = document.createElement("div").aWithClass('ref').aWithClass('row');
+			const rowRef = document.createElement("div").addClass('ref').addClass('row');
 			rowRef.textContent = rowRefLetters.pop();
 			chart.appendChild(rowRef);
-			const colRef = document.createElement("div").aWithClass('ref').aWithClass('col');
+			const colRef = document.createElement("div").addClass('ref').addClass('col');
 			colRef.textContent = colRefLetters.pop();
 			chart.appendChild(colRef);
 		}

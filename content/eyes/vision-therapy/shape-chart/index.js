@@ -19,7 +19,7 @@ const generateShapeChart = () => {
 	chart.style.gridTemplateColumns = `repeat(${Consts.ROWS_COLS}, 1fr)`;
 
 	for (let i = 0; i < Consts.ROWS_COLS * Consts.ROWS_COLS; i++) {
-		const cell = document.createElement("div").aWithClass('shape');
+		const cell = document.createElement("div").addClass('shape');
 
 		redGreenCheck.checked ? cell.classList.add(redOrGreen()) : void(0);
 

@@ -218,7 +218,7 @@ Object.defineProperty(Array.prototype, 'aRandom', {
 });
 
 // Add a class to an element and return the element.
-Object.defineProperty(HTMLDivElement.prototype, 'aWithClass', {
+Object.defineProperty(HTMLDivElement.prototype, 'addClass', {
     value: function(value) { 
 		!this.classList.contains(value) ? this.classList.add(value) : void(0);
 		return this;

@@ -21,17 +21,25 @@ const randomAround = (around) => {
     return Math.random() * (max - min) + min;
 }
 
+let visibleLines;
 const generateLineChart = () => {
 	chart.innerHTML = null;
+	visibleLines = 0;
 	
-	const lines = randomAround(Consts.DEFAULT_WIDTH);
-	for (let i = 0; i < lines; i++) {
-		const cell = document.createElement("div").aWithClass('line');
+	for (let i = 0; i < randomAround(Consts.DEFAULT_WIDTH); i++) {
+		const cell = document.createElement("div").addClass('line');
+		
+		if (redGreenCheck.checked) {
+			cell.classList.add(redOrGreen());
+		}
 
-		redGreenCheck.checked ? cell.classList.add(redOrGreen()) : void(0);
+		const lineWidth = randomWidth();
+		if (lineWidth > 0) {
+			visibleLines++;
+		}
 
-		cell.style.width = `${randomWidth()}px`;
-		chart.appendChild(cell);
+		cell.style.width = `${lineWidth}px`;
+		chart.appendChild(cell);		
 	}
 }
 
@@ -50,7 +58,7 @@ options.addEventListener('reset', () => setTimeout(setGapRange));
 gapRange.addEventListener('input', setGapRange);
 setGapRange();
 
-const guess = () => window.alert(chart.childNodes.length === parseInt(guessText.value) ? 'Correct' : 'Incorrect');
+const guess = () => window.alert(visibleLines === parseInt(guessText.value) ? 'Correct' : 'Incorrect');
 guessText.addEventListener('keydown', (e) => { 
 	if (e.key === 'Enter') {
 		e.preventDefault(); 

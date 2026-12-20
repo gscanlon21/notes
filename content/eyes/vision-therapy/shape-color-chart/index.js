@@ -31,8 +31,8 @@ const generateDecodingChart = () => {
 	const colorClone = [ ...colors.aShuffle() ];
 	for (let i = 0; i < arrows.length; i++) {
 		const wrapper = document.createElement("div");
-		const cell = document.createElement("div").aWithClass('arrow');
-		const key = document.createElement("div").aWithClass('key');
+		const cell = document.createElement("div").addClass('arrow');
+		const key = document.createElement("div").addClass('key');
 
 		const color = colorClone.pop();
 		redGreenCheck.checked ? key.textContent = color : void(0);
@@ -50,7 +50,7 @@ const generateBottomChart = () => {
 	chart.style.gridTemplateColumns = `repeat(${Consts.ROWS_COLS}, 1fr)`;
 
 	for (let i = 0; i < Consts.ROWS_COLS * Consts.ROWS_COLS; i++) {
-		const cell = document.createElement("div").aWithClass('arrow');
+		const cell = document.createElement("div").addClass('arrow');
 		
 		cell.innerHTML = document.querySelector(`[data-code="${randomShape()}-fill"]`).innerHTML;
 

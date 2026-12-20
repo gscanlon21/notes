@@ -13,7 +13,7 @@ const generateChart = () => {
 	chart.innerHTML = null;
 
 	const imageArr = getImageArray().aShuffle();
-	const target = document.createElement("div").aWithClass('target');
+	const target = document.createElement("div").addClass('target');
 
 	const redGreenList = ["red", "green"].aShuffle();
 	redGreenCheck.checked ? target.classList.add(redGreenList[0]) : void(0);
