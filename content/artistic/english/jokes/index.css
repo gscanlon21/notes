@@ -8,8 +8,8 @@ blockquote {
 		color: rgb(var(--color-code-bg)) !important;
 
 		&.copied {
-			background-color: rgb(var(--color-code-bg)) !important;
 			color: rgb(var(--color-code)) !important;
+			background-image: none !important;
 		}
 	}
 
