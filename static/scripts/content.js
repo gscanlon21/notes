@@ -199,7 +199,7 @@ if (searchParams.has('search')) {
 }
 
 // Implementation of the Durstenfeld shuffle.
-Object.defineProperty(Array.prototype, 'aShuffle', {
+Object.defineProperty(Array.prototype, 'shuffleInPlace', {
     value: function() { 
 		for (let i = this.length - 1; i > 0; i--) {
 			const j = Math.floor(Math.random() * (i + 1));
@@ -211,7 +211,7 @@ Object.defineProperty(Array.prototype, 'aShuffle', {
 });
 
 // Select a random element from the array or null.
-Object.defineProperty(Array.prototype, 'aRandom', {
+Object.defineProperty(Array.prototype, 'selectRandom', {
     value: function() { 
 		return this.length > 0 ? this[Math.floor(Math.random() * this.length)] : null;
 	}
@@ -226,7 +226,7 @@ Object.defineProperty(HTMLDivElement.prototype, 'addClass', {
 });
 
 // Toggle a class to an element and return the element.
-Object.defineProperty(HTMLDivElement.prototype, 'aToggleClass', {
+Object.defineProperty(HTMLDivElement.prototype, 'toggleClass', {
     value: function(value, match = undefined) { 
 		if (match === true) {
 			this.classList.add(value);

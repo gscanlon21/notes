@@ -12,8 +12,8 @@ const gapRange = document.getElementById("gap-range");
 const options = document.getElementById("options");
 
 
-const randomShape = () => shapes.aRandom();
-const redOrGreen = () => ["red", "green"].aRandom();
+const randomShape = () => shapes.selectRandom();
+const redOrGreen = () => ["red", "green"].selectRandom();
 
 const generateChart = () => {
 	chart.innerHTML = null;

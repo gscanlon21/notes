@@ -13,8 +13,8 @@ const lettersRange = document.getElementById("letters-range");
 const gapRange = document.getElementById("gap-range");
 const options = document.getElementById("options");
 
-const redOrGreen = () => ["red", "green"].aRandom();
-const randomLetter = () => Array.from(lettersInput.value ?? uLetters).aRandom();
+const redOrGreen = () => ["red", "green"].selectRandom();
+const randomLetter = () => Array.from(lettersInput.value ?? uLetters).selectRandom();
 
 const intersectsWithGap = (a, b, gap = Consts.DEFAULT_GAP) => !(
 	a.top - gap > b.bottom + gap ||

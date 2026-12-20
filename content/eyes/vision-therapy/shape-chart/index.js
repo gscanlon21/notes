@@ -11,8 +11,8 @@ const letterGapRange = document.getElementById("letter-gap-select");
 const redGreenCheck = document.getElementById("red-green-checkbox");
 const options = document.getElementById("options");
 
-const randomShape = () => shapes.aRandom();
-const redOrGreen = () => ["red", "green"].aRandom();
+const randomShape = () => shapes.selectRandom();
+const redOrGreen = () => ["red", "green"].selectRandom();
 
 const generateShapeChart = () => {
 	chart.innerHTML = null;

@@ -12,8 +12,8 @@ const centerCheck = document.getElementById("center-checkbox");
 const lettersInput = document.getElementById("letters-text");
 const options = document.getElementById("options");
 
-const randomLetter = () => Array.from(lettersInput.value ?? letters).aRandom();
-const redOrGreen = () => ["red", "green"].aRandom();
+const randomLetter = () => Array.from(lettersInput.value ?? letters).selectRandom();
+const redOrGreen = () => ["red", "green"].selectRandom();
 
 const generateCircleCharts = (_, circles, radius) => {
 	radius = parseInt(radiusRange.value = radius ?? radiusRange.value);
@@ -50,7 +50,7 @@ options.addEventListener('reset', () => setTimeout(setFontSize));
 fontSizeRange.addEventListener("input", setFontSize);
 setFontSize();
 
-const setCenterCircle = () => chart.aToggleClass('circle', centerCheck.checked);
+const setCenterCircle = () => chart.toggleClass('circle', centerCheck.checked);
 options.addEventListener('reset', () => setTimeout(setCenterCircle));
 centerCheck.addEventListener('change', setCenterCircle);
 setCenterCircle();

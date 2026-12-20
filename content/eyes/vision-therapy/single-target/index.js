@@ -12,10 +12,10 @@ const getImage = (number) => `./pdshape_${number}.png`;
 const generateChart = () => {
 	chart.innerHTML = null;
 
-	const imageArr = getImageArray().aShuffle();
+	const imageArr = getImageArray().shuffleInPlace();
 	const target = document.createElement("div").addClass('target');
 
-	const redGreenList = ["red", "green"].aShuffle();
+	const redGreenList = ["red", "green"].shuffleInPlace();
 	redGreenCheck.checked ? target.classList.add(redGreenList[0]) : void(0);
 
 	if (imageCheck.checked) {

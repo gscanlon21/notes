@@ -36,7 +36,7 @@ options.addEventListener('reset', () => setTimeout(setCircleSize));
 circleSizeRange.addEventListener("input", setCircleSize);
 setCircleSize();
 
-const generateInnerCircle = () => chart.aToggleClass('circle', centerCircleCheckbox.checked);
+const generateInnerCircle = () => chart.toggleClass('circle', centerCircleCheckbox.checked);
 options.addEventListener('reset', () => setTimeout(generateInnerCircle));
 centerCircleCheckbox.addEventListener('change', generateInnerCircle);
 generateInnerCircle();

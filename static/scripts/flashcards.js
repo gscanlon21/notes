@@ -47,8 +47,8 @@ function generateFlashcards() {
 				className: wrapper.dataset.class,
 				header: wrapper.dataset.header,
 				flashcards: [
-					...flashcards.filter(f => f.group === 1).aShuffle(),
-					...flashcards.filter(f => f.group === 2).aShuffle(),
+					...flashcards.filter(f => f.group === 1).shuffleInPlace(),
+					...flashcards.filter(f => f.group === 2).shuffleInPlace(),
 				],
 			}));
 		}
@@ -151,7 +151,7 @@ function renderFlashcards(flashcardSections) {
 			} else if (e.detail?.back !== true && section.classList.contains('flipped')) {
 				currentIndex = (currentIndex + 1) % flashcardSection.flashcards.length;
 				if (currentIndex === 0) {
-					flashcardSection.flashcards.aShuffle();
+					flashcardSection.flashcards.shuffleInPlace();
 				}
 
 				section.classList.remove('flipped');

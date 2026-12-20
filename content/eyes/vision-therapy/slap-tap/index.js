@@ -12,7 +12,7 @@ const redGreenCheck = document.getElementById("red-green-checkbox");
 const altCheck = document.getElementById("alternate-checkbox");
 const options = document.getElementById("options");
 
-const redOrGreen = () => ["red", "green"].aRandom();
+const redOrGreen = () => ["red", "green"].selectRandom();
 
 const generateSlapTapGrid = () => {
 	chart.innerHTML = "";
@@ -21,7 +21,7 @@ const generateSlapTapGrid = () => {
 	chart.style.placeItems = "center";
 
 	for (let i = 0; i < Consts.ROWS_COLS * Consts.ROWS_COLS; i++) {
-		const actions = ["right-hand", "right-foot", "left-hand", "left-foot"].aShuffle();
+		const actions = ["right-hand", "right-foot", "left-hand", "left-foot"].shuffleInPlace();
 		const cell = document.createElement("div").addClass('symbol');
 		for (let a = 0; a <= Math.floor(Math.random() * parseInt(difficultyRange.value)); a++) {
 			cell.addClass(actions.pop());
@@ -34,7 +34,7 @@ const generateSlapTapGrid = () => {
 	}
 };
 
-const setAlt = () => chart.aToggleClass('alt', altCheck.checked);
+const setAlt = () => chart.toggleClass('alt', altCheck.checked);
 options.addEventListener('reset', () => setTimeout(setAlt));
 altCheck.addEventListener('change', setAlt);
 setAlt();

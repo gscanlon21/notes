@@ -11,13 +11,13 @@ const getImageArray = () => Array.from({ length: 100 }, (_, i) => String(i + 1).
 const getImage = (number) => `./pdshape_${number}.png`;
 
 const generateChart = () => {
-	chartLeft.aToggleClass('red', redGreenCheck.checked);
-	chartRight.aToggleClass('red', !redGreenCheck.checked);
+	chartLeft.toggleClass('red', redGreenCheck.checked);
+	chartRight.toggleClass('red', !redGreenCheck.checked);
 
-	chartLeft.aToggleClass('green', !redGreenCheck.checked);
-	chartRight.aToggleClass('green', redGreenCheck.checked);
+	chartLeft.toggleClass('green', !redGreenCheck.checked);
+	chartRight.toggleClass('green', redGreenCheck.checked);
 
-	const imageArr = getImageArray().aShuffle();
+	const imageArr = getImageArray().shuffleInPlace();
 	chartLeft.style.backgroundImage = chartRight.style.backgroundImage = `url(${getImage(imageArr.pop())})`;
 };
 

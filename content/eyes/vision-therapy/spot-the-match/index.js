@@ -21,7 +21,7 @@ const options = document.getElementById("options");
 const newImageScale = () => 1 - ((Math.random() * Consts.MAX_IMAGE_SCALE) / 100);
 const getImageArray = () => Array.from({ length: 100 }, (_, i) => String(i + 1).padStart(3, "0"));
 const getImage = (number) => `./pdshape_${number}.png`;
-const redOrGreen = () => ["red", "green"].aRandom();
+const redOrGreen = () => ["red", "green"].selectRandom();
 
 const tryAddCorrectClassAfterMouseExit = (elem) => {
 	// On mobile, add the correct class immediately. Otherwise, wait for mouseleave.
@@ -43,7 +43,7 @@ const generateChart = () => {
 	chartRight.innerHTML = null;
 
 	const images = [];
-	const imageArr = getImageArray().aShuffle();
+	const imageArr = getImageArray().shuffleInPlace();
 	for (let i = 1; i < Consts.ROWS * Consts.COLS; i++) {
 		const left = document.createElement("div").addClass('image');
 		const right = document.createElement("div").addClass('image');

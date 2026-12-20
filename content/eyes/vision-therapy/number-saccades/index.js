@@ -9,8 +9,8 @@ const fontSizeRange = document.getElementById("font-size-select");
 const centerCheck = document.getElementById("center-select");
 const options = document.getElementById("options");
 
-const randomNumbers = (l) => Array.from({ length: l }, (_, i) => i + (startCheck.checked ? 1 : 0)).aShuffle();
-const redOrGreen = () => ["red", "green"].aRandom();
+const randomNumbers = (l) => Array.from({ length: l }, (_, i) => i + (startCheck.checked ? 1 : 0)).shuffleInPlace();
+const redOrGreen = () => ["red", "green"].selectRandom();
 
 const generateCircleChart = (_, circles, radius) => {
 	circles = circlesRange.value = circles ?? parseInt(circlesRange.value);
@@ -40,7 +40,7 @@ options.addEventListener('reset', () => setTimeout(setFontSize));
 fontSizeRange.addEventListener("input", setFontSize);
 setFontSize();
 
-const setCenterCircle = () => chart.aToggleClass('circle', centerCheck.checked);
+const setCenterCircle = () => chart.toggleClass('circle', centerCheck.checked);
 options.addEventListener('reset', () => setTimeout(setCenterCircle));
 centerCheck.addEventListener('change', setCenterCircle);
 setCenterCircle();

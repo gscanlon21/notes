@@ -20,7 +20,7 @@ const generateChart = () => {
 	chartLeft.innerHTML = null;
 	chartRight.innerHTML = null;
 
-	const imageArr = getImageArray().aShuffle();
+	const imageArr = getImageArray().shuffleInPlace();
 	const left = document.createElement("div").addClass('image');
 	const right = document.createElement("div").addClass('image');
 

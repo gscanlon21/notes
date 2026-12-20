@@ -18,9 +18,9 @@ const lineHeightRange = document.getElementById("line-height-range");
 const redGreenCheck = document.getElementById("red-green-checkbox");
 const options = document.getElementById("options");
 
-const randomLetter = () => Array.from(lettersInput.value ?? uLetters).aRandom();
+const randomLetter = () => Array.from(lettersInput.value ?? uLetters).selectRandom();
 const rand = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min;
-const redOrGreen = () => ["red", "green"].aRandom();
+const redOrGreen = () => ["red", "green"].selectRandom();
 
 const generateAlphabetSearch = (_, paragraphElem) => {
 	paragraphElem = paragraphElem ?? chart.firstElementChild;
@@ -85,7 +85,7 @@ options.addEventListener('reset', () => setTimeout(setLength));
 lengthRange.addEventListener("input", setLength);
 setLength();
 
-const onRGCheck = () => chart.aToggleClass('red-green', redGreenCheck.checked);
+const onRGCheck = () => chart.toggleClass('red-green', redGreenCheck.checked);
 options.addEventListener('reset', () => setTimeout(onRGCheck));
 redGreenCheck.addEventListener('change', onRGCheck);
 onRGCheck()

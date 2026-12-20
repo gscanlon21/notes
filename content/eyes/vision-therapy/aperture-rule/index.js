@@ -23,7 +23,7 @@ const generateChart = () => {
 	}
 
 	// Choose a random image from the list.
-	const imageArr = getImageArray().aShuffle();
+	const imageArr = getImageArray().shuffleInPlace();
 	chartLeft.style.maskImage = chartRight.style.maskImage = `url(${getImage(imageArr.pop())})`;
 };
 

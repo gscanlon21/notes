@@ -14,7 +14,7 @@ const gapRange = document.getElementById("gap-range");
 const options = document.getElementById("options");
 
 const randomWidth = () => Math.floor(Math.random() * 10);
-const redOrGreen = () => ["red", "green"].aRandom();
+const redOrGreen = () => ["red", "green"].selectRandom();
 const randomAround = (around) => {
     const min = around * (1 - Consts.VARIABILITY);
     const max = around * (1 + Consts.VARIABILITY);

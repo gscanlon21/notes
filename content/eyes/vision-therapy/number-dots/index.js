@@ -14,7 +14,7 @@ options.addEventListener('reset', () => setTimeout(setGap));
 gapRange.addEventListener('input', setGap);
 setGap();
 
-const onStartCheck = () => chart.aToggleClass('start-at-one', startCheck.checked);
+const onStartCheck = () => chart.toggleClass('start-at-one', startCheck.checked);
 options.addEventListener('reset', () => setTimeout(onStartCheck));
 startCheck.addEventListener('change', onStartCheck);
 onStartCheck()

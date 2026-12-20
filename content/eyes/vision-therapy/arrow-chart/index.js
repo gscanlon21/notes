@@ -14,8 +14,8 @@ const chartSizeRange = document.getElementById("chart-size-select");
 const redGreenCheck = document.getElementById("red-green-checkbox");
 const options = document.getElementById("options");
 
-const randomArrow = () => arrows.aRandom();
-const redOrGreen = () => ["red", "green"].aRandom();
+const randomArrow = () => arrows.selectRandom();
+const redOrGreen = () => ["red", "green"].selectRandom();
 
 const generateArrowChart = () => {
 	chart.innerHTML = null;

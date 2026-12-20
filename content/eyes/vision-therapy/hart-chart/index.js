@@ -15,8 +15,8 @@ const lettersInput = document.getElementById("letters-text");
 const regenerate = document.getElementById("regenerate");
 const options = document.getElementById("options");
 
-const randomLetter = () => Array.from(lettersInput.value ?? letters).aRandom();
-const redOrGreen = () => ["red", "green"].aRandom();
+const randomLetter = () => Array.from(lettersInput.value ?? letters).selectRandom();
+const redOrGreen = () => ["red", "green"].selectRandom();
 
 const generateHartChart = () => {
 	chart.innerHTML = null;
@@ -67,7 +67,7 @@ options.addEventListener('reset', () => setTimeout(setLetterGap));
 letterGapRange.addEventListener("input", setLetterGap);
 setLetterGap();
 
-const onStartCheck = () => chart.aToggleClass('start-at-one', startCheck.checked);
+const onStartCheck = () => chart.toggleClass('start-at-one', startCheck.checked);
 options.addEventListener('reset', () => setTimeout(onStartCheck));
 startCheck.addEventListener('change', onStartCheck);
 onStartCheck()

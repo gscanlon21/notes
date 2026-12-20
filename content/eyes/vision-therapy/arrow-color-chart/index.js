@@ -16,8 +16,8 @@ const fontSizeRange = document.getElementById("arrow-size-select");
 const arrowGapRange = document.getElementById("arrow-gap-select");
 const redGreenCheck = document.getElementById("red-green-checkbox");
 
-const randomArrow = () => arrows.aRandom();
-const randomColor = () => colors.aRandom();
+const randomArrow = () => arrows.selectRandom();
+const randomColor = () => colors.selectRandom();
 
 const generateArrowChart = () => {
 	generateDecodingChart();
@@ -28,7 +28,7 @@ const generateDecodingChart = () => {
 	decodingChart.innerHTML = null;
 	decodingChart.style.gridTemplateColumns = `repeat(${arrows.length}, 1fr)`;
 
-	const colorClone = [ ...colors.aShuffle() ];
+	const colorClone = [ ...colors.shuffleInPlace() ];
 	for (let i = 0; i < arrows.length; i++) {
 		const wrapper = document.createElement("div");
 		const cell = document.createElement("div").addClass('arrow');
