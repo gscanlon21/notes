@@ -19,22 +19,25 @@ see_also = [
 
 
 
-
 # Lenses
 
 **Bifocals**
-: As their name implies, bifocals have two vision zones, which are divided by a visible line. The top zone improves distance vision — for driving or TV viewing, for example — while the bottom one enables close-up tasks such as reading or phone use. Bifocals are ideal for people who mainly need help with distance and reading vision, but not much in between.
+: As their name implies, bifocals have two vision zones, which are divided by a visible line. 
+  The top zone improves distance vision — for driving or TV viewing, for example — while the bottom one enables close-up tasks such as reading or phone use. 
+  Bifocals are ideal for people who mainly need help with distance and reading vision, but not much in between.
 
 **Trifocals**
-: Trifocals include three vision zones separated by two visible lines. The top is for distance, the middle for intermediate tasks such as computer use, and the bottom for reading. Trifocals work best for people who otherwise couldn’t see well at those three distinct distances.
+: Trifocals include three vision zones separated by two visible lines. 
+  The top is for distance, the middle for intermediate tasks such as computer use, and the bottom for reading. 
+  Trifocals work best for people who otherwise couldn’t see well at those three distinct distances.
 
 **Progressive Lenses**
-: Progressive lenses don’t have any visible lines, but allow wearers to gradually shift from distance to intermediate to close-up vision help. People who want a more traditional look to their lenses tend to choose progressives, but they can be pricey and harder to adapt to.
+: Progressive lenses don’t have any visible lines, but allow wearers to gradually shift from distance to intermediate to close-up vision help. 
+  People who want a more traditional look to their lenses tend to choose progressives, but they can be pricey and harder to adapt to.
 
 **Sync Lens**
-: 3/24 wearing Hoya Sync III 9
-: -or- Essilor's Eyezen 3
-: - Hoya has one more stronger lens, Essilor has one too, but it's less. (+1.20 Hoya vs. +1.10 Essilor)
+: A single vision lens with increased lens power near the bottom of the lens to support and relax the eye muscles during near-vision viewing. 
+  Helps the eyes focus easier — relieving eye strain and enhancing visual comfort during up-close activities.
 
 
 # Frames
