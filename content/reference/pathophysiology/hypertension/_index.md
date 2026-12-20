@@ -13,8 +13,6 @@ see_also = []
 {{ <hidden page={page} section={section} /> }}
 
 
-
-
 # Review Articles
 
 **Hypertension and the Gut Microbiome: A Science Advisory From the American Heart Association**
