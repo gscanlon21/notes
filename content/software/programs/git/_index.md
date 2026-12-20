@@ -57,12 +57,11 @@ see_also = []
   git gc --aggressive --prune=all # Remove the old files
   ```
 
-**Shrinking the .git Folder**
+**Shrinking the .git Folder**[^1]
 : Use `-f` to "drop all old deltas".
 : ```powershell
   git repack -a -d --depth=250 --window=250 #-f
   ```
-  ###### [Source](https://gcc.gnu.org/legacy-ml/gcc/2007-12/msg00165.html)
 
 
 **Backup Repository**
@@ -71,3 +70,4 @@ see_also = []
   git bundle create backup.bundle --all
   ```
 
+[^1]: [Git and GCC](https://gcc.gnu.org/legacy-ml/gcc/2007-12/msg00165.html)
