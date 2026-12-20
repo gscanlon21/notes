@@ -8,6 +8,8 @@ updated = 2027-01-01
 see_also = [
   { title = "Pollination Mechanisms and Plant-Pollinator Relationships", href = "https://extension.missouri.edu/publications/m402" },
   { title = "Native Insect Pollinators and Their Habitats", href = "https://extension.missouri.edu/publications/m404" },
+  { title = "International Bee Research Association (IBRA)", href = "https://ibra.org.uk/" },
+  { title = "International Commission for Plant-Pollinator Relationships (ICPPR)", href = "https://icppr.com/" },
 ]
 
 +++

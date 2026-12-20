@@ -4,7 +4,10 @@ sort_by = "title"
 
 [extra]
 updated = 2027-01-01
-see_also = []
+see_also = [
+  { title = "International Bee Research Association (IBRA)", href = "https://ibra.org.uk/" },
+  { title = "International Commission for Plant-Pollinator Relationships (ICPPR)", href = "https://icppr.com/" },
+]
 +++
 
 {{ <hidden page={page} section={section} /> }}
