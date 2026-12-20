@@ -186,13 +186,6 @@ _[Symposium](/doi/10.1093/icb/icu039.pdf)_
 : ?
 
 
-**Lineage Tracing and Single-Cell RNA-seq in C. elegans to Analyze Transgenerational Epigenetic Phenotypes Inherited from Germ Cells**
-? ? 
-_[NO PDF](/doi/.pdf)_ 
-`10.1007/978-1-0716-3259-8_3`
-: ?
-
-
 **Worm Perturb-Seq: massively parallel whole animal RNAi and RNA-seq**
 ? ? 
 _[Methodology](/doi/10.1038/s41467-025-60154-0.pdf)_ 

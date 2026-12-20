@@ -80,11 +80,6 @@ et al.
 _[Article](/doi/10.3389/fevo.2017.00129.pdf)_ 
 : ?
 
-**A Numerical Model Supports the Evolutionary Advantage of Recombination Plasticity in Shifting Environments**
-et al. 
-_[NO PDF](/doi/10.1086/728405.pdf)_ 
-: ?
-
 **Hyperosmotic stress memory in Arabidopsis is mediated by distinct epigenetically labile sites in the genome and is restricted in the male germline by DNA glycosylase activity**
 et al. 
 _[Article](/doi/10.7554/eLife.13546.pdf)_ 
@@ -149,11 +144,6 @@ _[Article](/doi/10.1186/gb-2013-14-6-r59.pdf)_
 **Benchmarking sample pooling for epigenomics of natural populations**
 et al. 
 _[Article](/doi/10.1111/1755-0998.14021.pdf)_ 
-: ?
-
-**Plant Epigenetic Stress Memory Induced by Drought: A Physiological and Molecular Perspective**
-et al. 
-_[NO PDF](/doi/10.1007/978-1-0716-0179-2_17.pdf)_ 
 : ?
 
 **Reconsidering plant memory: Intersections between stress recovery, RNA turnover, and epigenetics**

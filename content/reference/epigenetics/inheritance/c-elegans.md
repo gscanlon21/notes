@@ -115,9 +115,3 @@ _[Commentary](/doi/10.15252/embr.202256615.pdf)_
 : - "These are thought to effectively prevent TEI in mammals but not to the same extent in C. elegans."
 : "We argue that a third barrier—that we termed “somatic epigenetic resetting”—may further inhibit TEI and, unlike the other two, restricts TEI in C. elegans as well."
 
-
-**Intraspecific variation in the duration of epigenetic inheritance in wild isolates of C. elegans**
-? ? 
-_[NO PDF](/doi/.pdf)_ 
-`10.1016/j.cub.2026.02.040`
-: ?

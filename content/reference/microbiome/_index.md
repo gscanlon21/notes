@@ -15,11 +15,6 @@ see_also = []
 
 # Uncategorized
 
-**Gut Feeling: Microbiota as a Hidden Regulator of Hypertension**
- et al. 
-_[NO PDF](/doi/10.1016/j.tjnut.2026.101623.pdf)_ 
-: ?
-
 **Recent Advances in Folates and Autoantibodies against Folate Receptors in Early Pregnancy and Miscarriage**
  et al. 
 _[Article](/doi/10.3390/nu15234882.pdf)_ 
