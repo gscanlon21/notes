@@ -14,9 +14,7 @@ map = [
 
 
 
-
-###### .editorconfig
-```
+```ini, header=.editorconfig
 root = true
 
 [*]
