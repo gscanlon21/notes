@@ -1,5 +1,8 @@
 const searchParams = new URLSearchParams(window.location.search);
 
+// Autofocus the search bar on page load without scrolling into view.
+document.getElementById('search-input').focus({ preventScroll: true });
+
 // Remove the disabled attribute from checkboxes so they're easier to see.
 for (const element of Array.from(document.getElementsByTagName('input'))) {
     if (element.type === 'checkbox' && element.disabled) {
@@ -107,16 +110,6 @@ for (const header of Array.from(document.querySelectorAll("h1, h2, h3, h4"))) {
 			}
 		});
 	}
-}
-
-// Go to hash after refresh. Do this before the hash is updated.
-if (window.location.hash && window.navigation.activation.navigationType === 'reload') {
-	const id = decodeURIComponent(window.location.hash.slice(1));
-	const header = document.getElementById(id);
-	header?.scrollIntoView({
-		behavior: "instant",
-		block: "start",
-	});
 }
 
 // Update query string hash to current header in view.
