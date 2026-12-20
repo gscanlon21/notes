@@ -10,10 +10,6 @@ see_also = []
 {{ <hidden page={page} section={section} /> }}
 
 
-- Double cylindrical containers 10cm by 100cm to compost organic matter and function as vertical mulch for groundwater infiltration.
-  - Measure earthworm quantities.
-
-
 # Terminology
 
 **Soil Matrix**
