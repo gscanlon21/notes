@@ -1,35 +1,31 @@
 +++
 title = "Redis"
-description = ""
+description = "An in-memory data structure store."
 
 [extra]
 site = "https://redis.io/"
 updated = 2021-01-01
-see_also = []
+see_also = [
+  { title = "Download", href = "https://redis.io/download" },
+]
 +++
 
 {{ <hidden page={page} section={section} /> }}
 
 
+# Installation
 
-# Redis
-An in-memory data structure store. 
-
-## [Install Redis](https://redis.io/download)
-
-### Via scoop
-```powershell
+```powershell, header=Via scoop
 scoop install redis
 ```
 
-## Start the Redis server
 
-```powershell
+# Getting Started
+
+```powershell, header=Start the Redis server
 redis-server
 ```
 
-### Check the server is running
-
-```powershell
+```powershell, header=Check the server is running
 redis-cli ping
 ```
