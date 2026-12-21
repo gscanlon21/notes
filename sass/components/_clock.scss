@@ -12,6 +12,7 @@
 		//background-color: color-mix(in srgb, color(--color-text) calc(var(--hand-opacity, 0.75) * 100%), color(--color-bg));
 		transition: background-color var(--clock-rotate, 0s) linear, opacity 2500ms ease-in;
 		background-color: rgba(var(--color-text), var(--hand-opacity, 0.75));
+		//box-shadow: 0px 0px 20px 1px rgba(0, 0, 0, 0.1);
 		animation-delay: var(--clock-delay, 0s);
 		opacity: var(--clock-opacity, 0);
 		display: inline-block;
