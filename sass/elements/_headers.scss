@@ -109,6 +109,7 @@ h4 {
 
 h5 {
 	font-style: italic;
+	color: color(--color-italic);
 	line-height: $line-height-loose;
 	font-size: $site-font-size * 1.1;
 	margin-block-start: $site-padding * 1.5;

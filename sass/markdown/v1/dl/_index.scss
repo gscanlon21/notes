@@ -210,6 +210,14 @@ article.v1 {
 				margin-block-start: $base-padding * 0.5;
 			}
 		}
+
+		&:has(> dt > del:only-child) {
+			margin-block-start: $base-padding * 0.25;
+
+			& > dt {
+				display: none;
+			}
+		} 
 	}
 
 	blockquote + dl:not(+blockquote) {
