@@ -14,12 +14,15 @@
 {% endcomponent images %}
 
 
-{% component image(id: string = "", file: string, title: string, open: bool = false, inline: bool = false, style: string = "") %}
+{% component image(id: string = "", file: string, title: string, source: string = "", open: bool = false, inline: bool = false, style: string = "") %}
 {% if inline %}<dd>{% endif %}
 <details {% if id %}id="image-{{ id }}"{% endif %} class="image" style="{{ style }}" {% if open %}open="open"{% endif %}>
 <summary class="font-weight--semibold">
 		
 {{ title | safe }}
+{% if source %}
+[Ref]({{ source }})
+{% endif %}
 </summary>
 
 ![{{ title | replace(from="^", to="") }}]({{ file | replace(from="/", to="") }})

@@ -16,6 +16,9 @@ see_also = [
 {{ <hidden page={page} section={section} /> }}
 
 
+{{ <image title="_Coreopsis lanceolata_" file="一Coreopsis_lanceolata.jpeg" source="https://ginosnursery.com/product/coreopsis-lanceolata/" /> }}
+
+
 # Overview
 
 **Family**
