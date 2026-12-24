@@ -13,6 +13,15 @@ see_also = [
 {{ <hidden page={page} section={section} /> }}
 
 
+# Terminology
+
+**Solitary**
+: ?
+
+**Eusocial**
+: A cooperative and social bee.
+
+
 # Overview
 
 **Bumble Bees**
