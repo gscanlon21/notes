@@ -15,6 +15,16 @@ see_also = [
 {{ <hidden page={page} section={section} /> }}
 {{ <images page={page} section={section} /> }}
 
+
+# Questions
+
+##### Is Coreopsis monoecious or dioecious?
+~~$nbsp;~~
+: ?
+
+
+# Research
+
 **Pollinator cultivar choice: An assessment of season-long pollinator visitation among coreopsis, aster, and salvia cultivars**
 Braman et al., 2022
 _[Research Article](https://www.frontiersin.org/journals/sustainable-cities/articles/10.3389/frsc.2022.988966/full)_
@@ -33,7 +43,4 @@ _[Research Article](https://www.tandfonline.com/doi/pdf/10.1080/0017313950942902
 **1080. Coreopsis lanceolata L.: Compositae**
 _[Article](https://onlinelibrary.wiley.com/doi/10.1111/curt.12537)_
 : ?
-
-
-
 
