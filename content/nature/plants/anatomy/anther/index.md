@@ -20,3 +20,7 @@ see_also = [
 
 **Dehiscing Anther**
 : An anther that is splitting to release pollen.
+
+**Poricidal Anthers**
+_Buzz-Pollinated_
+: Anthers where access to pollen is restricted to bees capable of vibrating the anthers.
