@@ -9,7 +9,7 @@
     {% if current_path != '' or item.relative_path is not containing(pat="doi") or item.relative_path is not containing(pat="/index.md") %}
 	{% if item.extra.in_sitemap | default(value=true) or show_localhost %}
         {% if item.relative_path == current_path %}
-            <li class="current">{{ item.title | trim_start(pat="一") }}</li>
+            <li class="current"><a>{{ item.title | trim_start(pat="一") }}</a></li>
         {% elif item.extra.subtitle | default(value="") is starting_with(pat="10.") or item.extra.subtitle | default(value="") is containing(pat=", ") %}
             <li><a href="{{ get_url(path="@/" ~ item.relative_path) }}">{{ item.extra.subtitle }}<br>{{ item.title | trim_start(pat="一") }}</a></li>
 		{% else %}

@@ -111,7 +111,7 @@ h5 {
 	font-style: italic;
 	color: color(--color-italic);
 	line-height: $line-height-loose;
-	font-size: $site-font-size * 1.1;
+	font-size: $site-font-size * 1.2;
 	margin-block-start: $site-padding * 1.5;
 
 	+ul, +ol, +menu, +.checklist-wrapper > ul {
@@ -123,6 +123,31 @@ h5 {
 	}
 
 	&+h5 {
+		font-size: $site-font-size * 1.0;
+		margin-inline-start: $site-padding * 0.25;
+		margin-block-start: 0;
+		display: inline-block;
+		font-style: italic;
+		font-weight: 500;
+	}
+}
+
+h6 {
+	font-style: italic;
+	color: color(--color-italic);
+	line-height: $line-height-loose;
+	font-size: $site-font-size * 1.1;
+	margin-block-start: $site-padding * 1.5;
+
+	+ul, +ol, +menu, +.checklist-wrapper > ul {
+		margin-block-start: $site-padding * 0.25;
+	}
+
+	&:has(+h6) {
+		display: inline-block;
+	}
+
+	&+h6 {
 		font-size: $site-font-size * 1.0;
 		margin-inline-start: $site-padding * 0.25;
 		margin-block-start: 0;

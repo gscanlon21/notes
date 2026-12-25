@@ -33,32 +33,48 @@ see_also = [
 **Mason Bees**
 : ?
 
-**carpenter bees**
+**Carpenter Bees**
 : ?
 
-**metallic bees**
+**Metallic Bees**
 : ?
 
-**orchard bees**
+**Orchard Bees**
 : ?
 
-**digger bees**
+**Digger Bees**
 : ?
 
-**leaf-cutter bees**
+**Leaf-Cutter Bees**
 : ?
 
-**miner bees**
+**Miner Bees**
 : ?
 
-**cuckoo bees**
+**Cuckoo Bees**
 : ?
 
-**yellow-faced bees**
+**Yellow-Faced Bees**
 : ?
 
-**honey bees**
+**Honey Bees**
 : ?
+
+
+# Types of Flight Patterns
+
+**Orientation Flights**
+: Bees orient themselves using landmarks near their hive to aid in navigation.
+
+**Searching Flights**
+Scouting Flights
+: Bees locate new food or water sources.
+
+**Foraging Flights**
+: Bees collecting nectar, pollen, or water from flowers and other resources.
+
+**Homing Flights**
+: Bees navigating back to their hive after another flight.
 
 
 
