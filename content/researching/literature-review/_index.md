@@ -22,7 +22,7 @@ see_also = [
 **Topic/Main Idea**
 : ?
 
-**Population of Study**
+**Study Populations**
 : ?
 
 **Results/Conclusions**
