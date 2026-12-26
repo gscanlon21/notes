@@ -1,8 +1,10 @@
 article.v1 dl {
 	& > dt + dd {
 		&:has(>h5, >h6) {
-			border-top: 1px dashed rgba(var(--color-italic), 0.75);
-			margin-block-start: -1px;
+			@media (min-width: #{$breakpoint-small}) {
+				border-top: 1px dashed rgba(var(--color-italic), 0.75);
+				margin-block-start: -1px;	
+			}
 		}
 	}
 	
