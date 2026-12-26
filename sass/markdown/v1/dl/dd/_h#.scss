@@ -1,0 +1,19 @@
+article.v1 dl {
+	& > dt + dd {
+		&:has(>h5, >h6) {
+			border-top: 1px dashed rgba(var(--color-italic), 0.75);
+			margin-block-start: -1px;
+		}
+	}
+	
+	& > dd {
+		& > h1, & > h2, & > h3, & > h4, & > h5, & > h6 {
+			font-size: $base-font-size;
+			margin-block-start: 0;
+
+			& + h5, & + h6 {
+				border-top: none;
+			}
+		}
+	}
+}

@@ -1,5 +1,5 @@
 
-h1, h2, h3, h4, h5, p {
+h1, h2, h3, h4, h5, h6, p {
 	margin-block-end: 0;
 }
 
@@ -108,7 +108,6 @@ h4 {
 }
 
 h5 {
-	font-style: italic;
 	color: color(--color-italic);
 	line-height: $line-height-loose;
 	font-size: $site-font-size * 1.2;
@@ -133,7 +132,7 @@ h5 {
 }
 
 h6 {
-	font-style: italic;
+	font-weight: 500;
 	color: color(--color-italic);
 	line-height: $line-height-loose;
 	font-size: $site-font-size * 1.1;
