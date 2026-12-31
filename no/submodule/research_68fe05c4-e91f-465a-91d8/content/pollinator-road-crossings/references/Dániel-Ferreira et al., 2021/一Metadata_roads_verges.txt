@@ -1,0 +1,25 @@
+Metadata for the data related to the paper: Roads verges are corridors and roads barriers for the movement of flower-visiting insects.
+
+Summary
+This publication makes part of the research project GINFRA – green rights-of-way infrastructure for biodiversity and ecosystem services. The aim of the project is to quantify whether linear infrastructure habitats (road verges, power line corridors, etc) support biodiversity by assessing the influence of the amount of this habitats in the landscape and their contribution to landscape connectivity. 
+The linked data was collected by experimentally tracking the movements of flower-visiting insects using fluorescent dye placed along the road verges and adjacent habitat of 20 sites that varied in the number of vehicles per day and on the habitat quality of the road verges. The data set consists of 240 observations. The first 120 observations correspond to the colour blue and the last 120 to the colour red.
+
+Sammanfattning på svenska
+Denna publikation är en del av projektet GINFRA – green rights-of-way infrastructure for biodiversity and ecosystem services. Projektets huvudsyfte var att kvantifiera om linjära infrastrukturmiljöer (såsom vägkanter och kraftledningsgator) bidrar till mångfalden av växter och insekter i olika rumsliga skalor. Detta gjordes genom att uppskatta hur linjära infrastrukturmiljöers mängd i landskapet bridrar till mångfalden samt hur mycket de bidrar till landskapets konnektivitet. 
+Data samlades genom ett försök som syftade på att spåra blombesökande insekters rörelser med fluorescerande puder. Pudret placerades på blommor i 20 lokaler som varierade i trafikintensitet och vägrenenskvalité. Datasetet utgör 240 observationer. De första 120 observationer tillhör den blåa färgen och de sista 120 observationer tillhör den röda färgen.
+
+Site: Contains the name of each of the 20 sites.
+Road width: Contains the width of the road for the corresponding site in meters. This data was retrieved from the Swedish National Road Database (https://www.nvdb.se, Swedish name in the database: vägbred), and the measurements acquired there were confirmed in the field.
+Road verge: Contains the classification of the road verge based on the plant species diversity and flower density estimates. A road verge could either be SR (species rich) or SP (species poor). Species rich road verges were identified using the Swedish National Road Database (NVDB), and their status was confirmed in the field by placing 6 quadratic sample plots in each site in which each plant species was identified and all flowers or equivalent units were counted. Sites that had road verges mostly dominated by grasses and were not in the NVDB as species rich were classified as species poor. 
+Traffic: Contains the estimate for average daily traffic for each road. This data was retrieved from the Swedish National Road Database (Swedish name in the database: ÅDT, which is an abbreviation for årsmedeldygnstrafik). 
+Group: Contains the code for the plant groups that were placed in each site. Groups A and B were placed along the road verges in each side of the road, and groups C and D were placed perpendicularly to the one of the road verges. A description of the group placement can be found in Fig. 3a. in the paper.
+Side: Contains information about the approximate cardinal direction of the plant groups relative to the road. 
+Trials: Contains information about the total number of flower heads in each plant group.
+Successes: Contains information about the number of flowers marked with either blue (observations 1 to 120) or with the colour red (observations 121 to 240) in each plant group.
+Same.side: Contains information about whether the detected movement took place in the same side of the road or if it originated in the other side. 
+Direction: The tracked movements were separated into their direction either along an imaginary X or Y axis (Fig. 4a in the paper). 
+Distance.to.marked: Contains information about the distance (in meters) between the marked plant group and the unmarked flower groups. The marked flower groups were 1A and 1B and were not taken into account in the analyses.  
+Insects: Contains information about the number of insects observed in each side of the road. The first 120 observations correspond to the number of insects observed visiting the blue side, and the last 120 observations correspond to the number of insects seen observed visiting the red side.
+Flower.dens: Contains information about the total flower density per site for each side of the road. 
+Delta.flower: Contains information about the difference in flower density between the two sides of one road. This was only used in order to control how the differences in flower density might have affected the movements across the road, and thus are only used for this purpose. When the movement was not across the road, the corresponding value is missing (NA).
+Site.width: Contains information about the mean road width (in meters) for each site. Observe that these values are an overall average of the road width at the site level, and thus combines both sides of the road. 
