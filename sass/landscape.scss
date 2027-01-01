@@ -1,0 +1,14 @@
+/* Print-Landscape Styles 
+***************************/
+$min-content-width: 16rem;
+$sidebar-width: 17.5rem;
+$body-width-min: 11in;
+$body-width-max: 11in;
+$print-margin: 10mm;
+$body-margin: 10mm;
+
+@import 'site';
+
+@page {
+	size: letter landscape;
+}

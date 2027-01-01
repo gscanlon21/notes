@@ -1,0 +1,42 @@
+
+{% component images(section, page, open: bool = false, inline: bool = false, style: string = "") %}
+{% for asset in page?.assets | default(value=section?.assets | default(value=[])) %}
+	{% set filename_extension = asset | split(pat="/") | last | split(pat='\\') | last %}
+	{% set filename = asset | split(pat="/") | last | split(pat='\\') | last | split(pat='.') | first %}
+	{% set title = filename | replace(from="---", to=" - ") | replace(from="--", to=": ") | replace(from="_", to=" ") | replace(from="一", to="") %}
+
+	{% for type in ["jpg", "jpeg", "webp", "svg", "png", "avif", "jif"] %}
+		{% if asset is ending_with(pat=type) %}
+			{{<image title={title} file={filename_extension} />}}
+		{% endif %}
+	{% endfor %}
+{% endfor %}
+{% endcomponent images %}
+
+
+{% component image(id: string = "", file: string, title: string, subtitle: string = "", source: string = "", open: bool = false, inline: bool = false, italic: bool = false, style: string = "") %}
+{% if inline %}<dd>{% endif %}
+<details {% if id %}id="image-{{ id }}"{% endif %} class="image {% if italic %}italic{% endif %}" style="{{ style }}" {% if open %}open="open"{% endif %}>
+<summary class="font-weight--semibold">
+
+{{ title | safe }}
+{% if source %}
+[Ref]({{ source }})
+{% endif %}
+</summary>
+
+<div class="image-header">
+
+{{ subtitle | safe }}
+</div>
+<div class="image-wrapper">
+
+![{{ title | replace(from="^", to="") }}]({{ file | replace(from="/", to="") }})
+</div>
+<div class="image-footer">
+
+{{ body | default(value="") }}
+</div>
+</details>
+{% if inline %}</dd>{% endif %}
+{% endcomponent image %}

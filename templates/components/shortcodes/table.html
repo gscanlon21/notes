@@ -1,0 +1,79 @@
+
+{% component tables(section, page, open: bool = false, inline: bool = false, style: string = "") %}
+{% for asset in page?.assets | default(value=section?.assets | default(value=[])) %}
+	{% set filename_extension = asset | split(pat="/") | last | split(pat='\\') | last %}
+	{% set filename = asset | split(pat="/") | last | split(pat='\\') | last | split(pat='.') | first %}
+	{% set title = filename | replace(from="---", to=" - ") | replace(from="--", to=": ") | replace(from="_", to=" ") | replace(from="一", to="") %}
+
+	{% for type in ["html"] %}
+		{% if asset is ending_with(pat=type) %}
+			{{<table title={title} file={filename_extension} />}}
+		{% endif %}
+	{% endfor %}
+{% endfor %}
+{% endcomponent tables %}
+
+
+{% component table(@section = null, @page = null, id: string = "", title: string = "", subtitle: string = "", source: string = "", class: string = "", style: string = "", open: bool = false, file: string = "") %}
+<details {% if id %}id="table-{{ id }}"{% endif %} class="table" style="{{ style }}" {% if open %}open="open"{% endif %}>
+<summary class="font-weight--semibold">
+		
+{{ title | safe }}
+{% if source %}
+[Ref]({{ source }})
+{% endif %}
+</summary>
+
+<div class="table-header">
+
+{{ subtitle | safe }}
+</div>
+<div class="table-wrapper {{ class | default(value='') }}" style="{{ style }}">
+
+{% set relative_path = section.relative_path | default(value=page.relative_path) %}
+{% set replacement = relative_path | split(pat="/") | last %}
+{% set path = relative_path | replace(from=replacement, to="") %}
+{% set html = load_data(path=path ~ file, required=false) %}
+{{ html | str | replace(from="\t", to="") }}
+</div>
+
+<div class="table-footer">
+	
+{{ body | default(value="") }}
+</div>
+</details>
+{% endcomponent table %}
+
+
+
+{% component table_raw(header: string = "", footer: string = "", class: string = "", styles: string = "", open: bool = false, tsv: string = "") %}
+<details {% if id %}id="table-{{ id }}"{% endif %} class="table" style="{{ styles }}" {% if open %}open="open"{% endif %}>
+<summary class="font-weight--semibold">
+
+{% if header %}
+###### Table <span class="table-index"></span>: {{ header | safe }}
+{% endif %}
+</summary>
+
+{% if not styles and footer and footer | length > 0 %}
+	{% set styles = "width:100%" %}
+{% else %}
+	{% set styles = "" %}
+{% endif %}
+
+<div class="table-wrapper {{ class | default(value='') }}" style="{{ styles }}">
+
+{{ body | safe }}
+
+{% if tsv %}
+<div data-tsv="{{ tsv }}"></div>
+{% endif %}
+
+</div>
+
+{% if footer %}
+###### {{ footer | safe }}
+{% endif %}
+</details>
+{% endcomponent table_raw %}
+

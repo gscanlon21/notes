@@ -1,0 +1,6 @@
+
+{% component code(header: string = "") %}
+<div class="display--none">{{ header }}</div>
+
+{{ body | safe }}
+{% endcomponent code %}
