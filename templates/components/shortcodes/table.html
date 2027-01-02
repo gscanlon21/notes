@@ -15,7 +15,7 @@
 
 
 {% component table(@section = null, @page = null, id: string = "", title: string = "", subtitle: string = "", source: string = "", class: string = "", style: string = "", open: bool = false, file: string = "") %}
-<details {% if id %}id="table-{{ id }}"{% endif %} class="table" style="{{ style }}" {% if open %}open="open"{% endif %}>
+<details {% if id %}id="table-{{ id }}"{% endif %} class="table {{ class }}" style="{{ style }}" {% if open %}open="open"{% endif %}>
 <summary class="font-weight--semibold">
 		
 {{ title | safe }}
@@ -28,7 +28,7 @@
 
 {{ subtitle | safe }}
 </div>
-<div class="table-wrapper {{ class | default(value='') }}" style="{{ style }}">
+<div class="table-wrapper">
 
 {% set path = section.path | default(value=page.path) %}
 {% set html = load_data(path=path ~ file, required=false) %}
@@ -44,8 +44,8 @@
 
 
 
-{% component table_raw(header: string = "", footer: string = "", class: string = "", styles: string = "", open: bool = false, tsv: string = "") %}
-<details {% if id %}id="table-{{ id }}"{% endif %} class="table" style="{{ styles }}" {% if open %}open="open"{% endif %}>
+{% component table_raw(header: string = "", footer: string = "", class: string = "", style: string = "", open: bool = false, tsv: string = "") %}
+<details {% if id %}id="table-{{ id }}"{% endif %} class="table {{ class }}" style="{{ style }}" {% if open %}open="open"{% endif %}>
 <summary class="font-weight--semibold">
 
 {% if header %}
@@ -59,7 +59,7 @@
 	{% set styles = "" %}
 {% endif %}
 
-<div class="table-wrapper {{ class | default(value='') }}" style="{{ styles }}">
+<div class="table-wrapper">
 
 {{ body | safe }}
 

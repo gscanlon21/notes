@@ -14,9 +14,9 @@
 {% endcomponent images %}
 
 
-{% component image(@section = null, @page = null, id: string = "", file: string, title: string, subtitle: string = "", source: string = "", open: bool = false, inline: bool = false, italic: bool = false, style: string = "") %}
+{% component image(@section = null, @page = null, id: string = "", file: string, title: string, subtitle: string = "", source: string = "", open: bool = false, inline: bool = false, class: string = "", style: string = "") %}
 {% if inline %}<dd>{% endif %}
-<details {% if id %}id="image-{{ id }}"{% endif %} class="image {% if italic %}italic{% endif %}" style="{{ style }}" {% if open %}open="open"{% endif %}>
+<details {% if id %}id="image-{{ id }}"{% endif %} class="image {{ class }}" style="{{ style }}" {% if open %}open="open"{% endif %}>
 <summary class="font-weight--semibold">
 
 {{ title | safe }}

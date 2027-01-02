@@ -49,22 +49,6 @@ article.v1 {
 				font-style: italic;
 			}
 		}
-	}
-
-	.table-wrapper {
-		overflow-x: auto;
-
-		& + .table-wrapper {
-			margin-block-start: $base-padding * 2;
-		}
-		
-		&.narrow > table, &.academic > table {
-			width: auto;
-		}
-
-		&.wide td {
-			min-width: 15rem;
-		}
 
 		&.small {
 			table {
@@ -84,63 +68,12 @@ article.v1 {
 			}
 		}
 
-		&.academic {
-			td {
-				border-top: 0;
-				border-bottom: 0;
-				padding-block: 0;
-				padding-inline: $base-padding * 0.5;
-			}
-
-			tr:first-of-type td {
-				border-top: 1px solid color(--color-text, .5);
-			}
-
-			tr:last-of-type td {
-				border-bottom: 1px solid color(--color-text, .5);
-			}
-			
-			// Attribution footer for tables.
-			& + h6:not(:has(+.table-wrapper)) {
-				float: unset;
-			}
+		&.narrow > table {
+			width: auto;
 		}
 
-		& + p {
-			margin-block-start: $base-padding;
-		}
-	}
-
-	table {
-		width: stretch;
-		border-spacing: 0;
-		border-collapse: collapse;
-		margin-block-start: $base-padding * 0.1;
-		/* Or else print border gets cut off: */
-		margin-inline-end: 1px;
-
-		th:empty {
-			border: 0;
-			padding: 0;
-		}
-
-		th, td {
-			padding: $base-padding;
-			border: 1px solid color(--color-text, .5);
-
-			&.spacer {
-				padding: 0;
-				position: relative;
-
-				&::after {
-					left: 0;
-					right: 0;
-					top: 50%;
-					position: absolute;
-					border-bottom: 1px solid color(--color-text, .5);
-					content: '';
-				}
-			}
+		&.wide td {
+			min-width: 15rem;
 		}
 	}
 }
