@@ -12,6 +12,7 @@ see_also = [
   { title = "Bee Grooming", href = "https://www.hu.gatech.edu/Matherne/honey-bee-grooming/" },
   { title = "Bee Spotter", href = "https://beespotter.org/topics/mimics/" },
   { title = "Bee Photoreceptor Response Calculator", href = "https://insectvision.dlr.de/flying-insects/bee-photoreceptor-model" },
+  { title = "Insect Vision", href = "https://insectvision.dlr.de/" },
 ]
 +++
 
