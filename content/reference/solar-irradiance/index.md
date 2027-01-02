@@ -13,3 +13,11 @@ see_also = [
 +++
 
 {{ <hidden page={page} section={section} /> }}
+
+
+# Terminology
+
+## Units
+
+**W/sm/nm**
+: Watts per square meter per nanometer of bandwidth.
