@@ -30,15 +30,13 @@
 {{ subtitle | safe }}
 </div>
 <div class="image-wrapper">
-
+	
+{% set path = section.path | default(value=page.path) %}
 {% if file is ending_with(pat="svg") %}
-{% set relative_path = section.relative_path | default(value=page.relative_path) %}
-{% set replacement = relative_path | split(pat="/") | last %}
-{% set path = relative_path | replace(from=replacement, to="") %}
 {% set svg = load_data(path=path ~ file, required=false) %}
 <pre>{{ svg | safe }}</pre>
 {% else %}
-<img src='{{ file | replace(from="/", to="") }}' alt='{{ title | replace(from="^", to="") }}' />
+<img src='{{ path ~ file }}' alt='{{ title | replace(from="^", to="") }}' />
 {% endif %}
 </div>
 <div class="image-footer">

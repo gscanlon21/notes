@@ -30,9 +30,7 @@
 </div>
 <div class="table-wrapper {{ class | default(value='') }}" style="{{ style }}">
 
-{% set relative_path = section.relative_path | default(value=page.relative_path) %}
-{% set replacement = relative_path | split(pat="/") | last %}
-{% set path = relative_path | replace(from=replacement, to="") %}
+{% set path = section.path | default(value=page.path) %}
 {% set html = load_data(path=path ~ file, required=false) %}
 {{ html | str | replace(from="\t", to="") }}
 </div>
