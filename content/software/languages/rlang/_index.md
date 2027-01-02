@@ -35,3 +35,13 @@ Rscript -e "install.packages(c('rmarkdown', 'knitr'), repos='https://cloud.r-pro
 ```
 scoop install pandoc
 ```
+
+## LintR
+
+```{r}
+# nolint start: indentation_linter, whitespace_linter
+```
+
+```{r}
+# nolint end
+```
