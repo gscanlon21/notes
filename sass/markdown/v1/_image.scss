@@ -51,4 +51,8 @@ article.v1 {
 			font-style: italic;
 		}
 	}
+
+	pre:has(> svg) {
+		display: contents;
+	}
 }

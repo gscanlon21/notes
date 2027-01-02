@@ -14,7 +14,7 @@
 {% endcomponent images %}
 
 
-{% component image(id: string = "", file: string, title: string, subtitle: string = "", source: string = "", open: bool = false, inline: bool = false, italic: bool = false, style: string = "") %}
+{% component image(@section = null, @page = null, id: string = "", file: string, title: string, subtitle: string = "", source: string = "", open: bool = false, inline: bool = false, italic: bool = false, style: string = "") %}
 {% if inline %}<dd>{% endif %}
 <details {% if id %}id="image-{{ id }}"{% endif %} class="image {% if italic %}italic{% endif %}" style="{{ style }}" {% if open %}open="open"{% endif %}>
 <summary class="font-weight--semibold">
@@ -31,7 +31,15 @@
 </div>
 <div class="image-wrapper">
 
-![{{ title | replace(from="^", to="") }}]({{ file | replace(from="/", to="") }})
+{% if file is ending_with(pat="svg") %}
+{% set relative_path = section.relative_path | default(value=page.relative_path) %}
+{% set replacement = relative_path | split(pat="/") | last %}
+{% set path = relative_path | replace(from=replacement, to="") %}
+{% set svg = load_data(path=path ~ file, required=false) %}
+<pre>{{ svg | safe }}</pre>
+{% else %}
+<img src='{{ file | replace(from="/", to="") }}' alt='{{ title | replace(from="^", to="") }}' />
+{% endif %}
 </div>
 <div class="image-footer">
 
