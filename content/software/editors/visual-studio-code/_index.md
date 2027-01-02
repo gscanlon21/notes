@@ -24,6 +24,9 @@ alerts = []
 
 "editor.fontSize": 15,
 
+// Ctrl + Alt enables inlay hints in the editor.
+"editor.inlayHints.enabled": "offUnlessPressed",
+
 // When opening a file, `editor.tabSize` and `editor.insertSpaces`
 // will be detected based on the file contents. Set to false to keep
 // the values you've explicitly set, above.
